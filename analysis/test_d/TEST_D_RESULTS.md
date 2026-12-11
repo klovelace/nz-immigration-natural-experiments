@@ -4,7 +4,7 @@
 
 **Natural experiment.** New Zealanders can live and work in Australia freely. When Australia's labour market is slack, fewer New Zealanders leave and more come home, so NZ's population grows faster for reasons that have little to do with NZ's own economy. Australian unemployment is therefore the instrument for NZ net migration. The models control for Australian and US output growth, a trend and COVID, to absorb the export-demand channel.
 
-> **Revised 11 Dec 2026 after external review.** The headline is now framed as *unresolved*: the GDP-per-person estimate is robust across 11 sample, lag and control variants (section 6), but the exclusion restriction cannot be verified and the export check in section 5 fails. The instrument identifies people added at the NZ-citizen trans-Tasman margin, not the effect of all immigration streams.
+> **Revised 11 Dec 2026 after external review.** The headline is now framed as *unresolved*: the GDP-per-person estimate is robust across 11 sample, lag and control variants (section 5, point 6), but the exclusion restriction cannot be verified and the export check in section 5 fails. The instrument identifies people added at the NZ-citizen trans-Tasman margin, not the effect of all immigration streams.
 
 **Short answer.**
 - **The mechanism is strong.** Each extra point of Australian unemployment keeps or brings home NZ citizens worth **0.17% of NZ's working-age population a year**, from 1979 to 2017. NZ's own unemployment adds nothing once Australia's is in the model.
