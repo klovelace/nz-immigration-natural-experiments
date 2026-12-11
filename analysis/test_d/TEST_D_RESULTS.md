@@ -4,9 +4,11 @@
 
 **Natural experiment.** New Zealanders can live and work in Australia freely. When Australia's labour market is slack, fewer New Zealanders leave and more come home, so NZ's population grows faster for reasons that have little to do with NZ's own economy. Australian unemployment is therefore the instrument for NZ net migration. The models control for Australian and US output growth, a trend and COVID, to absorb the export-demand channel.
 
+> **Revised 11 Dec 2026 after external review.** The headline is now framed as *unresolved*: the GDP-per-person estimate is robust across 11 sample, lag and control variants (section 6), but the exclusion restriction cannot be verified and the export check in section 5 fails. The instrument identifies people added at the NZ-citizen trans-Tasman margin, not the effect of all immigration streams.
+
 **Short answer.**
 - **The mechanism is strong.** Each extra point of Australian unemployment keeps or brings home NZ citizens worth **0.17% of NZ's working-age population a year**, from 1979 to 2017. NZ's own unemployment adds nothing once Australia's is in the model.
-- **No dilution.** In both designs, GDP rises at least in proportion to the added population, and the point estimates for GDP per person are positive.
+- **No dilution detected, if the instrument is valid.** In both designs the point estimates for GDP per person are positive; the quarterly estimate is precise, the annual one is not.
 
   | Design | Effect on GDP per person, per 1% of population added | 95% robust interval | Excludes no change (0)? | Excludes fixed pie (−1)? |
   |---|---|---|---|---|
@@ -21,7 +23,7 @@
   - Real wages show no effect.
   - Real house prices rise, but the instrument is weak for that outcome.
 
-**Verdict on H1.** Supported in its main claim: adding people through migration does not shrink the pie per person. Over the 1–3-year horizon that the design can see, GDP per person rises. Two qualifications:
+**Verdict on H1.** Unresolved. Conditional on Australian slack reaching NZ output only through migration (after controls for Australian and US growth), GDP per person rises over 1–3 years. That condition cannot be verified (section 5), and the composition is mixed:
 1. The gain runs through hours, not productivity. Output per hour falls, which fits the Productivity Commission's concern that population-led growth spreads capital thinner.
 2. A large share of the extra investment goes into housing rather than business capital.
 
@@ -130,7 +132,9 @@ At 12 quarters the effects shrink: GDP per person +0.88 [0.14, 1.93], GDP per ho
 3. **Composition.** The instrument moves NZ citizens and Australians, not visa migrants. It measures the effect of *adding people* to the economy, which is H1's claim. It does not measure the effect of a particular immigrant mix; Test C covers that.
 4. **COVID.** The 2020–22 border closure is controlled for with a dummy. Dropping 2019–23 or ending in 2019 leaves the annual results essentially unchanged.
 5. **First attempt, kept for the record.** Using HLFS working-age population growth as the endogenous variable gave a weak first stage: F 0.6–5 at 0–12 quarters. That is why the final design uses actual net migration (`results/quarterly_hlfs_pop_first_attempt.csv`).
-6. **Not done:** the synthetic-control comparison with OECD countries around the 2020–22 closure, listed in the proposal as supporting evidence. It needs a cross-country quarterly GDP and population panel, and the closure coincides with very different pandemic policies everywhere.
+6. **Sensitivity (added after review).** `sensitivity.py` re-estimates the quarterly model under 11 variants: instrument lags 0, 1, 2 and 4; 2 or 4 control lags; start 2005; end 2019; dropping windows that start in the GFC (2007–09) or COVID (2018–22); adding Australian interest rates and the NZD/AUD exchange rate; and adding NZ export growth. At 8 quarters GDP per person ranges from +1.16 to +2.78, and every Anderson–Rubin set excludes zero. Three variants have weak first stages (F ≈ 4: instrument lag 0, 2 control lags, end 2019). At 12 quarters several sets reach zero. GDP per hour ranges from −1.44 to −2.09. Results: `results/sensitivity_quarterly.csv`.
+   - The export result in point 1 means the exclusion restriction fails for at least one channel. Arguing the bias is downward covers only that channel; tourism, investment and confidence channels have unknown sign.
+7. **Not done:** the synthetic-control comparison with OECD countries around the 2020–22 closure, listed in the proposal as supporting evidence. It needs a cross-country quarterly GDP and population panel, and the closure coincides with very different pandemic policies everywhere.
 
 ## Files
 

@@ -2,7 +2,7 @@
 
 **Question:** Putnam (2007) argued that diversity lowers trust, at least in the short run. Did trust fall more in the parts of NZ that received the most migrants?
 
-**Short answer:** No.
+**Short answer:** No diversity penalty detected, but the data have almost no power to detect one: five comparable region groups, two survey waves and a changed question. The exact permutation p-value for the slope is 0.53 (`../small_sample_inference.py`). Treat this as descriptive.
 - **Trust fell everywhere between 2016 and 2023,** and it fell least in Auckland and Canterbury, two of the regions with the most arrivals.
   - Auckland, with 29 arrivals per 100 residents, fell 7 points.
   - The rest of the South Island, with 14 per 100, fell 13 points.

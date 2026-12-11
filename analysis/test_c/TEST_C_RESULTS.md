@@ -2,18 +2,20 @@
 
 **Question.** Over the rest of their lives, do migrants to New Zealand pay more in tax than they use in public spending? If not, which migrants, and from what age at arrival?
 
+> **Revised 11 Dec 2026 after external review.** These figures are outputs of a model, not measurements. They depend on earnings gaps by visa taken from Australian data, average-cost allocation of shared spending, and assumptions on mortality, onward emigration, discounting and NZ Super eligibility. Matching Treasury's aggregate tax share checks the total, not the visa-specific profiles. A fiscal balance is not a person's net value to New Zealand. The average after the Test E correction is **+$78k**; +$81k below is the pre-correction figure.
+
 **Short answer.**
-- **The typical residence migrant is a clear lifetime net contributor.**
+- **Under the central assumptions, the typical residence migrant is a lifetime net fiscal contributor.**
   - On average, a residence approval since mid-2016 is worth **+$81,000** (present value, 2018/19 dollars). Across all scenarios the range is **+$51k to +$131k**.
   - An NZ-born newborn under the same accounting comes to **−$26,000**.
-- **Drain cases exist, and age and visa type predict them.**
+- **Net fiscal costs exist, and age and visa type predict them.**
   - Two groups are net negative at every adult age at arrival: **Parent-category** migrants and adult **refugee-quota** arrivals.
   - Family-stream and secondary arrivals turn negative if they arrive after about **40–45**. Skilled principals turn negative after about **60**.
   - Together these cover **about 11% of approved people** (6–30% depending on the scenario).
 - **The cut-off is an age effect, not a migrant effect.** The same accounting shows an NZ-born person aged 47 or over has a negative remaining lifetime balance.
   - After about age 50, a migrant arriving is *less* costly than an NZ-born person of the same age. The NZ Super residency rule delays their pension, and some leave again.
 
-So **H4 is supported**: most migrants are lifetime net contributors. **H5 is supported only in its weaker form.** Becoming a drain is not "very hard" for every migrant. It is confined to identifiable groups, chiefly late-age family arrivals and humanitarian intake. Those are deliberate non-economic choices, and the cost per person is known in advance.
+So **H4 is supported under the model's assumptions**: most migrants are lifetime net fiscal contributors in every scenario tried. **H5 is supported only in its weaker form.** Becoming a drain is not "very hard" for every migrant. It is confined to identifiable groups, chiefly late-age family arrivals and humanitarian intake. Those are deliberate non-economic choices, and the cost per person is known in advance.
 
 > **Revised by Test E (Pacific ballot).** The Pacific-quota row below assumes each adult earns 0.75 × the NZ average. Lottery evidence puts ballot migrants at about 0.47 × (principal) and much less for spouses, and a household model with Working for Families and housing support makes a typical ballot family a net cost of about −$350k (−$88k per person) at every age. With that correction the average residence approval falls from +$81k to +$78k, and the share of approved people in net-negative groups rises from 11% to 13%. See `../test_e/TEST_E_RESULTS.md`.
 

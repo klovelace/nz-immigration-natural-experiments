@@ -7,7 +7,7 @@
 - **Per leaver:** across the actual age mix of leavers, including children and older people, the average loss is **$83,000**.
 - **Per year:** about 40,000 New Zealanders move to Australia each year, so one year's leavers cost the Crown about **$3.3bn** over their lifetimes.
 - **Older leavers save NZ money.** From their early 50s on, NZ is better off when someone leaves, because it then pays only a partial pension abroad.
-- **Immigration more than makes up for it.** One year's residence approvals are worth about **+$4.6bn** under the Test C model. About 41,000 approvals, roughly 70% of a normal year, would offset one year's loss to Australia.
+- **Immigration more than makes up for it.** One year's residence approvals are worth about **+$4.4bn** under the Test C model after the Test E correction (+$4.6bn before it). About 42,700 approvals, roughly 75% of a normal year, would offset one year's loss to Australia. These are model outputs and inherit all of Test C's assumptions.
 - **What this means for your hypothesis:** the people NZ loses are fiscally valuable, which is the mirror image of your claim. Immigration is what keeps that loss from showing up in the books.
 
 ![Test H](fig_transtasman.png)

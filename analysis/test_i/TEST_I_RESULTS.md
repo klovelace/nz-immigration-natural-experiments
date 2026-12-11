@@ -2,11 +2,11 @@
 
 **Question:** In Denmark and Austria, areas that received more refugees or immigrants swung toward anti-immigration parties. Did NZ First, the party most associated with cutting immigration, gain more in electorates that received more migrants?
 
-**Short answer:** No sign of a local backlash.
+**Short answer:** No clear local NZ First vote response detected. Vote share is not a direct measure of attitudes to immigration, and predicted exposure fails its census validation for 2020–23 (section 1).
 - **NZ First gained least where the most migrants arrived.** Between 2020 and 2023 its vote rose 5.7 points in the third of electorates with the fewest predicted arrivals, but only 1.6 points in the third with the most. The same pattern holds in 2014→2017, when NZ First fell nationally.
 - **This doesn't separate new arrivals from existing communities.** The places that got the most new migrants are the places that already had the most migrants (correlation 0.97). Holding the 2013 migrant population fixed, new arrivals have **no detectable effect** either way. The 95% intervals run from about −0.2 to +0.3 points per extra arrival per 100 residents.
 - **What the evidence does show:** NZ First's vote grew least in electorates that already had large migrant communities, before any new arrivals are counted.
-- **For your hypothesis:** this isn't an economic test. But a common objection is that "even if it pays, it causes a political backlash", and NZ's electorate data don't support that. The places that live with the most immigration are the ones least drawn to the anti-immigration party.
+- **For your hypothesis:** this isn't an economic test. But a common objection is that "even if it pays, it causes a political backlash", and NZ's electorate vote data show no sign of it locally, with upper bounds of about +0.3 points per arrival per 100. Attitudes and national politics are not measured.
 
 ![Test I](fig_nzfirst_vs_arrivals.png)
 

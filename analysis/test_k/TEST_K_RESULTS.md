@@ -2,7 +2,7 @@
 
 **Question:** Skilled migrants are often credited with starting businesses and boosting innovation. Do districts that receive more migrants see more new businesses?
 
-**Short answer:** Migrants add new businesses roughly **in proportion to the people they add, not more**.
+**Short answer:** No effect on business formation detected beyond population scaling, but the interval (−1.5% to +2.4% per arrival per 100) is compatible with sizeable positive or negative effects. The point estimate is roughly **in proportion to the people migrants add, not more**.
 - **Overall:** one extra arrival per 100 residents (about +1% population) raises new business locations by about **+0.5%** (95% CI −1.5% to +2.4%). That is in line with the +1% expected if new businesses simply scale with population. The interval rules out a large entrepreneurial boost.
 - **By industry:** the new businesses are in **transport and delivery (+10%), accommodation and food (+6%) and administrative services (+4%)**. There are **fewer** new professional and technical firms (−3%, not quite significant).
 - **What this can't test:** the innovation half of the hypothesis (patents, R&D, high-growth firms) needs firm-level data in Stats NZ's secure research data system (the IDI).

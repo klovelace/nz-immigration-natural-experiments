@@ -7,7 +7,7 @@ Replication files for a study of fifteen hypotheses about the economic and socia
 - shift-share predicted arrivals by district;
 - a lifetime fiscal model.
 
-**Status: draft, not yet reviewed.**
+**Status:** revised on 11 Dec 2026 after an external review. The synthesis now separates causal designs from associations and model results, reports weak-instrument-robust and small-sample intervals, and labels Tests F–O as exploratory. Test D's identification is treated as unresolved.
 
 - **Findings:** [`analysis/SYNTHESIS.md`](analysis/SYNTHESIS.md).
 - **Original plan and hypotheses:** [`analysis/STUDY_PROPOSAL.md`](analysis/STUDY_PROPOSAL.md).
@@ -25,7 +25,7 @@ Replication files for a study of fifteen hypotheses about the economic and socia
 | F | Does migrant labour slow automation? | `analysis/test_f/` | [results](analysis/test_f/TEST_F_RESULTS.md) |
 | G | Does Australian demand raise NZ training? | `analysis/test_g/` | [results](analysis/test_g/TEST_G_RESULTS.md) |
 | H | Fiscal cost of emigration to Australia | `analysis/test_h/` | [results](analysis/test_h/TEST_H_RESULTS.md) |
-| I | Do arrivals cause a local anti-immigration vote? | `analysis/test_i/` | [results](analysis/test_i/TEST_I_RESULTS.md) |
+| I | Is NZ First's vote associated with local arrivals? | `analysis/test_i/` | [results](analysis/test_i/TEST_I_RESULTS.md) |
 | J | Crime | `analysis/test_j/crime.py` | [results](analysis/test_j/TEST_J_RESULTS.md) |
 | K | New businesses | `analysis/test_k/firms.py` | [results](analysis/test_k/TEST_K_RESULTS.md) |
 | L | School crowding | `analysis/test_l/schools.py` | [results](analysis/test_l/TEST_L_RESULTS.md) |

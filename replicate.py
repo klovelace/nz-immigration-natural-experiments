@@ -27,7 +27,7 @@ STEPS = {
     "B": ["test_b/build_panel.py", "test_b/models.py", "test_b/build_regional.py",
           "test_b/models_regional.py", "test_b/charts.py", "test_b/charts_regional.py"],
     "C": ["test_c/lifetime_model.py", "test_c/charts.py"],
-    "D": ["test_d/build_panel.py", "test_d/models.py", "test_d/charts.py"],
+    "D": ["test_d/build_panel.py", "test_d/models.py", "test_d/sensitivity.py", "test_d/charts.py"],
     "E": ["test_e/ballot_fiscal.py", "test_e/microdata.py", "test_e/charts.py", "test_e/charts_microdata.py"],
     "F": ["test_f/build_panel.py", "test_f/models.py", "test_f/charts.py"],
     "G": ["test_g/brain_gain.py", "test_g/charts.py"],
@@ -40,7 +40,7 @@ STEPS = {
     "N": ["test_n/trust.py"],
     "O": ["test_o/second_gen.py"],
 }
-CHARTS = ["charts_jkmn.py", "charts_lo.py", "synthesis_chart.py"]
+CHARTS = ["small_sample_inference.py", "charts_jkmn.py", "charts_lo.py", "synthesis_chart.py"]
 NEEDS_MICRODATA = {"test_e/microdata.py", "test_e/charts_microdata.py"}
 MICRODATA = ROOT / "raw" / "world bank" / "WLD_2013_LTIMS_v01_M_CSV"
 

@@ -2,12 +2,12 @@
 
 **Question:** Do areas that receive more migrants see more crime?
 
-**Short answer:** No. During the 2023–25 migrant surge, recorded victimisations **did not rise faster** where more migrants arrived.
-- **Overall:** −0.5% per extra predicted arrival per 100 residents (95% CI −1.3% to +0.3%). That is below the roughly +1% expected if crime simply scaled with population.
+**Short answer:** No relative increase detected. During the 2023–25 migrant surge, recorded victimisations **did not rise faster** where more migrants arrived. The outcome is recorded victimisations in approximately mapped police areas, not offending by migrant status.
+- **Overall:** −0.5% per extra predicted arrival per 100 residents (95% CI −1.3% to +0.3% with HC1 errors). With only 28 units, small-sample inference is wider: HC3 CI −2.7% to +1.8%, permutation p = 0.66 (`../small_sample_inference.py`). That interval still includes the roughly +1% expected if crime simply scaled with population.
 - **By thirds:** areas in the most-exposed third saw victimisations **fall 1%** between 2022 and 2025. The least-exposed third saw a **rise of 3%**.
 - **No offence type** rises significantly with arrivals. Burglary falls (−2.9%, SE 0.7).
 - **A simpler year-by-year comparison** shows a small positive link (+3.8%). That comes entirely from a 2022 crime spike in Auckland and other big cities, when the border was still closed. The placebo test shows this: crime rose more in 2021→22 in the areas that would later get more migrants, before any of those migrants arrived.
-- **For your hypothesis:** there is no evidence that immigration raises crime. This matches the international evidence for economic migrants (Bell, Fasani & Machin 2013, for the UK).
+- **For your hypothesis:** no relative increase in recorded victimisations is detected in the surge period; larger increases, above about +2% per arrival per 100, are ruled out. This matches the international evidence for economic migrants (Bell, Fasani & Machin 2013, for the UK).
 
 ![Test J](fig_crime.png)
 

@@ -152,7 +152,7 @@ Net: about **−$16,500 a year** while the children are dependent. After they le
    - Their NZ-born children, excluded by convention, will mostly be NZ-raised taxpayers. On average-cost accounting they are also negative at birth, as in Test C.
 4. **The programme is small.** About 1,400 ballot approvals a year, about 2.6% of residence approvals.
    - That intake has a present value of about **−$122 million**.
-   - All residence approvals in an average year have a present value of about **+$4.3 billion** under Test C's central case, after this correction.
+   - All residence approvals in an average year (56,800, the 2017–25 average) have a present value of about **+$4.4 billion** under Test C's central case, after this correction.
    - The Pacific ballot works more like a development and foreign-policy programme than an economic migration stream, and the fiscal price is visible and bounded.
 
 **Updated map of who is a lifetime net cost** (Test C plus this test): Parent-category arrivals, adult refugees, family and secondary arrivals after about 40–45, skilled principals after about 60, and **Pacific ballot households at any age**.
