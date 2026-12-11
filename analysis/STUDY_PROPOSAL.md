@@ -174,6 +174,18 @@ All of these reuse Test A's district measure of predicted migrant arrivals, with
   - Design: price the gap with the Test C lifetime model, assuming a 30–70% earnings premium for leaving school with UE.
   - Partial only, because ethnicity doesn't identify the second generation.
 
+### Tests P–Q: follow-ups proposed by the external review (added 11 Dec 2026)
+Both were added after the review, after the main results were known, so they are exploratory.
+- **Test P: housing demand vs the ability to build (H16)** — **done (inconclusive), see `test_p/TEST_P_RESULTS.md`.**
+  - Data: rental bonds by small area (SA2), 1993–2026; HUD district house prices, rents, land-value shares and consents; census crowding 2013/18/23.
+  - Design: small-area and district changes over three-year windows on predicted arrivals, with area and district × window fixed effects, interacted with pre-2014 supply constraints (land share of value, past consents per new household).
+  - Would support a supply bottleneck: larger rent and price responses where land is scarce or building lagged.
+- **Test Q: alternative instruments for GDP (H1b)** — **done (not confirmed), see `test_q/TEST_Q_RESULTS.md`.**
+  - Data: World Bank unemployment and growth by country; OECD quarterly GDP and population; NZ arrivals by country of last residence.
+  - Design: (a) an origin-country push instrument in Test D's local-projection IV, excluding Australia; (b) a synthetic control for NZ around the 2020–22 border closure.
+  - Would confirm Test D: a valid, strong push instrument giving a similar GDP-per-person effect, and NZ GDP per person falling behind its synthetic when migration stopped.
+  - Needs IDI or policy-level data (not done): visa-rule changes by subcategory.
+
 **Data not yet checked:**
 - I haven't confirmed that the economy files already downloaded contain the industry and regional breakdowns. A scan of the large Stats NZ files timed out.
 - Rental bond data by TA and regional house prices still need to be downloaded. Free house prices by TA are limited; options are the QV house price index or REINZ medians.

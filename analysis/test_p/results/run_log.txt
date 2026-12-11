@@ -1,0 +1,93 @@
+Constraints: land share for 72 districts (mean 0.44); building response for 51 (median 1.76 consents per new household)
+corr(land share, building response) = -0.22
+Predicted arrivals per 100 residents by window (SA2 mean, sd): {'2014-17': {'mean': 7.19, 'std': 5.18}, '2017-20': {'mean': 7.31, 'std': 4.88}, '2020-23': {'mean': 7.68, 'std': 5.82}, '2023-26': {'mean': 9.29, 'std': 6.7}}
+
+SA2 rent panel: 936 SA2s, 2953 SA2-windows, 63 districts
+
+District panel: 67 districts x 4 windows; price data for 267 district-windows
+
+Crowding panel: 66 districts x 2 census periods; national crowded share 2013: 1.5%, 2018: 1.9%, 2023: 2.0%
+
+                                                                       model              term      b     se      lo     hi     p    n
+                                                   SA2 rents, window FE only              expo -0.380  0.107  -0.591 -0.170 0.000 2953
+                                             SA2 rents, district x window FE              expo -0.164  0.040  -0.241 -0.086 0.000 2953
+                             SA2 rents, district x window FE, x land_share_z              expo -0.447  0.072  -0.587 -0.307 0.000 2949
+                             SA2 rents, district x window FE, x land_share_z expo:land_share_z  0.202  0.044   0.115  0.289 0.000 2949
+                             SA2 rents, district x window FE, x build_resp_z              expo -0.398  0.085  -0.563 -0.232 0.000 1834
+                             SA2 rents, district x window FE, x build_resp_z expo:build_resp_z  0.047  0.114  -0.177  0.271 0.681 1834
+                                      SA2 rents, district FE, window 2014-17              expo  0.066  0.034  -0.001  0.132 0.054  854
+                                      SA2 rents, district FE, window 2017-20              expo -0.695  0.027  -0.748 -0.643 0.000  817
+                                      SA2 rents, district FE, window 2020-23              expo -0.247  0.067  -0.378 -0.116 0.000  763
+                                      SA2 rents, district FE, window 2023-26              expo  0.145  0.036   0.074  0.216 0.000  519
+                      SA2 rents, district FE, window 2014-17, x land_share_z              expo -0.047  0.192  -0.423  0.329 0.806  853
+                      SA2 rents, district FE, window 2014-17, x land_share_z expo:land_share_z  0.082  0.117  -0.147  0.311 0.483  853
+                      SA2 rents, district FE, window 2017-20, x land_share_z              expo -0.805  0.115  -1.032 -0.579 0.000  816
+                      SA2 rents, district FE, window 2017-20, x land_share_z expo:land_share_z  0.080  0.070  -0.057  0.218 0.253  816
+                      SA2 rents, district FE, window 2020-23, x land_share_z              expo -0.780  0.134  -1.042 -0.518 0.000  762
+                      SA2 rents, district FE, window 2020-23, x land_share_z expo:land_share_z  0.377  0.087   0.206  0.548 0.000  762
+                      SA2 rents, district FE, window 2023-26, x land_share_z              expo -0.056  0.347  -0.735  0.624 0.872  518
+                      SA2 rents, district FE, window 2023-26, x land_share_z expo:land_share_z  0.137  0.220  -0.295  0.569 0.534  518
+                                    SA2 rents, SA2 FE + district x window FE              expo  1.407  0.241   0.934  1.881 0.000 2840
+                    SA2 rents, SA2 FE + district x window FE, x land_share_z              expo -0.238  1.403  -2.987  2.512 0.865 2836
+                    SA2 rents, SA2 FE + district x window FE, x land_share_z expo:land_share_z  1.134  0.881  -0.592  2.861 0.198 2836
+                    SA2 rents, SA2 FE + district x window FE, excl. Auckland              expo  0.156  1.255  -2.304  2.616 0.901 1914
+                        SA2 rents, SA2 FE + district x window FE, unweighted              expo  0.766  0.171   0.431  1.100 0.000 2840
+Placebo: SA2 rents on NEXT window's arrivals (SA2 FE + district x window FE)              expo -1.547  0.250  -2.038 -1.057 0.000 2309
+Placebo: SA2 rents on NEXT window's arrivals (SA2 FE + district x window FE)          expo_now  1.937  0.304   1.341  2.533 0.000 2309
+                             SA2 rents, district x window FE, excl. Auckland              expo -0.394  0.084  -0.559 -0.229 0.000 2003
+                 Placebo: 2014-17 SA2 rents on 2023-26 arrivals, district FE              expo  0.055  0.026   0.004  0.106 0.035  854
+                                                             District d_rent              expo -1.050  0.104  -1.254 -0.845 0.000  262
+                                             District d_rent, excl. Auckland              expo -1.778  0.306  -2.376 -1.179 0.000  258
+                                                District d_rent, district FE              expo -0.740  1.471  -3.623  2.142 0.615  262
+                                District d_rent, district FE, excl. Auckland              expo -4.131  7.383 -18.601 10.340 0.576  258
+                                    District d_rent, district FE, unweighted              expo -3.260  4.133 -11.360  4.840 0.430  262
+                                District d_rent, district FE, x land_share_z              expo -5.746  6.646 -18.773  7.281 0.387  262
+                                District d_rent, district FE, x land_share_z expo:land_share_z  3.977  5.020  -5.862 13.817 0.428  262
+                                             District d_rent, x land_share_z              expo -1.883  0.275  -2.421 -1.344 0.000  262
+                                             District d_rent, x land_share_z expo:land_share_z  0.615  0.198   0.228  1.003 0.002  262
+                                             District d_rent, x land_share_z      land_share_z -2.449  0.838  -4.091 -0.807 0.003  262
+                                District d_rent, district FE, x build_resp_z              expo -2.384  7.487 -17.058 12.290 0.750  204
+                                District d_rent, district FE, x build_resp_z expo:build_resp_z  6.494  5.328  -3.948 16.936 0.223  204
+                                             District d_rent, x build_resp_z              expo -1.917  0.370  -2.643 -1.192 0.000  204
+                                             District d_rent, x build_resp_z expo:build_resp_z -1.198  0.664  -2.500  0.104 0.071  204
+                                             District d_rent, x build_resp_z      build_resp_z  4.194  2.033   0.208  8.179 0.039  204
+                                                            District d_price              expo -1.070  0.062  -1.191 -0.950 0.000  267
+                                            District d_price, excl. Auckland              expo -1.275  0.251  -1.767 -0.783 0.000  263
+                                               District d_price, district FE              expo  5.167  1.963   1.320  9.014 0.008  267
+                               District d_price, district FE, excl. Auckland              expo  5.368 11.365 -16.907 27.644 0.637  263
+                                   District d_price, district FE, unweighted              expo  2.726  6.315  -9.651 15.104 0.666  267
+                               District d_price, district FE, x land_share_z              expo  6.902 10.330 -13.345 27.149 0.504  264
+                               District d_price, district FE, x land_share_z expo:land_share_z -1.377  7.646 -16.363 13.608 0.857  264
+                                            District d_price, x land_share_z              expo -1.174  0.219  -1.604 -0.744 0.000  264
+                                            District d_price, x land_share_z expo:land_share_z  0.224  0.146  -0.061  0.509 0.124  264
+                                            District d_price, x land_share_z      land_share_z -1.986  0.723  -3.404 -0.569 0.006  264
+                               District d_price, district FE, x build_resp_z              expo  8.712 10.714 -12.288 29.712 0.416  204
+                               District d_price, district FE, x build_resp_z expo:build_resp_z 15.424  7.372   0.975 29.874 0.036  204
+                                            District d_price, x build_resp_z              expo -1.406  0.274  -1.943 -0.869 0.000  204
+                                            District d_price, x build_resp_z expo:build_resp_z -1.120  0.524  -2.147 -0.094 0.032  204
+                                            District d_price, x build_resp_z      build_resp_z  4.247  1.767   0.784  7.711 0.016  204
+                                                   District consents_per1000              expo  0.338  0.092   0.158  0.518 0.000  264
+                                   District consents_per1000, excl. Auckland              expo  0.457  0.552  -0.625  1.539 0.408  260
+                                      District consents_per1000, district FE              expo  2.015  0.515   1.005  3.025 0.000  264
+                      District consents_per1000, district FE, excl. Auckland              expo  0.466  1.700  -2.866  3.797 0.784  260
+                          District consents_per1000, district FE, unweighted              expo -0.112  1.330  -2.720  2.495 0.933  264
+                      District consents_per1000, district FE, x land_share_z              expo  1.474  1.919  -2.286  5.235 0.442  264
+                      District consents_per1000, district FE, x land_share_z expo:land_share_z  0.429  1.355  -2.226  3.085 0.751  264
+                                   District consents_per1000, x land_share_z              expo -0.033  0.355  -0.730  0.663 0.925  264
+                                   District consents_per1000, x land_share_z expo:land_share_z  0.004  0.205  -0.397  0.405 0.983  264
+                                   District consents_per1000, x land_share_z      land_share_z  1.998  0.728   0.571  3.425 0.006  264
+                      District consents_per1000, district FE, x build_resp_z              expo  1.628  1.759  -1.819  5.075 0.355  204
+                      District consents_per1000, district FE, x build_resp_z expo:build_resp_z  3.630  2.836  -1.930  9.189 0.201  204
+                                   District consents_per1000, x build_resp_z              expo  0.336  0.491  -0.627  1.298 0.494  204
+                                   District consents_per1000, x build_resp_z expo:build_resp_z  0.547  0.636  -0.699  1.794 0.389  204
+                                   District consents_per1000, x build_resp_z      build_resp_z -2.835  2.197  -7.142  1.472 0.197  204
+                                                          Crowding d_crowded              expo -0.056  0.006  -0.068 -0.044 0.000  130
+                                          Crowding d_crowded, x land_share_z              expo -0.059  0.018  -0.094 -0.024 0.001  130
+                                          Crowding d_crowded, x land_share_z expo:land_share_z  0.001  0.010  -0.019  0.021 0.954  130
+                                             Crowding d_crowded, district FE              expo  0.227  0.078   0.074  0.381 0.004  130
+                             Crowding d_crowded, district FE, excl. Auckland              expo  0.311  0.174  -0.030  0.653 0.074  128
+                                                              Crowding d_ppb              expo -0.002  0.000  -0.003 -0.002 0.000  130
+                                              Crowding d_ppb, x land_share_z              expo -0.001  0.001  -0.003  0.000 0.084  130
+                                              Crowding d_ppb, x land_share_z expo:land_share_z -0.000  0.000  -0.001  0.000 0.308  130
+                                                 Crowding d_ppb, district FE              expo  0.021  0.003   0.014  0.027 0.000  130
+                                 Crowding d_ppb, district FE, excl. Auckland              expo  0.026  0.010   0.006  0.046 0.012  128

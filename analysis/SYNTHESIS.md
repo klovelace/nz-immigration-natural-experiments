@@ -1,4 +1,4 @@
-# Immigration in New Zealand: what Tests A–O found (revised 11 Dec 2026)
+# Immigration in New Zealand: what Tests A–Q found (revised 11 Dec 2026)
 
 **The hypothesis tested:** adding people to the economy is a net benefit, and it is very hard for an immigrant to become an economic "drain".
 
@@ -16,6 +16,7 @@ Why the conclusion has to stay qualified:
 - **The effect on GDP per person is not securely identified.** Test D's quarterly estimate is positive and survives every sample, lag and control variant tried. But its instrument, Australian unemployment, could also reach NZ through trade, tourism, investment and confidence, and controls cannot rule those channels out.
   - The same design finds output per hour falls and residential investment rises sharply.
   - That is a mixed outcome, not a clean gain.
+  - Two alternative designs (Test Q) don't settle it. An origin-country "push" instrument either repeats Test D's pattern while riding the same global cycle, or is weak. The 2020–22 border closure, compared with other OECD economies, is too noisy and too confounded by COVID policy to confirm or reject the effect.
 - **The fiscal results are model outputs, not measurements.** They depend on:
   - earnings gaps by visa borrowed from Australian data;
   - spreading shared public spending evenly per person;
@@ -47,7 +48,7 @@ Why the conclusion has to stay qualified:
   - **Desc.** = descriptive comparison.
 - **Status:**
   - **Planned** = A–E, set out in `STUDY_PROPOSAL.md` before estimation. They were not formally pre-registered.
-  - **Exploratory** = F–O, added during the study.
+  - **Exploratory** = F–Q, added during the study. P and Q follow the external review's proposals.
 - **Smallest effect ruled out:** what the upper or lower end of the 95% interval excludes.
 
 | | Hypothesis | Test, design, status | Finding | Estimate (95% CI) | Smallest effect ruled out |
@@ -67,6 +68,8 @@ Why the conclusion has to stay qualified:
 | H12 | Locals move up when migrants arrive | M · RF, census · Exploratory | Inconclusive | European degree share +0.15 points per arrival per 100 with predicted, +0.02 (SE 0.02) with actual arrivals; "no qualification" also rises | — |
 | H13 | Diversity lowers trust | N · Desc., 5 region groups · Exploratory | No penalty detected; no power to detect one | Slope +0.17 points per arrival per 100; exact permutation p = 0.53 | Nothing at conventional levels |
 | H14 | Migrants strain public services | L · RF and IV · Exploratory | No lasting rise in pupils per teacher; brief lag | RF −0.1% [−0.6, +0.3]; IV +0.5% (SE 0.2) | Lasting rises above 0.3% per arrival per 100 |
+| H16 | Housing costs rise most where supply is constrained | P · RF, ~900 small areas and 67 districts · Exploratory | Inconclusive: cross-area comparisons have the wrong sign; within-area estimates are positive but Auckland-driven and fail a lead placebo; constraint interactions inconsistent | Same small area over time +1.4% [0.9, 1.9] rent per arrival per 100 (excl. Auckland +0.2 [−2.3, 2.6]); district crowding +0.23 points [0.07, 0.38] | — |
+| H1b | GDP effect survives other sources of variation | Q · IV (origin-country push) + synthetic control (border closure) · Exploratory | Not confirmed or overturned. Push instrument weak or tied to the same global cycle; the two instruments are mutually inconsistent; border closure too noisy | Push (origin unemployment, lag 8): GDP per person +1.8 [AR 0.9, 9.1], F 6. Border closure: population −2.9% vs synthetic, GDP per person +2.4% (placebo range −7.2 to +6.5) | Nothing beyond about ±5% per person from the closure |
 | H15 | Migrants' children are strong contributors | O · Desc. + Model · Exploratory | Partial: higher school attainment for Asian and MELAA leavers, lower for Pacific | UE 65% Asian, 24% Pacific, 41% all; priced at +$35k / −$25k vs average child *if* a 30–70% earnings premium is assumed | Not a statistical estimate |
 
 **Units and conventions:**
@@ -104,6 +107,14 @@ Three variants have weak first stages (F about 4): instrument lag 0, two control
 - **Estimates above +1 are implausibly large for a lasting productivity gain.** They are more consistent with short-run demand from new residents.
 - **Mixed composition.** Output per hour falls (−1.6 [−2.6, −1.1]) in every variant. Residential investment rises 11–15%.
 
+**Alternative designs (Test Q):**
+- **Origin-country push instrument** (2002–06 arrival shares by country, Australia excluded, × World Bank unemployment or growth):
+  - With the expected sign (origin unemployment, 8-quarter lag) it reproduces Test D: GDP per person +1.8 [AR 0.9, 9.1], output per hour −1.3. But it is weak (F 6) and correlates 0.48 with Australian unemployment. It collapses when NZ's main export markets are dropped or Australia is controlled.
+  - The strong version (origin GDP growth, F 16) gives +0.5 [0.2, 1.3], but more migrants come when the world grows faster, so it isn't a push.
+  - Used together with Australian unemployment, no single effect fits both (empty Anderson–Rubin sets).
+- **Border closure 2020–22, synthetic control against 37 OECD economies:** NZ's population fell 2.9% behind the synthetic. GDP per person was +2.4% ahead, not behind, but the placebo range is −7.2% to +6.5%, and NZ's elimination strategy confounds the comparison.
+- **Together:** no design gives an independent confirmation of Test D's gain per person. Every estimable design shows output per hour falling in the short run.
+
 **Test F:** industries that lost the most migrants in the 2020–22 closure did not invest more in capital (−0.3% [−1.1, +0.5]). This argues against the idea that cheap migrant labour delays automation, at least over 2–5 years.
 
 ---
@@ -125,7 +136,14 @@ This is the strongest causal result in the study. It supports "migrants filled r
 - **What the design can't see:** shift-share exposure assumes old settlement patterns don't independently predict local rent growth, which is demanding for Auckland. The design is also blind to a national effect.
 - **National prices:** Test D finds real house prices rising, but with a weak first stage (F 4.5).
 
-The housing cost is therefore *likely* national and borne by renters and buyers generally, but this study does not measure its size.
+**Housing at finer geography (Test P):**
+- **Comparing different small areas** gives *slower* rent growth where more migrants were predicted (−0.4% per arrival per 100), even within districts. Long-standing migrant areas (central Auckland, inner cities) were on weaker rent trends.
+- **Following the same area over time** gives +1.4% [0.9, 1.9] per arrival per 100 over three years, close to Test A. It falls to +0.2 [−2.3, +2.6] without Auckland. A lead placebo also fails, because next window's arrivals "predict" this window's rents.
+- **Districts over time:** house prices +5.2% [1.3, 9.0] and consents +2.0 per 1,000 a year. Both lose significance without Auckland.
+- **Supply constraints:** the interactions with land share and past building response don't line up consistently with the supply-constraint story.
+- **Crowding** (households with more than two people per bedroom) rose +0.23 points [0.07, 0.38] per arrival per 100 between censuses. This is the one result that roughly survives dropping Auckland.
+
+The housing cost is therefore *likely* national and borne by renters and buyers generally, perhaps partly through crowding, but this study does not measure its size. Public area data and shift-share exposure can't separate migrant demand from persistent local trends.
 
 ---
 
@@ -225,7 +243,7 @@ Average lifetime balance by stream, central case, per person:
 |---|---|---|---|
 | Workers in temporary-migrant industries | Locals didn't fill jobs when migrants left; small, temporary wage rise | Strong | B |
 | NZ as a whole | GDP per person up in the short run; output per hour down | Weak: identification unresolved | D |
-| Renters and buyers | Likely national house-price pressure; no local rent effect detected | Weak for national, moderate for local | A, D |
+| Renters and buyers | Likely national house-price pressure; no reliable local rent effect; some sign of more crowding | Weak for national, moderate for local | A, D, P |
 | The Crown, per migrant | +$118k per skilled-stream migrant; −$72k to −$158k for the three non-economic streams | Model-dependent | C, E |
 | Migrants | Large gains: ballot winners earn about 3.7 times their Tongan income | Strong (random ballot) | E |
 | The Crown, from emigration to Australia | About −$3.3bn a year, more than offset by a year of approvals | Model-dependent | H |
@@ -248,12 +266,14 @@ Average lifetime balance by stream, central case, per person:
 | K, L: Firms, schools | Strong first stage, 66 districts | Indirect outcomes; L measures staffing only |
 | I: Politics | Many electorates | Exposure fails 2020–23 census validation; new arrivals not separable from established communities |
 | J: Crime | Large inflow, placebo test | 28 units; wide small-sample interval; victimisations not offending |
+| P: Housing and supply | ~900 small areas, like-for-like rents, constraint measures | Within-place estimates Auckland-driven; lead placebo fails; crude crowding measure |
+| Q: Alternative GDP designs | Independent of Australia by construction (push); cross-country comparison (closure) | Push instrument weak or common-cycle; closure confounded by COVID policy, placebo noise ±5% |
 | M, N, O | Descriptive | M: census data breaks. N: 5 groups. O: ethnicity ≠ generation, earnings premium assumed |
 
 **What would most change the conclusions:**
 - **Stats NZ IDI data.** Linked tax and benefit records by visa and years since arrival would replace the modelled lifetimes. They would also identify the true second generation and founders' birthplace.
-- **A second instrument for Test D,** or a cross-country synthetic control around the 2020–22 closure, to test the exclusion restriction.
-- **A national housing-supply design,** using upzoning (the Auckland Unitary Plan, the 2021 medium-density rules).
+- **A credible second instrument for Test D.** Test Q's push instrument and border-closure comparison were tried and fell short. Visa-rule changes by subcategory (points thresholds, the 2021 one-off residence visa, the Green List) are the remaining candidates.
+- **A national housing-supply design,** using upzoning (the Auckland Unitary Plan, the 2021 medium-density rules) with parcel-level consent data. Test P shows area-level shift-share can't do this.
 - **Temporary migrants in the fiscal model.**
 
 ---
@@ -276,6 +296,8 @@ Primary specification first, then the alternatives reported in each write-up. In
 | K: new business locations per arrival per 100 | IV +0.45 [−1.5, +2.4] | OLS +0.7 (0.5); RF +2.2 (2.8); population-weighted +0.6 (0.7); excl. Auckland and Queenstown −1.3 |
 | L: pupils per teacher per arrival per 100 | RF weighted −0.1% [−0.6, +0.3] | Unweighted +0.3 (0.6); IV +0.5 (0.2); excl. Auckland and Queenstown +0.1 (0.9); first-year lag +1.1 (0.5) then −1.1 (1.0) |
 | M: European degree share | +0.15 (0.03) with 2013 level | Actual arrivals 2018–23 +0.02 (0.02) |
+| P: small-area rent growth per arrival per 100 | Same area over time +1.41 [0.93, 1.88] | Unweighted +0.77 [0.43, 1.10]; excl. Auckland +0.16 [−2.30, 2.62]; lead placebo −1.55 [−2.04, −1.06]; cross-area −0.38, within district −0.16 |
+| Q: GDP per person, push instrument, 8 quarters | Origin unemployment lag 8: +1.77 [AR 0.92, 9.06], F 6 | 12 quarters +1.50 [0.51, 3.75]; excl. export markets F 0.4; Australia controlled F 4 (wrong sign); origin growth +0.51 [0.18, 1.25] F 16 (wrong sign); both instruments: empty AR sets |
 | N: change in high trust | Slope +0.17, 5 groups | Exact permutation p 0.53; 12 regions in 2023, low trust vs overseas-born share, correlation −0.73 (cross-section) |
 
 Small-sample checks: [`small_sample_inference.py`](small_sample_inference.py) → `small_sample_inference.csv`. Test D variants: [`test_d/sensitivity.py`](test_d/sensitivity.py) → `test_d/results/sensitivity_quarterly.csv`.
@@ -301,6 +323,8 @@ Small-sample checks: [`small_sample_inference.py`](small_sample_inference.py) �
 | M: Moving up | [`test_m/TEST_M_RESULTS.md`](test_m/TEST_M_RESULTS.md) | `test_m/fig_qualifications.png` |
 | N: Trust | [`test_n/TEST_N_RESULTS.md`](test_n/TEST_N_RESULTS.md) | `test_n/fig_trust.png` |
 | O: Migrants' children | [`test_o/TEST_O_RESULTS.md`](test_o/TEST_O_RESULTS.md) | `test_o/fig_second_generation.png` |
+| P: Housing and supply | [`test_p/TEST_P_RESULTS.md`](test_p/TEST_P_RESULTS.md) | `test_p/fig_housing_supply.png` |
+| Q: Alternative GDP designs | [`test_q/TEST_Q_RESULTS.md`](test_q/TEST_Q_RESULTS.md) | `test_q/fig_push_instrument.png`, `fig_border_synth.png` |
 | This synthesis | `SYNTHESIS.md` | `fig_synthesis_fiscal_map.png` |
 
 The original plan is in [`STUDY_PROPOSAL.md`](STUDY_PROPOSAL.md); data sources are in `../DATA_SOURCES.md`.

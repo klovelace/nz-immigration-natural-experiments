@@ -39,8 +39,10 @@ STEPS = {
     "M": ["test_m/upgrading.py"],
     "N": ["test_n/trust.py"],
     "O": ["test_o/second_gen.py"],
+    "P": ["test_p/housing_supply.py"],
+    "Q": ["test_q/push_iv.py", "test_q/synth_border.py"],
 }
-CHARTS = ["small_sample_inference.py", "charts_jkmn.py", "charts_lo.py", "synthesis_chart.py"]
+CHARTS = ["small_sample_inference.py", "charts_jkmn.py", "charts_lo.py", "charts_pq.py", "synthesis_chart.py"]
 NEEDS_MICRODATA = {"test_e/microdata.py", "test_e/charts_microdata.py"}
 MICRODATA = ROOT / "raw" / "world bank" / "WLD_2013_LTIMS_v01_M_CSV"
 
@@ -60,7 +62,7 @@ def main(tests: list[str]) -> int:
     tests = [t.upper() for t in tests] or list(STEPS)
     failed = []
     plan = BUILD + [f"{A}/{s}" for t in tests for s in STEPS[t]]
-    if not tests or set(tests) == set(STEPS) or {"J", "K", "L", "M", "N", "O"} & set(tests):
+    if not tests or set(tests) == set(STEPS) or {"J", "K", "L", "M", "N", "O", "P", "Q"} & set(tests):
         plan += [f"{A}/{c}" for c in CHARTS]
     for script in plan:
         if script.removeprefix(f"{A}/") in NEEDS_MICRODATA and not MICRODATA.exists():

@@ -317,3 +317,36 @@ Gotchas:
 - **Auckland:** Auckland is split into local boards, written "Auckland- X" in the roll file and "Auckland - X" in the teacher file. Sum them to Auckland to match Test A.
 - **Coverage mismatch:** rolls cover all schools, but teacher counts cover only state and state-integrated schools.
 - **Ethnicity counts:** school-leaver ethnicity is total response, so a student with several ethnicities is counted in each.
+
+## 16. Housing and the ability to build (Test P)
+
+Downloaded on 11 Dec 2026 with the user's permission, except the HUD file, which the user downloaded because data.govt.nz blocks automated downloads.
+
+| File | Source | Size | Used for |
+|---|---|---|---|
+| `raw/tenancy_bonds_sa2/detailed_quarterly_2020_2026.csv` | [Tenancy Services rental bond data](https://www.tenancy.govt.nz/about-tenancy-services/data-and-statistics/rental-bond-data/), detailed quarterly tenancy, Q1 2020 to Q3 2026 | 12.8 MB | Small-area rents: bonds lodged, active and closed, and median, geometric-mean and quartile weekly rent by SA2 (2019) × dwelling type × bedrooms |
+| `raw/tenancy_bonds_sa2/detailed_quarterly_1993_2019.zip` | Same page, Q1 1993 to Q4 2019 (one 54 MB CSV inside) | 13.9 MB | Same, earlier years |
+| `raw/hud_urban_dev/all_dashboard_data_2026q3.zip` | [HUD Urban Development dashboard data](https://catalogue.data.govt.nz/dataset/urban-development) (CC BY 3.0 NZ); `TA.csv` and `Pop_consents.csv` inside | 0.6 MB | District real median sale price, real geometric-mean rent, mean land value / capital value; consents (12-month rolling) and new households (June years) |
+| `raw/figurenz_crowding/household_bedrooms_TA_counts_extract.csv` | Extract of Figure.NZ table [6Uz0MWq4aLYiQpn6](https://figure.nz/table/6Uz0MWq4aLYiQpn6): Census household composition by number of usual residents × bedrooms × district, 2013/2018/2023 (Stats NZ) | 9.8 MB (full table 90 MB, not committed) | Crowding. The extract keeps Count rows whose composition names a number of usual residents and whose bedroom category starts with a digit |
+
+Gotchas:
+- **Bond file layout:** `Location Id` is the SA2 code. `-99` is the national total and `NULL` is unallocated. Both are dropped. Rents are `NULL` when too few bonds were lodged.
+- **Two SA2 vintages:** the bond SA2s are 2019 vintage and the Test I exposure SA2s are 2023 vintage. Codes are joined directly, and SA2s that changed between vintages drop out (936 of about 2,300 remain after the bond-count filters).
+- **HUD district names:** these use "Wanganui"; the scripts map it to "Whanganui". HUD also has aggregates (Greater Christchurch and others), which are dropped.
+- **Missing Auckland in `Pop_consents.csv`:** the consents series has no usable pre-2010 Auckland values, so Auckland has no building-response measure.
+
+## 17. Alternative instruments for GDP (Test Q)
+
+Downloaded on 11 Dec 2026 with the user's permission.
+
+| File | Source | Size | Used for |
+|---|---|---|---|
+| `raw/worldbank_wdi/wdi_SL.UEM.TOTL.ZS.json` | World Bank API v2, `country/all/indicator/SL.UEM.TOTL.ZS?format=json&date=1990:2025&per_page=20000` (CC BY 4.0) | 2.4 MB | Unemployment, modelled ILO estimate, by country |
+| `raw/worldbank_wdi/wdi_NY.GDP.PCAP.KD.ZG.json` | Same API, `NY.GDP.PCAP.KD.ZG` | 2.2 MB | Real GDP per person growth, by country |
+| `raw/oecd_qna/qna_real_gdp_usdppp_all.csv` | OECD SDMX API, `OECD.SDD.NAD,DSD_NAMAIN1@DF_QNA,1.1`, key `Q.Y..S1.S1.B1GQ._Z._Z._Z.USD_PPP.LR.LA.T0102`, from 2000Q1 | 3.2 MB | Real GDP, USD PPP, chain-linked, seasonally adjusted, ~57 economies and aggregates |
+| `raw/oecd_qna/qna_population_all.csv` | OECD SDMX API, `DSD_NAMAIN1@DF_QNA_POP_EMPNC,1.1`, key `Q.N..S1.S1.POP._Z._Z._Z.PS._Z.N.T0110` | 2.4 MB | Quarterly population (not seasonally adjusted; smoothed in the script) |
+| `raw/oecd_qna/qna_hours_all.csv` | Same dataflow, key `Q.Y..S1.S1.EMP._Z._T._Z.PS._Z.N.T0110` | 1.6 MB | Employment in persons (mostly European coverage). Downloaded but not used; the filename is a misnomer |
+
+Gotchas:
+- **Country names:** NZ arrivals use names such as "China, People's Republic of" and "Korea, Republic of". `push_iv.py` maps them to World Bank names (`NAME_FIX`).
+- **OECD rate limit:** the API allows about 60 downloads an hour.
