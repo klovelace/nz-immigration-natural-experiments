@@ -1,0 +1,65 @@
+== 1. Lottery calibration (2018/19 NZD)
+Principal earnings: $466/wk in 2013-15 -> $27,298/yr (0.80 x full-time minimum wage; 0.47 x NZ average market income at 35-39)
+Spouse and others: $13,347/yr; household earned income $40,645/yr (0.36 x two NZ-average adults aged 30-39)
+Test C's Pacific-quota adult: employment 1.0 x earnings 0.75 x NZ average = about $43,268/yr at 35-39
+
+== 2. Annual account of the central household (principal 33, spouse 31, children 2 and 6 on arrival)
+(per household still in New Zealand; ysa = years since arrival)
+ ysa  income_tax  nzs_tax  other_rev  indirect     wff  housing  benefits     nzs  health_educ_public  earnings      net
+   0      5199.0      0.0    15011.0    2370.0     0.0      0.0       0.0     0.0             19186.0   40645.0   3393.0
+   1      5196.0      0.0    15002.0    3387.0 14384.0      0.0       0.0     0.0             19175.0   40621.0  -9974.0
+   2      5192.0      0.0    14993.0    3989.0 14375.0   5193.0    3332.0     0.0             18668.0   40595.0 -17394.0
+   5      5181.0      0.0    14960.0    3973.0 14342.0   5181.0    3229.0     0.0             18134.0   40506.0 -16771.0
+   9      5161.0      0.0    14905.0    3944.0 14284.0   5161.0    3026.0     0.0             18019.0   40351.0 -16480.0
+  15      5115.0      0.0    14778.0    4125.0  9487.0   5113.0    2386.0     0.0             18069.0   39998.0 -11037.0
+  25      4219.0      0.0    14343.0    3055.0     0.0      0.0    3004.0     0.0             18562.0   33919.0     51.0
+  35      2091.0   5537.0    13270.0    4228.0     0.0      0.0       0.0 32568.0             21194.0   19435.0 -28636.0
+  45       677.0   5082.0    10782.0    2896.0     0.0      0.0       0.0 29894.0             24146.0    6451.0 -34604.0
+
+== 3. Lifetime NPV, central
+Adults (incl. all family transfers): -318,210; children who arrive with them: -32,269; household -350,478; per person -87,620
+Same family with NZ-average earnings for their ages ($57,690 + $55,090), no housing support: adults 216,522, household 184,253
+
+== 4. Break-even principal earnings (spouse at lottery ratio 0.49); lottery-observed $27,298
+  adults: $57,992/yr ($1,115/wk; 1.69 x FT minimum wage); observed / break-even = 0.47
+  household: $60,833/yr ($1,170/wk; 1.77 x FT minimum wage); observed / break-even = 0.45
+
+== 5. Scenarios
+                                              adults  children  household  per_person  breakeven_principal  observed_over_breakeven
+scenario                                                                                                                           
+central                                      -318.21    -32.27    -350.48      -87.62                60.83                     0.45
+no housing support                           -273.33    -32.27    -305.60      -76.40                56.88                     0.48
+housing support $200/wk                      -363.09    -32.27    -395.36      -98.84                64.78                     0.42
+benefit use as Pacific Access (0.8x)         -302.66    -32.27    -334.92      -83.73                59.46                     0.46
+benefit use as Samoan Quota (1.8x)           -341.54    -32.27    -373.81      -93.45                62.89                     0.43
+other revenue follows income tax             -530.90   -146.62    -677.52     -169.38                70.73                     0.39
+marginal cost of public goods                -264.82     28.50    -236.32      -59.08                50.90                     0.54
+no other revenue, no shared spending         -392.45   -116.77    -509.22     -127.30                76.97                     0.35
+no children                                  -140.70      0.00    -140.70      -70.35                47.15                     0.58
+one child (age 4)                            -262.96    -16.56    -279.52      -93.17                55.19                     0.49
+three children (2, 6, 10)                    -346.03     -8.29    -354.32      -70.86                61.32                     0.45
+two more children born in NZ (years 2 and 5) -467.28    -32.27    -499.55     -124.89                69.85                     0.39
+single principal, no spouse                   -47.04      0.00     -47.04      -47.04                37.64                     0.73
+children earn 80% of NZ average as adults    -318.21   -106.74    -424.95     -106.24                67.45                     0.40
+health use 1.2x                              -354.89    -32.27    -387.16      -96.79                64.06                     0.43
+no onward emigration                         -564.46      6.15    -558.31     -139.58                66.45                     0.41
+real discount 2%                             -421.27     -8.55    -429.83     -107.46                63.62                     0.43
+real discount 5%                             -203.55    -72.34    -275.89      -68.97                59.83                     0.46
+both adults full-time minimum wage           -136.38    -32.27    -168.65      -42.16                  NaN                      NaN
+Test C assumption (0.75 x NZ average each)    -29.09    -32.27     -61.36      -15.34                  NaN                      NaN
+
+Check: Treasury total WFF 2018/19 $2.57bn.
+  WFF for a working couple with 2 children, family income $30,000: $14,393
+  WFF for a working couple with 2 children, family income $40,000: $14,393
+  WFF for a working couple with 2 children, family income $50,000: $12,568
+  WFF for a working couple with 2 children, family income $60,000: $10,068
+  WFF for a working couple with 2 children, family income $80,000: $5,068
+  WFF for a working couple with 2 children, family income $100,000: $68
+
+NZ-born family with the same earnings and children (no stand-down, no emigration): adults -570,773, household -564,627
+
+== 6. Test C cohort with ballot households priced by this test
+Pacific-quota approvals since Jul 2016: 14,439 of 564,351 (2.6%)
+Average residence approval: Test C $81,011 -> $78,184; share of approved people in negative cells 10.8% -> 13.1%
+Months of approvals: 2016-07 to 2026-10 (10.3 years)
+PV of a year's ballot intake (~1,397 people): $-122m; PV of all residence approvals in an average year: $4.27bn

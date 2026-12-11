@@ -1,0 +1,23 @@
+date,event,type,expected_effect,verified
+1973-01-01,Trans-Tasman Travel Arrangement formalises free movement between NZ and Australia,bilateral,NZ-Australia flows largely unrestricted,no
+1974-11-01,British and Irish citizens lose preferential entry (permits required),restriction,fewer UK arrivals,no
+1987-11-01,Immigration Act 1987 after 1986 policy review: source-country preference removed,liberalisation,diversification toward Asia,no
+1991-11-01,Points system (General Skills Category) introduced,liberalisation,more skilled and Asian migrants,no
+1995-10-01,Points pass mark and English-language requirements tightened,restriction,fewer skilled residence approvals,no
+2001-02-26,Australia restricts welfare and citizenship access for newly arriving NZ citizens (Special Category Visa),external,reduced NZ-to-Australia settlement incentives,no
+2002-07-01,Pacific Access Category ballot introduced (Samoan Quota dates from 1970),new pathway,Pacific residence arrivals,no
+2003-12-01,Skilled Migrant Category replaces General Skills (expression-of-interest selection),restructure,shift to job-offer-based skilled migrants,no
+2007-04-01,Recognised Seasonal Employer (RSE) scheme begins,new pathway,Pacific seasonal workers in horticulture,no
+2010-11-29,Immigration Act 2009 comes into force,legal framework,administrative,no
+2017-08-14,SMC remuneration thresholds introduced,restriction,fewer low-wage skilled residence approvals,no
+2020-03-19,COVID-19 border closure to non-residents,shock,arrivals collapse,no
+2020-07-01,Refugee quota raised to 1500,humanitarian,more quota refugees (delayed by COVID),no
+2021-09-30,One-off 2021 Resident Visa announced (~165000 eligible),regularisation,spike in residence grants 2022-23 without new arrivals,no
+2022-07-04,Accredited Employer Work Visa launches and Green List introduced; border fully reopens 31 July 2022,restructure,surge in temporary work arrivals,no
+2023-10-09,SMC points system reset (6-point threshold),restructure,changes skilled residence mix,no
+2024-04-07,AEWV tightened (English and skills requirements and shorter stays for low-skill roles),restriction,fewer low-skill work arrivals,no
+2025-04-01,Active Investor Plus visa relaunched with lower thresholds,liberalisation,more investor migrants,no
+2025-09-29,Parent Boost visitor visa opens (5-year renewable),new pathway,more parent arrivals,no
+2025-12-08,Global Workforce Seasonal Visa and other seasonal visas open,new pathway,more seasonal workers,partly (search)
+2026-03-09,47 occupations added to National Occupation List; median wage set at NZD 35.00 per hour,adjustment,broader AEWV eligibility,partly (search)
+2026-08-24,SMC adds skilled-work-experience and trades/technician residence pathways,liberalisation,more work-to-residence transitions,partly (search)

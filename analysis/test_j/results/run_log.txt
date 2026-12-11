@@ -1,0 +1,51 @@
+Test A TAs not mapped to a police area: []
+28 area units; national victimisations by year:
+       total  violent  property
+Year                           
+2021  300972    80975    219997
+2022  363594    84717    278877
+2023  390572    92070    298502
+2024  381112    91000    290112
+2025  359871    93130    266741
+
+== Log points per extra predicted arrival per 100 residents (benchmark ~ +0.01 if crime scales with population)
+ offence                     model       b     se   n
+   total panel: log victimisations  0.0382 0.0129 140
+   total  panel: log rate per 1000  0.0500 0.0128 140
+   total      long diff 2022->2025 -0.0047 0.0040  28
+   total        placebo 2021->2022  0.0161 0.0044  28
+ violent panel: log victimisations  0.0241 0.0164 140
+ violent  panel: log rate per 1000  0.0359 0.0159 140
+ violent      long diff 2022->2025  0.0024 0.0051  28
+ violent        placebo 2021->2022  0.0080 0.0047  28
+property panel: log victimisations  0.0346 0.0137 140
+property  panel: log rate per 1000  0.0464 0.0135 140
+property      long diff 2022->2025 -0.0047 0.0047  28
+property        placebo 2021->2022  0.0160 0.0055  28
+ assault panel: log victimisations  0.0253 0.0172 140
+ assault  panel: log rate per 1000  0.0371 0.0164 140
+ assault      long diff 2022->2025  0.0017 0.0056  28
+ assault        placebo 2021->2022  0.0086 0.0050  28
+   theft panel: log victimisations  0.0228 0.0177 140
+   theft  panel: log rate per 1000  0.0346 0.0169 140
+   theft      long diff 2022->2025  0.0005 0.0056  28
+   theft        placebo 2021->2022  0.0084 0.0056  28
+burglary panel: log victimisations  0.0319 0.0136 140
+burglary  panel: log rate per 1000  0.0437 0.0147 140
+burglary      long diff 2022->2025 -0.0288 0.0072  28
+burglary        placebo 2021->2022  0.0300 0.0068  28
+  sexual panel: log victimisations -0.0559 0.0171 140
+  sexual  panel: log rate per 1000 -0.0441 0.0191 140
+  sexual      long diff 2022->2025 -0.0101 0.0063  28
+  sexual        placebo 2021->2022 -0.0034 0.0047  28
+ robbery panel: log victimisations  0.0204 0.0385 140
+ robbery  panel: log rate per 1000  0.0321 0.0382 140
+ robbery      long diff 2022->2025  0.0214 0.0119  28
+ robbery        placebo 2021->2022  0.0066 0.0132  28
+
+== Victimisations 2022 -> 2025 by thirds of predicted arrivals 2023-25
+        arrivals_per100  change_pct  units
+third                                     
+fewest             1.57        2.74   10.0
+middle             2.20        1.39    9.0
+most               5.52       -1.05    9.0

@@ -1,0 +1,53 @@
+== Sample: Tongan PAC ballot winners in NZ, long survey (World Bank LTIMS 2013-14)
+Households 133; interviewed 2013-2014; years since arrival (assumed arrival mid-2004) 9-10
+With spouse 84%; arrived children per household 0.95; NZ-born children 0.98; adult dependants who arrived 18+ 0.02; other relatives left out 42 people
+Principal earnings (2018/19 $, last week x 52): mean $24,873, median $26,384, zero for 5%
+Spouse earnings: mean $13,385; spouses with earnings 65%
+Household earnings incl. all members: mean $39,103, median $38,696; max $93,808
+
+== Lifetime fiscal balance by household, central assumptions (2018/19 $, PV 3%)
+               household: mean   -312,322  p10   -516,446  p25   -415,024  median   -317,892  p75   -218,916  p90    -75,586  share >0  2.3%
+  household_incl_nz_born: mean   -344,885  p10   -604,259  p25   -488,218  median   -343,942  p75   -232,014  p90    -75,586  share >0  2.3%
+              per_person: mean   -113,462  p10   -190,873  p25   -146,089  median   -112,513  p75    -76,980  p90    -39,453  share >0  2.3%
+                  adults: mean   -300,682  p10   -487,721  p25   -403,320  median   -310,560  p75   -225,139  p90    -75,586  share >0  2.3%
+Sum over the 133 households: $-41.5m (excl. NZ-born children), $-45.9m (incl.)
+
+Households with a positive balance: 3
+ household_id     e_p     e_s  spouse kids nz_born_kids  household
+         1003 42214.0     0.0   False   ()           ()    38679.0
+         1006 34005.0     0.0   False   ()           ()     7178.0
+         1047 42214.0 35764.0    True   ()           ()    56229.0
+
+By principal + spouse earnings (2018/19 $):
+            n       mean  share_pos
+earn_band                          
+<30k       55 -327255.18       0.00
+30-40k     32 -323311.38       0.03
+40-50k     29 -318537.38       0.03
+50-60k     14 -250441.82       0.00
+60k+        3 -150035.44       0.33
+
+By number of children (arrived + born in NZ):
+                 n       mean  share_pos
+children_total                          
+0               28  -86264.30       0.11
+1               33 -254820.27       0.00
+2               29 -341544.62       0.00
+3               20 -435125.88       0.00
+4               23 -526395.39       0.00
+
+== Sensitivity: mean household balance and share positive
+                                  mean $k  median $k  % >0  mean incl NZ-born $k  % >0 incl  per person $k
+scenario                                                                                                  
+central                            -312.3     -317.9   2.3                -344.9        2.3         -113.5
+earnings = past-12-month average   -326.4     -327.2   1.5                -358.9        1.5         -119.7
+arrived 2 years later (ysa 7)      -310.6     -328.6   2.3                -338.1        2.3         -108.9
+arrived 2 years earlier (ysa 11)   -311.3     -305.3   3.0                -349.0        3.0         -119.3
+no housing support                 -273.3     -272.2   2.3                -305.9        2.3          -99.0
+benefit use 0.8x                   -297.1     -303.8   3.0                -329.7        3.0         -107.0
+marginal cost of public goods      -233.3     -239.1   6.0                -240.5        6.0          -85.6
+other revenue follows income tax   -563.3     -558.1   0.0                -658.4        0.0         -209.0
+children earn 80% of NZ average    -348.7     -352.9   2.3                -408.1        2.3         -122.3
+no onward emigration               -532.1     -551.1   0.0                -553.7        0.0         -203.9
+
+Averages-based Test E household (lottery means): -350,478

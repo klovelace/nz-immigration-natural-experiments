@@ -1,0 +1,7 @@
+step,cv_r2,gain
+"baseline (raw features, ridge)",-70.55897838965649,
+nzd_per_aud x unemployment_rate,-12.13209784694558,58.4268805427109
+rolling_5(house_price_growth_yoy),-8.643291140249925,3.488806706695656
+real_hourly_earnings_growth_yoy x unemployment_rate,-7.9213416709399045,0.7219494693100207
+participation_rate^2,-3.725835664204115,4.195506006735789
+yeo_johnson(real_hourly_earnings_growth_yoy),-3.700374631274579,0.025461032929536255

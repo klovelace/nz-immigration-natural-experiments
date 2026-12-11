@@ -1,0 +1,1151 @@
+year,citizenship,citizenship_group,arrivals,departures,net,arrivals_se,departures_se,net_se,provisional
+2001,Africa and the Middle East,country,8684.0,823.0,7861.0,0.0,0.0,0.0,False
+2001,All countries,total,114597.0,84332.0,30265.0,0.0,0.0,0.0,False
+2001,All countries excluding New Zealand,non_nz_total,85644.0,27290.0,58354.0,0.0,0.0,0.0,False
+2001,Americas,country,4444.0,2982.0,1462.0,0.0,0.0,0.0,False
+2001,Argentina,country,113.0,67.0,46.0,0.0,0.0,0.0,False
+2001,Asia,country,43548.0,9552.0,33996.0,0.0,0.0,0.0,False
+2001,Australia,country,5634.0,4359.0,1275.0,0.0,0.0,0.0,False
+2001,Brazil,country,233.0,97.0,136.0,0.0,0.0,0.0,False
+2001,Canada,country,873.0,606.0,267.0,0.0,0.0,0.0,False
+2001,Chile,country,162.0,53.0,109.0,0.0,0.0,0.0,False
+2001,China,country,16679.0,1493.0,15186.0,0.0,0.0,0.0,False
+2001,Czechia,country,85.0,64.0,21.0,0.0,0.0,0.0,False
+2001,Europe,country,15152.0,7609.0,7543.0,0.0,0.0,0.0,False
+2001,Fiji,country,4032.0,329.0,3703.0,0.0,0.0,0.0,False
+2001,France,country,780.0,565.0,215.0,0.0,0.0,0.0,False
+2001,Germany,country,896.0,553.0,343.0,0.0,0.0,0.0,False
+2001,Hong Kong,country,900.0,389.0,511.0,0.0,0.0,0.0,False
+2001,India,country,6317.0,645.0,5672.0,0.0,0.0,0.0,False
+2001,Indonesia,country,763.0,474.0,289.0,0.0,0.0,0.0,False
+2001,Ireland,country,525.0,344.0,181.0,0.0,0.0,0.0,False
+2001,Italy,country,155.0,103.0,52.0,0.0,0.0,0.0,False
+2001,Japan,country,2242.0,1572.0,670.0,0.0,0.0,0.0,False
+2001,Malaysia,country,1558.0,815.0,743.0,0.0,0.0,0.0,False
+2001,Nepal,country,126.0,44.0,82.0,0.0,0.0,0.0,False
+2001,Netherlands,country,642.0,511.0,131.0,0.0,0.0,0.0,False
+2001,New Zealand,nz,28953.0,57042.0,-28089.0,0.0,0.0,0.0,False
+2001,North Africa and the Middle East,country,1745.0,333.0,1412.0,0.0,0.0,0.0,False
+2001,North-East Asia,country,28765.0,5696.0,23069.0,0.0,0.0,0.0,False
+2001,North-West Europe,country,12885.0,6967.0,5918.0,0.0,0.0,0.0,False
+2001,Oceania and Antartica excluding New Zealand,country,42765.0,63363.0,-20598.0,0.0,0.0,0.0,False
+2001,Pakistan,country,357.0,40.0,317.0,0.0,0.0,0.0,False
+2001,Philippines,country,1291.0,201.0,1090.0,0.0,0.0,0.0,False
+2001,Samoa,country,2295.0,634.0,1661.0,0.0,0.0,0.0,False
+2001,South Africa,country,4914.0,396.0,4518.0,0.0,0.0,0.0,False
+2001,South Korea,country,8022.0,1620.0,6402.0,0.0,0.0,0.0,False
+2001,South-East Asia,country,6673.0,2932.0,3741.0,0.0,0.0,0.0,False
+2001,Southern and Central Asia,country,8110.0,924.0,7186.0,0.0,0.0,0.0,False
+2001,Southern and Eastern Europe,country,2267.0,642.0,1625.0,0.0,0.0,0.0,False
+2001,Sri Lanka,country,760.0,133.0,627.0,0.0,0.0,0.0,False
+2001,Sub-Saharan Africa,country,6939.0,490.0,6449.0,0.0,0.0,0.0,False
+2001,Taiwan,country,902.0,594.0,308.0,0.0,0.0,0.0,False
+2001,Thailand,country,1067.0,904.0,163.0,0.0,0.0,0.0,False
+2001,Tonga,country,1121.0,612.0,509.0,0.0,0.0,0.0,False
+2001,UK,country,9034.0,4249.0,4785.0,0.0,0.0,0.0,False
+2001,USA,country,2782.0,1984.0,798.0,0.0,0.0,0.0,False
+2001,Vietnam,country,649.0,93.0,556.0,0.0,0.0,0.0,False
+2002,Africa and the Middle East,country,9464.0,830.0,8634.0,0.0,0.0,0.0,False
+2002,All countries,total,134046.0,73255.0,60791.0,0.0,0.0,0.0,False
+2002,All countries excluding New Zealand,non_nz_total,102468.0,27252.0,75216.0,0.0,0.0,0.0,False
+2002,Americas,country,5016.0,2826.0,2190.0,0.0,0.0,0.0,False
+2002,Argentina,country,250.0,30.0,220.0,0.0,0.0,0.0,False
+2002,Asia,country,57727.0,10469.0,47258.0,0.0,0.0,0.0,False
+2002,Australia,country,5879.0,3759.0,2120.0,0.0,0.0,0.0,False
+2002,Brazil,country,307.0,96.0,211.0,0.0,0.0,0.0,False
+2002,Canada,country,765.0,447.0,318.0,0.0,0.0,0.0,False
+2002,Chile,country,220.0,75.0,145.0,0.0,0.0,0.0,False
+2002,China,country,24867.0,1898.0,22969.0,0.0,0.0,0.0,False
+2002,Czechia,country,99.0,103.0,-4.0,0.0,0.0,0.0,False
+2002,Europe,country,17647.0,7369.0,10278.0,0.0,0.0,0.0,False
+2002,Fiji,country,3197.0,443.0,2754.0,0.0,0.0,0.0,False
+2002,France,country,863.0,585.0,278.0,0.0,0.0,0.0,False
+2002,Germany,country,895.0,503.0,392.0,0.0,0.0,0.0,False
+2002,Hong Kong,country,791.0,330.0,461.0,0.0,0.0,0.0,False
+2002,India,country,9887.0,680.0,9207.0,0.0,0.0,0.0,False
+2002,Indonesia,country,776.0,384.0,392.0,0.0,0.0,0.0,False
+2002,Ireland,country,597.0,365.0,232.0,0.0,0.0,0.0,False
+2002,Italy,country,198.0,295.0,-97.0,0.0,0.0,0.0,False
+2002,Japan,country,2047.0,1507.0,540.0,0.0,0.0,0.0,False
+2002,Malaysia,country,1792.0,660.0,1132.0,0.0,0.0,0.0,False
+2002,Nepal,country,99.0,26.0,73.0,0.0,0.0,0.0,False
+2002,Netherlands,country,672.0,407.0,265.0,0.0,0.0,0.0,False
+2002,New Zealand,nz,31578.0,46003.0,-14425.0,0.0,0.0,0.0,False
+2002,North Africa and the Middle East,country,2035.0,289.0,1746.0,0.0,0.0,0.0,False
+2002,North-East Asia,country,38298.0,6874.0,31424.0,0.0,0.0,0.0,False
+2002,North-West Europe,country,15003.0,6501.0,8502.0,0.0,0.0,0.0,False
+2002,Oceania and Antartica excluding New Zealand,country,44190.0,51760.0,-7570.0,0.0,0.0,0.0,False
+2002,Pakistan,country,431.0,46.0,385.0,0.0,0.0,0.0,False
+2002,Philippines,country,1804.0,236.0,1568.0,0.0,0.0,0.0,False
+2002,Samoa,country,1769.0,602.0,1167.0,0.0,0.0,0.0,False
+2002,South Africa,country,5100.0,422.0,4678.0,0.0,0.0,0.0,False
+2002,South Korea,country,9580.0,2533.0,7047.0,0.0,0.0,0.0,False
+2002,South-East Asia,country,7492.0,2632.0,4860.0,0.0,0.0,0.0,False
+2002,Southern and Central Asia,country,11937.0,963.0,10974.0,0.0,0.0,0.0,False
+2002,Southern and Eastern Europe,country,2644.0,868.0,1776.0,0.0,0.0,0.0,False
+2002,Sri Lanka,country,805.0,135.0,670.0,0.0,0.0,0.0,False
+2002,Sub-Saharan Africa,country,7429.0,541.0,6888.0,0.0,0.0,0.0,False
+2002,Taiwan,country,978.0,593.0,385.0,0.0,0.0,0.0,False
+2002,Thailand,country,1170.0,903.0,267.0,0.0,0.0,0.0,False
+2002,Tonga,country,1072.0,564.0,508.0,0.0,0.0,0.0,False
+2002,UK,country,10954.0,3921.0,7033.0,0.0,0.0,0.0,False
+2002,USA,country,3045.0,1954.0,1091.0,0.0,0.0,0.0,False
+2002,Vietnam,country,714.0,150.0,564.0,0.0,0.0,0.0,False
+2003,Africa and the Middle East,country,7323.0,961.0,6362.0,0.0,0.0,0.0,False
+2003,All countries,total,120591.0,79175.0,41416.0,0.0,0.0,0.0,False
+2003,All countries excluding New Zealand,non_nz_total,86699.0,34060.0,52639.0,0.0,0.0,0.0,False
+2003,Americas,country,5507.0,3190.0,2317.0,0.0,0.0,0.0,False
+2003,Argentina,country,162.0,83.0,79.0,0.0,0.0,0.0,False
+2003,Asia,country,40490.0,15728.0,24762.0,0.0,0.0,0.0,False
+2003,Australia,country,6885.0,3839.0,3046.0,0.0,0.0,0.0,False
+2003,Brazil,country,591.0,139.0,452.0,0.0,0.0,0.0,False
+2003,Canada,country,868.0,497.0,371.0,0.0,0.0,0.0,False
+2003,Chile,country,273.0,115.0,158.0,0.0,0.0,0.0,False
+2003,China,country,15199.0,4225.0,10974.0,0.0,0.0,0.0,False
+2003,Czechia,country,285.0,91.0,194.0,0.0,0.0,0.0,False
+2003,Europe,country,19597.0,8155.0,11442.0,0.0,0.0,0.0,False
+2003,Fiji,country,3066.0,540.0,2526.0,0.0,0.0,0.0,False
+2003,France,country,922.0,778.0,144.0,0.0,0.0,0.0,False
+2003,Germany,country,998.0,736.0,262.0,0.0,0.0,0.0,False
+2003,Hong Kong,country,663.0,367.0,296.0,0.0,0.0,0.0,False
+2003,India,country,7403.0,991.0,6412.0,0.0,0.0,0.0,False
+2003,Indonesia,country,622.0,417.0,205.0,0.0,0.0,0.0,False
+2003,Ireland,country,723.0,367.0,356.0,0.0,0.0,0.0,False
+2003,Italy,country,220.0,152.0,68.0,0.0,0.0,0.0,False
+2003,Japan,country,2060.0,1740.0,320.0,0.0,0.0,0.0,False
+2003,Malaysia,country,1786.0,823.0,963.0,0.0,0.0,0.0,False
+2003,Nepal,country,87.0,21.0,66.0,0.0,0.0,0.0,False
+2003,Netherlands,country,738.0,333.0,405.0,0.0,0.0,0.0,False
+2003,New Zealand,nz,33892.0,45115.0,-11223.0,0.0,0.0,0.0,False
+2003,North Africa and the Middle East,country,1714.0,381.0,1333.0,0.0,0.0,0.0,False
+2003,North-East Asia,country,25493.0,11351.0,14142.0,0.0,0.0,0.0,False
+2003,North-West Europe,country,17212.0,7297.0,9915.0,0.0,0.0,0.0,False
+2003,Oceania and Antartica excluding New Zealand,country,47668.0,51140.0,-3472.0,0.0,0.0,0.0,False
+2003,Pakistan,country,310.0,64.0,246.0,0.0,0.0,0.0,False
+2003,Philippines,country,1493.0,213.0,1280.0,0.0,0.0,0.0,False
+2003,Samoa,country,2019.0,608.0,1411.0,0.0,0.0,0.0,False
+2003,South Africa,country,3996.0,439.0,3557.0,0.0,0.0,0.0,False
+2003,South Korea,country,6763.0,4438.0,2325.0,0.0,0.0,0.0,False
+2003,South-East Asia,country,6104.0,3054.0,3050.0,0.0,0.0,0.0,False
+2003,Southern and Central Asia,country,8893.0,1323.0,7570.0,0.0,0.0,0.0,False
+2003,Southern and Eastern Europe,country,2385.0,858.0,1527.0,0.0,0.0,0.0,False
+2003,Sri Lanka,country,581.0,170.0,411.0,0.0,0.0,0.0,False
+2003,Sub-Saharan Africa,country,5609.0,580.0,5029.0,0.0,0.0,0.0,False
+2003,Taiwan,country,777.0,569.0,208.0,0.0,0.0,0.0,False
+2003,Thailand,country,860.0,957.0,-97.0,0.0,0.0,0.0,False
+2003,Tonga,country,1206.0,596.0,610.0,0.0,0.0,0.0,False
+2003,UK,country,12826.0,4262.0,8564.0,0.0,0.0,0.0,False
+2003,USA,country,3121.0,2091.0,1030.0,0.0,0.0,0.0,False
+2003,Vietnam,country,511.0,273.0,238.0,0.0,0.0,0.0,False
+2004,Africa and the Middle East,country,5717.0,1150.0,4567.0,0.0,0.0,0.0,False
+2004,All countries,total,103496.0,89356.0,14140.0,0.0,0.0,0.0,False
+2004,All countries excluding New Zealand,non_nz_total,72325.0,38360.0,33965.0,0.0,0.0,0.0,False
+2004,Americas,country,5315.0,3196.0,2119.0,0.0,0.0,0.0,False
+2004,Argentina,country,120.0,67.0,53.0,0.0,0.0,0.0,False
+2004,Asia,country,26307.0,19322.0,6985.0,0.0,0.0,0.0,False
+2004,Australia,country,7116.0,4356.0,2760.0,0.0,0.0,0.0,False
+2004,Brazil,country,689.0,238.0,451.0,0.0,0.0,0.0,False
+2004,Canada,country,832.0,497.0,335.0,0.0,0.0,0.0,False
+2004,Chile,country,300.0,141.0,159.0,0.0,0.0,0.0,False
+2004,China,country,6895.0,6509.0,386.0,0.0,0.0,0.0,False
+2004,Czechia,country,217.0,142.0,75.0,0.0,0.0,0.0,False
+2004,Europe,country,20798.0,8162.0,12636.0,0.0,0.0,0.0,False
+2004,Fiji,country,2937.0,518.0,2419.0,0.0,0.0,0.0,False
+2004,France,country,1079.0,847.0,232.0,0.0,0.0,0.0,False
+2004,Germany,country,1204.0,609.0,595.0,0.0,0.0,0.0,False
+2004,Hong Kong,country,551.0,409.0,142.0,0.0,0.0,0.0,False
+2004,India,country,4920.0,1275.0,3645.0,0.0,0.0,0.0,False
+2004,Indonesia,country,662.0,408.0,254.0,0.0,0.0,0.0,False
+2004,Ireland,country,798.0,427.0,371.0,0.0,0.0,0.0,False
+2004,Italy,country,171.0,106.0,65.0,0.0,0.0,0.0,False
+2004,Japan,country,1864.0,1790.0,74.0,0.0,0.0,0.0,False
+2004,Malaysia,country,1693.0,981.0,712.0,0.0,0.0,0.0,False
+2004,Nepal,country,74.0,51.0,23.0,0.0,0.0,0.0,False
+2004,Netherlands,country,608.0,346.0,262.0,0.0,0.0,0.0,False
+2004,New Zealand,nz,31171.0,50996.0,-19825.0,0.0,0.0,0.0,False
+2004,North Africa and the Middle East,country,1101.0,445.0,656.0,0.0,0.0,0.0,False
+2004,North-East Asia,country,14119.0,14497.0,-378.0,0.0,0.0,0.0,False
+2004,North-West Europe,country,18792.0,7249.0,11543.0,0.0,0.0,0.0,False
+2004,Oceania and Antartica excluding New Zealand,country,45350.0,57526.0,-12176.0,0.0,0.0,0.0,False
+2004,Pakistan,country,214.0,67.0,147.0,0.0,0.0,0.0,False
+2004,Philippines,country,1148.0,184.0,964.0,0.0,0.0,0.0,False
+2004,Samoa,country,2232.0,676.0,1556.0,0.0,0.0,0.0,False
+2004,South Africa,country,3395.0,536.0,2859.0,0.0,0.0,0.0,False
+2004,South Korea,country,4167.0,5285.0,-1118.0,0.0,0.0,0.0,False
+2004,South-East Asia,country,5617.0,3117.0,2500.0,0.0,0.0,0.0,False
+2004,Southern and Central Asia,country,6571.0,1708.0,4863.0,0.0,0.0,0.0,False
+2004,Southern and Eastern Europe,country,2006.0,913.0,1093.0,0.0,0.0,0.0,False
+2004,Sri Lanka,country,445.0,187.0,258.0,0.0,0.0,0.0,False
+2004,Sub-Saharan Africa,country,4616.0,705.0,3911.0,0.0,0.0,0.0,False
+2004,Taiwan,country,614.0,490.0,124.0,0.0,0.0,0.0,False
+2004,Thailand,country,913.0,886.0,27.0,0.0,0.0,0.0,False
+2004,Tonga,country,1594.0,611.0,983.0,0.0,0.0,0.0,False
+2004,UK,country,14113.0,4320.0,9793.0,0.0,0.0,0.0,False
+2004,USA,country,2911.0,2038.0,873.0,0.0,0.0,0.0,False
+2004,Vietnam,country,409.0,283.0,126.0,0.0,0.0,0.0,False
+2005,Africa and the Middle East,country,6306.0,1139.0,5167.0,0.0,0.0,0.0,False
+2005,All countries,total,103982.0,92716.0,11266.0,0.0,0.0,0.0,False
+2005,All countries excluding New Zealand,non_nz_total,73855.0,38064.0,35791.0,0.0,0.0,0.0,False
+2005,Americas,country,5889.0,3592.0,2297.0,0.0,0.0,0.0,False
+2005,Argentina,country,208.0,80.0,128.0,0.0,0.0,0.0,False
+2005,Asia,country,22749.0,17829.0,4920.0,0.0,0.0,0.0,False
+2005,Australia,country,6351.0,4609.0,1742.0,0.0,0.0,0.0,False
+2005,Brazil,country,1000.0,317.0,683.0,0.0,0.0,0.0,False
+2005,Canada,country,893.0,570.0,323.0,0.0,0.0,0.0,False
+2005,Chile,country,288.0,134.0,154.0,0.0,0.0,0.0,False
+2005,China,country,4936.0,5904.0,-968.0,0.0,0.0,0.0,False
+2005,Czechia,country,258.0,168.0,90.0,0.0,0.0,0.0,False
+2005,Europe,country,22187.0,8865.0,13322.0,0.0,0.0,0.0,False
+2005,Fiji,country,4527.0,505.0,4022.0,0.0,0.0,0.0,False
+2005,France,country,1059.0,832.0,227.0,0.0,0.0,0.0,False
+2005,Germany,country,1639.0,880.0,759.0,0.0,0.0,0.0,False
+2005,Hong Kong,country,479.0,336.0,143.0,0.0,0.0,0.0,False
+2005,India,country,4292.0,1344.0,2948.0,0.0,0.0,0.0,False
+2005,Indonesia,country,532.0,485.0,47.0,0.0,0.0,0.0,False
+2005,Ireland,country,756.0,459.0,297.0,0.0,0.0,0.0,False
+2005,Italy,country,205.0,110.0,95.0,0.0,0.0,0.0,False
+2005,Japan,country,1732.0,1644.0,88.0,0.0,0.0,0.0,False
+2005,Malaysia,country,1777.0,1059.0,718.0,0.0,0.0,0.0,False
+2005,Nepal,country,80.0,25.0,55.0,0.0,0.0,0.0,False
+2005,Netherlands,country,754.0,343.0,411.0,0.0,0.0,0.0,False
+2005,New Zealand,nz,30127.0,54652.0,-24525.0,0.0,0.0,0.0,False
+2005,North Africa and the Middle East,country,1271.0,400.0,871.0,0.0,0.0,0.0,False
+2005,North-East Asia,country,11486.0,12958.0,-1472.0,0.0,0.0,0.0,False
+2005,North-West Europe,country,20075.0,7975.0,12100.0,0.0,0.0,0.0,False
+2005,Oceania and Antartica excluding New Zealand,country,46847.0,61285.0,-14438.0,0.0,0.0,0.0,False
+2005,Pakistan,country,176.0,76.0,100.0,0.0,0.0,0.0,False
+2005,Philippines,country,1684.0,207.0,1477.0,0.0,0.0,0.0,False
+2005,Samoa,country,3529.0,695.0,2834.0,0.0,0.0,0.0,False
+2005,South Africa,country,3967.0,560.0,3407.0,0.0,0.0,0.0,False
+2005,South Korea,country,3745.0,4636.0,-891.0,0.0,0.0,0.0,False
+2005,South-East Asia,country,5937.0,3180.0,2757.0,0.0,0.0,0.0,False
+2005,Southern and Central Asia,country,5326.0,1691.0,3635.0,0.0,0.0,0.0,False
+2005,Southern and Eastern Europe,country,2112.0,890.0,1222.0,0.0,0.0,0.0,False
+2005,Sri Lanka,country,439.0,136.0,303.0,0.0,0.0,0.0,False
+2005,Sub-Saharan Africa,country,5035.0,739.0,4296.0,0.0,0.0,0.0,False
+2005,Taiwan,country,575.0,421.0,154.0,0.0,0.0,0.0,False
+2005,Thailand,country,766.0,771.0,-5.0,0.0,0.0,0.0,False
+2005,Tonga,country,1843.0,595.0,1248.0,0.0,0.0,0.0,False
+2005,UK,country,14921.0,4805.0,10116.0,0.0,0.0,0.0,False
+2005,USA,country,3077.0,2243.0,834.0,0.0,0.0,0.0,False
+2005,Vietnam,country,450.0,275.0,175.0,0.0,0.0,0.0,False
+2006,Africa and the Middle East,country,6475.0,1202.0,5273.0,0.0,0.0,0.0,False
+2006,All countries,total,110687.0,93974.0,16713.0,0.0,0.0,0.0,False
+2006,All countries excluding New Zealand,non_nz_total,80747.0,36631.0,44116.0,0.0,0.0,0.0,False
+2006,Americas,country,6529.0,3905.0,2624.0,0.0,0.0,0.0,False
+2006,Argentina,country,241.0,128.0,113.0,0.0,0.0,0.0,False
+2006,Asia,country,27464.0,15552.0,11912.0,0.0,0.0,0.0,False
+2006,Australia,country,6237.0,4736.0,1501.0,0.0,0.0,0.0,False
+2006,Brazil,country,1192.0,472.0,720.0,0.0,0.0,0.0,False
+2006,Canada,country,911.0,661.0,250.0,0.0,0.0,0.0,False
+2006,Chile,country,370.0,145.0,225.0,0.0,0.0,0.0,False
+2006,China,country,5507.0,5357.0,150.0,0.0,0.0,0.0,False
+2006,Czechia,country,301.0,146.0,155.0,0.0,0.0,0.0,False
+2006,Europe,country,23377.0,9157.0,14220.0,0.0,0.0,0.0,False
+2006,Fiji,country,4754.0,487.0,4267.0,0.0,0.0,0.0,False
+2006,France,country,1076.0,798.0,278.0,0.0,0.0,0.0,False
+2006,Germany,country,1549.0,729.0,820.0,0.0,0.0,0.0,False
+2006,Hong Kong,country,455.0,298.0,157.0,0.0,0.0,0.0,False
+2006,India,country,4478.0,1284.0,3194.0,0.0,0.0,0.0,False
+2006,Indonesia,country,537.0,472.0,65.0,0.0,0.0,0.0,False
+2006,Ireland,country,749.0,605.0,144.0,0.0,0.0,0.0,False
+2006,Italy,country,203.0,131.0,72.0,0.0,0.0,0.0,False
+2006,Japan,country,1741.0,1447.0,294.0,0.0,0.0,0.0,False
+2006,Malaysia,country,1960.0,946.0,1014.0,0.0,0.0,0.0,False
+2006,Nepal,country,102.0,37.0,65.0,0.0,0.0,0.0,False
+2006,Netherlands,country,789.0,367.0,422.0,0.0,0.0,0.0,False
+2006,New Zealand,nz,29940.0,57343.0,-27403.0,0.0,0.0,0.0,False
+2006,North Africa and the Middle East,country,1050.0,381.0,669.0,0.0,0.0,0.0,False
+2006,North-East Asia,country,12818.0,10970.0,1848.0,0.0,0.0,0.0,False
+2006,North-West Europe,country,21215.0,8243.0,12972.0,0.0,0.0,0.0,False
+2006,Oceania and Antartica excluding New Zealand,country,46834.0,64151.0,-17317.0,0.0,0.0,0.0,False
+2006,Pakistan,country,173.0,60.0,113.0,0.0,0.0,0.0,False
+2006,Philippines,country,4018.0,246.0,3772.0,0.0,0.0,0.0,False
+2006,Samoa,country,3431.0,775.0,2656.0,0.0,0.0,0.0,False
+2006,South Africa,country,4524.0,656.0,3868.0,0.0,0.0,0.0,False
+2006,South Korea,country,4546.0,3474.0,1072.0,0.0,0.0,0.0,False
+2006,South-East Asia,country,9099.0,2948.0,6151.0,0.0,0.0,0.0,False
+2006,Southern and Central Asia,country,5547.0,1634.0,3913.0,0.0,0.0,0.0,False
+2006,Southern and Eastern Europe,country,2162.0,914.0,1248.0,0.0,0.0,0.0,False
+2006,Sri Lanka,country,536.0,131.0,405.0,0.0,0.0,0.0,False
+2006,Sub-Saharan Africa,country,5425.0,821.0,4604.0,0.0,0.0,0.0,False
+2006,Taiwan,country,551.0,386.0,165.0,0.0,0.0,0.0,False
+2006,Thailand,country,1079.0,732.0,347.0,0.0,0.0,0.0,False
+2006,Tonga,country,1823.0,540.0,1283.0,0.0,0.0,0.0,False
+2006,UK,country,16119.0,5106.0,11013.0,0.0,0.0,0.0,False
+2006,USA,country,3391.0,2266.0,1125.0,0.0,0.0,0.0,False
+2006,Vietnam,country,335.0,251.0,84.0,0.0,0.0,0.0,False
+2007,Africa and the Middle East,country,8264.0,1233.0,7031.0,0.0,0.0,0.0,False
+2007,All countries,total,113450.0,102413.0,11037.0,0.0,0.0,0.0,False
+2007,All countries excluding New Zealand,non_nz_total,84456.0,37125.0,47331.0,0.0,0.0,0.0,False
+2007,Americas,country,6468.0,3764.0,2704.0,0.0,0.0,0.0,False
+2007,Argentina,country,302.0,97.0,205.0,0.0,0.0,0.0,False
+2007,Asia,country,31594.0,15355.0,16239.0,0.0,0.0,0.0,False
+2007,Australia,country,5988.0,4983.0,1005.0,0.0,0.0,0.0,False
+2007,Brazil,country,1382.0,502.0,880.0,0.0,0.0,0.0,False
+2007,Canada,country,858.0,626.0,232.0,0.0,0.0,0.0,False
+2007,Chile,country,566.0,153.0,413.0,0.0,0.0,0.0,False
+2007,China,country,5635.0,5220.0,415.0,0.0,0.0,0.0,False
+2007,Czechia,country,263.0,153.0,110.0,0.0,0.0,0.0,False
+2007,Europe,country,21110.0,9701.0,11409.0,0.0,0.0,0.0,False
+2007,Fiji,country,5263.0,470.0,4793.0,0.0,0.0,0.0,False
+2007,France,country,1024.0,833.0,191.0,0.0,0.0,0.0,False
+2007,Germany,country,1608.0,776.0,832.0,0.0,0.0,0.0,False
+2007,Hong Kong,country,420.0,313.0,107.0,0.0,0.0,0.0,False
+2007,India,country,5976.0,1297.0,4679.0,0.0,0.0,0.0,False
+2007,Indonesia,country,624.0,396.0,228.0,0.0,0.0,0.0,False
+2007,Ireland,country,744.0,571.0,173.0,0.0,0.0,0.0,False
+2007,Italy,country,211.0,160.0,51.0,0.0,0.0,0.0,False
+2007,Japan,country,1550.0,1508.0,42.0,0.0,0.0,0.0,False
+2007,Malaysia,country,2450.0,1080.0,1370.0,0.0,0.0,0.0,False
+2007,Nepal,country,91.0,19.0,72.0,0.0,0.0,0.0,False
+2007,Netherlands,country,584.0,423.0,161.0,0.0,0.0,0.0,False
+2007,New Zealand,nz,28994.0,65288.0,-36294.0,0.0,0.0,0.0,False
+2007,North Africa and the Middle East,country,1657.0,370.0,1287.0,0.0,0.0,0.0,False
+2007,North-East Asia,country,12686.0,10908.0,1778.0,0.0,0.0,0.0,False
+2007,North-West Europe,country,19146.0,8762.0,10384.0,0.0,0.0,0.0,False
+2007,Oceania and Antartica excluding New Zealand,country,46008.0,72357.0,-26349.0,0.0,0.0,0.0,False
+2007,Pakistan,country,241.0,52.0,189.0,0.0,0.0,0.0,False
+2007,Philippines,country,5665.0,278.0,5387.0,0.0,0.0,0.0,False
+2007,Samoa,country,3262.0,827.0,2435.0,0.0,0.0,0.0,False
+2007,South Africa,country,5635.0,680.0,4955.0,0.0,0.0,0.0,False
+2007,South Korea,country,4453.0,3490.0,963.0,0.0,0.0,0.0,False
+2007,South-East Asia,country,11359.0,2872.0,8487.0,0.0,0.0,0.0,False
+2007,Southern and Central Asia,country,7549.0,1575.0,5974.0,0.0,0.0,0.0,False
+2007,Southern and Eastern Europe,country,1964.0,939.0,1025.0,0.0,0.0,0.0,False
+2007,Sri Lanka,country,747.0,120.0,627.0,0.0,0.0,0.0,False
+2007,Sub-Saharan Africa,country,6607.0,863.0,5744.0,0.0,0.0,0.0,False
+2007,Taiwan,country,614.0,364.0,250.0,0.0,0.0,0.0,False
+2007,Thailand,country,1191.0,553.0,638.0,0.0,0.0,0.0,False
+2007,Tonga,country,1859.0,547.0,1312.0,0.0,0.0,0.0,False
+2007,UK,country,14272.0,5451.0,8821.0,0.0,0.0,0.0,False
+2007,USA,country,2882.0,2182.0,700.0,0.0,0.0,0.0,False
+2007,Vietnam,country,445.0,211.0,234.0,0.0,0.0,0.0,False
+2008,Africa and the Middle East,country,11218.0,1442.0,9776.0,0.0,0.0,0.0,False
+2008,All countries,total,119994.0,107723.0,12271.0,0.0,0.0,0.0,False
+2008,All countries excluding New Zealand,non_nz_total,90235.0,39592.0,50643.0,0.0,0.0,0.0,False
+2008,Americas,country,6620.0,4538.0,2082.0,0.0,0.0,0.0,False
+2008,Argentina,country,336.0,150.0,186.0,0.0,0.0,0.0,False
+2008,Asia,country,35247.0,16005.0,19242.0,0.0,0.0,0.0,False
+2008,Australia,country,5478.0,5027.0,451.0,0.0,0.0,0.0,False
+2008,Brazil,country,1206.0,740.0,466.0,0.0,0.0,0.0,False
+2008,Canada,country,965.0,667.0,298.0,0.0,0.0,0.0,False
+2008,Chile,country,622.0,217.0,405.0,0.0,0.0,0.0,False
+2008,China,country,6732.0,4840.0,1892.0,0.0,0.0,0.0,False
+2008,Czechia,country,210.0,221.0,-11.0,0.0,0.0,0.0,False
+2008,Europe,country,19616.0,10017.0,9599.0,0.0,0.0,0.0,False
+2008,Fiji,country,6098.0,594.0,5504.0,0.0,0.0,0.0,False
+2008,France,country,1099.0,827.0,272.0,0.0,0.0,0.0,False
+2008,Germany,country,1553.0,893.0,660.0,0.0,0.0,0.0,False
+2008,Hong Kong,country,470.0,289.0,181.0,0.0,0.0,0.0,False
+2008,India,country,8016.0,1449.0,6567.0,0.0,0.0,0.0,False
+2008,Indonesia,country,604.0,422.0,182.0,0.0,0.0,0.0,False
+2008,Ireland,country,858.0,522.0,336.0,0.0,0.0,0.0,False
+2008,Italy,country,245.0,136.0,109.0,0.0,0.0,0.0,False
+2008,Japan,country,1459.0,1462.0,-3.0,0.0,0.0,0.0,False
+2008,Malaysia,country,2014.0,1330.0,684.0,0.0,0.0,0.0,False
+2008,Nepal,country,142.0,18.0,124.0,0.0,0.0,0.0,False
+2008,Netherlands,country,561.0,446.0,115.0,0.0,0.0,0.0,False
+2008,New Zealand,nz,29759.0,68131.0,-38372.0,0.0,0.0,0.0,False
+2008,North Africa and the Middle East,country,2177.0,534.0,1643.0,0.0,0.0,0.0,False
+2008,North-East Asia,country,13239.0,10659.0,2580.0,0.0,0.0,0.0,False
+2008,North-West Europe,country,17651.0,8975.0,8676.0,0.0,0.0,0.0,False
+2008,Oceania and Antartica excluding New Zealand,country,47285.0,75718.0,-28433.0,0.0,0.0,0.0,False
+2008,Pakistan,country,326.0,39.0,287.0,0.0,0.0,0.0,False
+2008,Philippines,country,6580.0,433.0,6147.0,0.0,0.0,0.0,False
+2008,Samoa,country,3232.0,987.0,2245.0,0.0,0.0,0.0,False
+2008,South Africa,country,7831.0,714.0,7117.0,0.0,0.0,0.0,False
+2008,South Korea,country,4055.0,3664.0,391.0,0.0,0.0,0.0,False
+2008,South-East Asia,country,12002.0,3592.0,8410.0,0.0,0.0,0.0,False
+2008,Southern and Central Asia,country,10006.0,1754.0,8252.0,0.0,0.0,0.0,False
+2008,Southern and Eastern Europe,country,1965.0,1042.0,923.0,0.0,0.0,0.0,False
+2008,Sri Lanka,country,1091.0,143.0,948.0,0.0,0.0,0.0,False
+2008,Sub-Saharan Africa,country,9041.0,908.0,8133.0,0.0,0.0,0.0,False
+2008,Taiwan,country,498.0,397.0,101.0,0.0,0.0,0.0,False
+2008,Thailand,country,1022.0,640.0,382.0,0.0,0.0,0.0,False
+2008,Tonga,country,2084.0,614.0,1470.0,0.0,0.0,0.0,False
+2008,UK,country,12556.0,5518.0,7038.0,0.0,0.0,0.0,False
+2008,USA,country,2923.0,2524.0,399.0,0.0,0.0,0.0,False
+2008,Vietnam,country,692.0,243.0,449.0,0.0,0.0,0.0,False
+2009,Africa and the Middle East,country,5916.0,1872.0,4044.0,0.0,0.0,0.0,False
+2009,All countries,total,108265.0,89996.0,18269.0,0.0,0.0,0.0,False
+2009,All countries excluding New Zealand,non_nz_total,75982.0,41205.0,34777.0,0.0,0.0,0.0,False
+2009,Americas,country,6004.0,4588.0,1416.0,0.0,0.0,0.0,False
+2009,Argentina,country,371.0,221.0,150.0,0.0,0.0,0.0,False
+2009,Asia,country,33273.0,17647.0,15626.0,0.0,0.0,0.0,False
+2009,Australia,country,5066.0,4439.0,627.0,0.0,0.0,0.0,False
+2009,Brazil,country,768.0,832.0,-64.0,0.0,0.0,0.0,False
+2009,Canada,country,782.0,586.0,196.0,0.0,0.0,0.0,False
+2009,Chile,country,507.0,369.0,138.0,0.0,0.0,0.0,False
+2009,China,country,7653.0,4917.0,2736.0,0.0,0.0,0.0,False
+2009,Czechia,country,208.0,190.0,18.0,0.0,0.0,0.0,False
+2009,Europe,country,16606.0,9649.0,6957.0,0.0,0.0,0.0,False
+2009,Fiji,country,4618.0,971.0,3647.0,0.0,0.0,0.0,False
+2009,France,country,1025.0,846.0,179.0,0.0,0.0,0.0,False
+2009,Germany,country,1289.0,913.0,376.0,0.0,0.0,0.0,False
+2009,Hong Kong,country,472.0,299.0,173.0,0.0,0.0,0.0,False
+2009,India,country,8530.0,1803.0,6727.0,0.0,0.0,0.0,False
+2009,Indonesia,country,594.0,510.0,84.0,0.0,0.0,0.0,False
+2009,Ireland,country,1001.0,485.0,516.0,0.0,0.0,0.0,False
+2009,Italy,country,236.0,134.0,102.0,0.0,0.0,0.0,False
+2009,Japan,country,1298.0,1384.0,-86.0,0.0,0.0,0.0,False
+2009,Malaysia,country,1670.0,1450.0,220.0,0.0,0.0,0.0,False
+2009,Nepal,country,120.0,40.0,80.0,0.0,0.0,0.0,False
+2009,Netherlands,country,467.0,374.0,93.0,0.0,0.0,0.0,False
+2009,New Zealand,nz,32283.0,48791.0,-16508.0,0.0,0.0,0.0,False
+2009,North Africa and the Middle East,country,1694.0,722.0,972.0,0.0,0.0,0.0,False
+2009,North-East Asia,country,13907.0,10659.0,3248.0,0.0,0.0,0.0,False
+2009,North-West Europe,country,14852.0,8672.0,6180.0,0.0,0.0,0.0,False
+2009,Oceania and Antartica excluding New Zealand,country,46460.0,56240.0,-9780.0,0.0,0.0,0.0,False
+2009,Pakistan,country,274.0,60.0,214.0,0.0,0.0,0.0,False
+2009,Philippines,country,3911.0,680.0,3231.0,0.0,0.0,0.0,False
+2009,Samoa,country,2292.0,1094.0,1198.0,0.0,0.0,0.0,False
+2009,South Africa,country,3312.0,988.0,2324.0,0.0,0.0,0.0,False
+2009,South Korea,country,3988.0,3630.0,358.0,0.0,0.0,0.0,False
+2009,South-East Asia,country,9192.0,4784.0,4408.0,0.0,0.0,0.0,False
+2009,Southern and Central Asia,country,10174.0,2204.0,7970.0,0.0,0.0,0.0,False
+2009,Southern and Eastern Europe,country,1754.0,977.0,777.0,0.0,0.0,0.0,False
+2009,Sri Lanka,country,666.0,183.0,483.0,0.0,0.0,0.0,False
+2009,Sub-Saharan Africa,country,4222.0,1150.0,3072.0,0.0,0.0,0.0,False
+2009,Taiwan,country,470.0,414.0,56.0,0.0,0.0,0.0,False
+2009,Thailand,country,983.0,691.0,292.0,0.0,0.0,0.0,False
+2009,Tonga,country,1585.0,636.0,949.0,0.0,0.0,0.0,False
+2009,UK,country,10078.0,5225.0,4853.0,0.0,0.0,0.0,False
+2009,USA,country,3017.0,2325.0,692.0,0.0,0.0,0.0,False
+2009,Vietnam,country,796.0,214.0,582.0,0.0,0.0,0.0,False
+2010,Africa and the Middle East,country,4680.0,2375.0,2305.0,0.0,0.0,0.0,False
+2010,All countries,total,100499.0,100776.0,-277.0,0.0,0.0,0.0,False
+2010,All countries excluding New Zealand,non_nz_total,69901.0,43798.0,26103.0,0.0,0.0,0.0,False
+2010,Americas,country,5821.0,4906.0,915.0,0.0,0.0,0.0,False
+2010,Argentina,country,383.0,251.0,132.0,0.0,0.0,0.0,False
+2010,Asia,country,33454.0,18280.0,15174.0,0.0,0.0,0.0,False
+2010,Australia,country,5015.0,4555.0,460.0,0.0,0.0,0.0,False
+2010,Brazil,country,728.0,791.0,-63.0,0.0,0.0,0.0,False
+2010,Canada,country,824.0,666.0,158.0,0.0,0.0,0.0,False
+2010,Chile,country,569.0,414.0,155.0,0.0,0.0,0.0,False
+2010,China,country,7647.0,5191.0,2456.0,0.0,0.0,0.0,False
+2010,Czechia,country,300.0,245.0,55.0,0.0,0.0,0.0,False
+2010,Europe,country,15383.0,10465.0,4918.0,0.0,0.0,0.0,False
+2010,Fiji,country,2288.0,1161.0,1127.0,0.0,0.0,0.0,False
+2010,France,country,1060.0,877.0,183.0,0.0,0.0,0.0,False
+2010,Germany,country,1231.0,1144.0,87.0,0.0,0.0,0.0,False
+2010,Hong Kong,country,500.0,355.0,145.0,0.0,0.0,0.0,False
+2010,India,country,9626.0,2222.0,7404.0,0.0,0.0,0.0,False
+2010,Indonesia,country,527.0,468.0,59.0,0.0,0.0,0.0,False
+2010,Ireland,country,1002.0,546.0,456.0,0.0,0.0,0.0,False
+2010,Italy,country,272.0,181.0,91.0,0.0,0.0,0.0,False
+2010,Japan,country,1275.0,1250.0,25.0,0.0,0.0,0.0,False
+2010,Malaysia,country,1661.0,1728.0,-67.0,0.0,0.0,0.0,False
+2010,Nepal,country,220.0,35.0,185.0,0.0,0.0,0.0,False
+2010,Netherlands,country,431.0,422.0,9.0,0.0,0.0,0.0,False
+2010,New Zealand,nz,30598.0,56978.0,-26380.0,0.0,0.0,0.0,False
+2010,North Africa and the Middle East,country,1844.0,1142.0,702.0,0.0,0.0,0.0,False
+2010,North-East Asia,country,13242.0,10772.0,2470.0,0.0,0.0,0.0,False
+2010,North-West Europe,country,13463.0,9308.0,4155.0,0.0,0.0,0.0,False
+2010,Oceania and Antartica excluding New Zealand,country,41156.0,64748.0,-23592.0,0.0,0.0,0.0,False
+2010,Pakistan,country,348.0,74.0,274.0,0.0,0.0,0.0,False
+2010,Philippines,country,3320.0,748.0,2572.0,0.0,0.0,0.0,False
+2010,Samoa,country,1628.0,1087.0,541.0,0.0,0.0,0.0,False
+2010,South Africa,country,2227.0,1014.0,1213.0,0.0,0.0,0.0,False
+2010,South Korea,country,3269.0,3532.0,-263.0,0.0,0.0,0.0,False
+2010,South-East Asia,country,8782.0,4845.0,3937.0,0.0,0.0,0.0,False
+2010,Southern and Central Asia,country,11430.0,2663.0,8767.0,0.0,0.0,0.0,False
+2010,Southern and Eastern Europe,country,1920.0,1157.0,763.0,0.0,0.0,0.0,False
+2010,Sri Lanka,country,693.0,229.0,464.0,0.0,0.0,0.0,False
+2010,Sub-Saharan Africa,country,2836.0,1233.0,1603.0,0.0,0.0,0.0,False
+2010,Taiwan,country,520.0,435.0,85.0,0.0,0.0,0.0,False
+2010,Thailand,country,946.0,767.0,179.0,0.0,0.0,0.0,False
+2010,Tonga,country,1160.0,631.0,529.0,0.0,0.0,0.0,False
+2010,UK,country,8810.0,5481.0,3329.0,0.0,0.0,0.0,False
+2010,USA,country,2714.0,2491.0,223.0,0.0,0.0,0.0,False
+2010,Vietnam,country,854.0,309.0,545.0,0.0,0.0,0.0,False
+2011,Africa and the Middle East,country,4140.0,2256.0,1884.0,0.0,0.0,0.0,False
+2011,All countries,total,100206.0,116350.0,-16144.0,0.0,0.0,0.0,False
+2011,All countries excluding New Zealand,non_nz_total,71791.0,45163.0,26628.0,0.0,0.0,0.0,False
+2011,Americas,country,6120.0,4895.0,1225.0,0.0,0.0,0.0,False
+2011,Argentina,country,428.0,248.0,180.0,0.0,0.0,0.0,False
+2011,Asia,country,33927.0,19018.0,14909.0,0.0,0.0,0.0,False
+2011,Australia,country,4846.0,4714.0,132.0,0.0,0.0,0.0,False
+2011,Brazil,country,615.0,662.0,-47.0,0.0,0.0,0.0,False
+2011,Canada,country,913.0,709.0,204.0,0.0,0.0,0.0,False
+2011,Chile,country,496.0,481.0,15.0,0.0,0.0,0.0,False
+2011,China,country,9572.0,5322.0,4250.0,0.0,0.0,0.0,False
+2011,Czechia,country,473.0,219.0,254.0,0.0,0.0,0.0,False
+2011,Europe,country,16984.0,11245.0,5739.0,0.0,0.0,0.0,False
+2011,Fiji,country,2095.0,1022.0,1073.0,0.0,0.0,0.0,False
+2011,France,country,1258.0,976.0,282.0,0.0,0.0,0.0,False
+2011,Germany,country,1198.0,1121.0,77.0,0.0,0.0,0.0,False
+2011,Hong Kong,country,501.0,329.0,172.0,0.0,0.0,0.0,False
+2011,India,country,8380.0,2588.0,5792.0,0.0,0.0,0.0,False
+2011,Indonesia,country,514.0,489.0,25.0,0.0,0.0,0.0,False
+2011,Ireland,country,1513.0,584.0,929.0,0.0,0.0,0.0,False
+2011,Italy,country,346.0,209.0,137.0,0.0,0.0,0.0,False
+2011,Japan,country,1494.0,1208.0,286.0,0.0,0.0,0.0,False
+2011,Malaysia,country,1730.0,1775.0,-45.0,0.0,0.0,0.0,False
+2011,Nepal,country,214.0,40.0,174.0,0.0,0.0,0.0,False
+2011,Netherlands,country,424.0,403.0,21.0,0.0,0.0,0.0,False
+2011,New Zealand,nz,28415.0,71187.0,-42772.0,0.0,0.0,0.0,False
+2011,North Africa and the Middle East,country,1517.0,1054.0,463.0,0.0,0.0,0.0,False
+2011,North-East Asia,country,14704.0,10724.0,3980.0,0.0,0.0,0.0,False
+2011,North-West Europe,country,14623.0,10066.0,4557.0,0.0,0.0,0.0,False
+2011,Oceania and Antartica excluding New Zealand,country,39030.0,78932.0,-39902.0,0.0,0.0,0.0,False
+2011,Pakistan,country,353.0,115.0,238.0,0.0,0.0,0.0,False
+2011,Philippines,country,3742.0,811.0,2931.0,0.0,0.0,0.0,False
+2011,Samoa,country,2026.0,1002.0,1024.0,0.0,0.0,0.0,False
+2011,South Africa,country,2136.0,938.0,1198.0,0.0,0.0,0.0,False
+2011,South Korea,country,2664.0,3379.0,-715.0,0.0,0.0,0.0,False
+2011,South-East Asia,country,9000.0,5249.0,3751.0,0.0,0.0,0.0,False
+2011,Southern and Central Asia,country,10223.0,3045.0,7178.0,0.0,0.0,0.0,False
+2011,Southern and Eastern Europe,country,2361.0,1179.0,1182.0,0.0,0.0,0.0,False
+2011,Sri Lanka,country,878.0,183.0,695.0,0.0,0.0,0.0,False
+2011,Sub-Saharan Africa,country,2623.0,1202.0,1421.0,0.0,0.0,0.0,False
+2011,Taiwan,country,446.0,464.0,-18.0,0.0,0.0,0.0,False
+2011,Thailand,country,886.0,751.0,135.0,0.0,0.0,0.0,False
+2011,Tonga,country,1062.0,602.0,460.0,0.0,0.0,0.0,False
+2011,UK,country,9193.0,6031.0,3162.0,0.0,0.0,0.0,False
+2011,USA,country,2951.0,2442.0,509.0,0.0,0.0,0.0,False
+2011,Vietnam,country,665.0,339.0,326.0,0.0,0.0,0.0,False
+2012,Africa and the Middle East,country,4080.0,2178.0,1902.0,0.0,0.0,0.0,False
+2012,All countries,total,101762.0,112170.0,-10408.0,0.0,0.0,0.0,False
+2012,All countries excluding New Zealand,non_nz_total,71741.0,41473.0,30268.0,0.0,0.0,0.0,False
+2012,Americas,country,6245.0,4899.0,1346.0,0.0,0.0,0.0,False
+2012,Argentina,country,438.0,308.0,130.0,0.0,0.0,0.0,False
+2012,Asia,country,34530.0,17482.0,17048.0,0.0,0.0,0.0,False
+2012,Australia,country,4664.0,4056.0,608.0,0.0,0.0,0.0,False
+2012,Brazil,country,798.0,731.0,67.0,0.0,0.0,0.0,False
+2012,Canada,country,928.0,744.0,184.0,0.0,0.0,0.0,False
+2012,Chile,country,558.0,406.0,152.0,0.0,0.0,0.0,False
+2012,China,country,10002.0,4755.0,5247.0,0.0,0.0,0.0,False
+2012,Czechia,country,533.0,286.0,247.0,0.0,0.0,0.0,False
+2012,Europe,country,16351.0,10128.0,6223.0,0.0,0.0,0.0,False
+2012,Fiji,country,2482.0,881.0,1601.0,0.0,0.0,0.0,False
+2012,France,country,1026.0,851.0,175.0,0.0,0.0,0.0,False
+2012,Germany,country,1274.0,910.0,364.0,0.0,0.0,0.0,False
+2012,Hong Kong,country,565.0,381.0,184.0,0.0,0.0,0.0,False
+2012,India,country,8564.0,2650.0,5914.0,0.0,0.0,0.0,False
+2012,Indonesia,country,550.0,484.0,66.0,0.0,0.0,0.0,False
+2012,Ireland,country,1431.0,733.0,698.0,0.0,0.0,0.0,False
+2012,Italy,country,404.0,188.0,216.0,0.0,0.0,0.0,False
+2012,Japan,country,1409.0,1175.0,234.0,0.0,0.0,0.0,False
+2012,Malaysia,country,1460.0,1568.0,-108.0,0.0,0.0,0.0,False
+2012,Nepal,country,240.0,51.0,189.0,0.0,0.0,0.0,False
+2012,Netherlands,country,396.0,331.0,65.0,0.0,0.0,0.0,False
+2012,New Zealand,nz,30021.0,70697.0,-40676.0,0.0,0.0,0.0,False
+2012,North Africa and the Middle East,country,1493.0,1277.0,216.0,0.0,0.0,0.0,False
+2012,North-East Asia,country,14727.0,9289.0,5438.0,0.0,0.0,0.0,False
+2012,North-West Europe,country,13711.0,8988.0,4723.0,0.0,0.0,0.0,False
+2012,Oceania and Antartica excluding New Zealand,country,40546.0,77483.0,-36937.0,0.0,0.0,0.0,False
+2012,Pakistan,country,319.0,124.0,195.0,0.0,0.0,0.0,False
+2012,Philippines,country,4180.0,789.0,3391.0,0.0,0.0,0.0,False
+2012,Samoa,country,1960.0,956.0,1004.0,0.0,0.0,0.0,False
+2012,South Africa,country,1947.0,696.0,1251.0,0.0,0.0,0.0,False
+2012,South Korea,country,2237.0,2573.0,-336.0,0.0,0.0,0.0,False
+2012,South-East Asia,country,9261.0,5047.0,4214.0,0.0,0.0,0.0,False
+2012,Southern and Central Asia,country,10542.0,3146.0,7396.0,0.0,0.0,0.0,False
+2012,Southern and Eastern Europe,country,2640.0,1140.0,1500.0,0.0,0.0,0.0,False
+2012,Sri Lanka,country,906.0,214.0,692.0,0.0,0.0,0.0,False
+2012,Sub-Saharan Africa,country,2587.0,901.0,1686.0,0.0,0.0,0.0,False
+2012,Taiwan,country,491.0,394.0,97.0,0.0,0.0,0.0,False
+2012,Thailand,country,876.0,747.0,129.0,0.0,0.0,0.0,False
+2012,Tonga,country,889.0,575.0,314.0,0.0,0.0,0.0,False
+2012,UK,country,8771.0,5504.0,3267.0,0.0,0.0,0.0,False
+2012,USA,country,2858.0,2383.0,475.0,0.0,0.0,0.0,False
+2012,Vietnam,country,725.0,413.0,312.0,0.0,0.0,0.0,False
+2013,Africa and the Middle East,country,4192.0,1713.0,2479.0,0.0,0.0,0.0,False
+2013,All countries,total,110282.0,92991.0,17291.0,0.0,0.0,0.0,False
+2013,All countries excluding New Zealand,non_nz_total,75410.0,37309.0,38101.0,0.0,0.0,0.0,False
+2013,Americas,country,6412.0,4492.0,1920.0,0.0,0.0,0.0,False
+2013,Argentina,country,577.0,287.0,290.0,0.0,0.0,0.0,False
+2013,Asia,country,36319.0,15290.0,21029.0,0.0,0.0,0.0,False
+2013,Australia,country,5648.0,3555.0,2093.0,0.0,0.0,0.0,False
+2013,Brazil,country,689.0,495.0,194.0,0.0,0.0,0.0,False
+2013,Canada,country,904.0,702.0,202.0,0.0,0.0,0.0,False
+2013,Chile,country,539.0,421.0,118.0,0.0,0.0,0.0,False
+2013,China,country,10623.0,4387.0,6236.0,0.0,0.0,0.0,False
+2013,Czechia,country,544.0,388.0,156.0,0.0,0.0,0.0,False
+2013,Europe,country,17069.0,9745.0,7324.0,0.0,0.0,0.0,False
+2013,Fiji,country,2376.0,734.0,1642.0,0.0,0.0,0.0,False
+2013,France,country,1340.0,847.0,493.0,0.0,0.0,0.0,False
+2013,Germany,country,1257.0,987.0,270.0,0.0,0.0,0.0,False
+2013,Hong Kong,country,552.0,352.0,200.0,0.0,0.0,0.0,False
+2013,India,country,9055.0,2431.0,6624.0,0.0,0.0,0.0,False
+2013,Indonesia,country,606.0,429.0,177.0,0.0,0.0,0.0,False
+2013,Ireland,country,1576.0,683.0,893.0,0.0,0.0,0.0,False
+2013,Italy,country,537.0,216.0,321.0,0.0,0.0,0.0,False
+2013,Japan,country,1371.0,1174.0,197.0,0.0,0.0,0.0,False
+2013,Malaysia,country,1427.0,1177.0,250.0,0.0,0.0,0.0,False
+2013,Nepal,country,260.0,58.0,202.0,0.0,0.0,0.0,False
+2013,Netherlands,country,435.0,338.0,97.0,0.0,0.0,0.0,False
+2013,New Zealand,nz,34872.0,55682.0,-20810.0,0.0,0.0,0.0,False
+2013,North Africa and the Middle East,country,1532.0,995.0,537.0,0.0,0.0,0.0,False
+2013,North-East Asia,country,15228.0,8394.0,6834.0,0.0,0.0,0.0,False
+2013,North-West Europe,country,14138.0,8475.0,5663.0,0.0,0.0,0.0,False
+2013,Oceania and Antartica excluding New Zealand,country,46286.0,61751.0,-15465.0,0.0,0.0,0.0,False
+2013,Pakistan,country,469.0,172.0,297.0,0.0,0.0,0.0,False
+2013,Philippines,country,4459.0,627.0,3832.0,0.0,0.0,0.0,False
+2013,Samoa,country,1807.0,830.0,977.0,0.0,0.0,0.0,False
+2013,South Africa,country,2238.0,532.0,1706.0,0.0,0.0,0.0,False
+2013,South Korea,country,2134.0,2094.0,40.0,0.0,0.0,0.0,False
+2013,South-East Asia,country,9572.0,3915.0,5657.0,0.0,0.0,0.0,False
+2013,Southern and Central Asia,country,11519.0,2981.0,8538.0,0.0,0.0,0.0,False
+2013,Southern and Eastern Europe,country,2931.0,1270.0,1661.0,0.0,0.0,0.0,False
+2013,Sri Lanka,country,1011.0,221.0,790.0,0.0,0.0,0.0,False
+2013,Sub-Saharan Africa,country,2660.0,718.0,1942.0,0.0,0.0,0.0,False
+2013,Taiwan,country,519.0,374.0,145.0,0.0,0.0,0.0,False
+2013,Thailand,country,901.0,679.0,222.0,0.0,0.0,0.0,False
+2013,Tonga,country,1000.0,608.0,392.0,0.0,0.0,0.0,False
+2013,UK,country,8823.0,5142.0,3681.0,0.0,0.0,0.0,False
+2013,USA,country,3029.0,2301.0,728.0,0.0,0.0,0.0,False
+2013,Vietnam,country,683.0,402.0,281.0,0.0,0.0,0.0,False
+2014,Africa and the Middle East,country,4871.0,1393.0,3478.0,0.0,0.0,0.0,False
+2014,All countries,total,128180.0,80767.0,47413.0,0.0,0.0,0.0,False
+2014,All countries excluding New Zealand,non_nz_total,90676.0,35707.0,54969.0,0.0,0.0,0.0,False
+2014,Americas,country,6917.0,4314.0,2603.0,0.0,0.0,0.0,False
+2014,Argentina,country,705.0,350.0,355.0,0.0,0.0,0.0,False
+2014,Asia,country,49557.0,14472.0,35085.0,0.0,0.0,0.0,False
+2014,Australia,country,6068.0,3131.0,2937.0,0.0,0.0,0.0,False
+2014,Brazil,country,847.0,333.0,514.0,0.0,0.0,0.0,False
+2014,Canada,country,899.0,619.0,280.0,0.0,0.0,0.0,False
+2014,Chile,country,736.0,434.0,302.0,0.0,0.0,0.0,False
+2014,China,country,12998.0,4336.0,8662.0,0.0,0.0,0.0,False
+2014,Czechia,country,627.0,351.0,276.0,0.0,0.0,0.0,False
+2014,Europe,country,17204.0,10125.0,7079.0,0.0,0.0,0.0,False
+2014,Fiji,country,2417.0,718.0,1699.0,0.0,0.0,0.0,False
+2014,France,country,1500.0,860.0,640.0,0.0,0.0,0.0,False
+2014,Germany,country,1325.0,982.0,343.0,0.0,0.0,0.0,False
+2014,Hong Kong,country,647.0,323.0,324.0,0.0,0.0,0.0,False
+2014,India,country,16214.0,2230.0,13984.0,0.0,0.0,0.0,False
+2014,Indonesia,country,624.0,317.0,307.0,0.0,0.0,0.0,False
+2014,Ireland,country,1187.0,833.0,354.0,0.0,0.0,0.0,False
+2014,Italy,country,596.0,262.0,334.0,0.0,0.0,0.0,False
+2014,Japan,country,1539.0,1128.0,411.0,0.0,0.0,0.0,False
+2014,Malaysia,country,1552.0,958.0,594.0,0.0,0.0,0.0,False
+2014,Nepal,country,769.0,196.0,573.0,0.0,0.0,0.0,False
+2014,Netherlands,country,475.0,311.0,164.0,0.0,0.0,0.0,False
+2014,New Zealand,nz,37504.0,45060.0,-7556.0,0.0,0.0,0.0,False
+2014,North Africa and the Middle East,country,1712.0,916.0,796.0,0.0,0.0,0.0,False
+2014,North-East Asia,country,18304.0,8019.0,10285.0,0.0,0.0,0.0,False
+2014,North-West Europe,country,13966.0,8849.0,5117.0,0.0,0.0,0.0,False
+2014,Oceania and Antartica excluding New Zealand,country,49631.0,50461.0,-830.0,0.0,0.0,0.0,False
+2014,Pakistan,country,589.0,132.0,457.0,0.0,0.0,0.0,False
+2014,Philippines,country,6455.0,609.0,5846.0,0.0,0.0,0.0,False
+2014,Samoa,country,2107.0,635.0,1472.0,0.0,0.0,0.0,False
+2014,South Africa,country,2529.0,351.0,2178.0,0.0,0.0,0.0,False
+2014,South Korea,country,2511.0,1790.0,721.0,0.0,0.0,0.0,False
+2014,South-East Asia,country,11780.0,3614.0,8166.0,0.0,0.0,0.0,False
+2014,Southern and Central Asia,country,19473.0,2839.0,16634.0,0.0,0.0,0.0,False
+2014,Southern and Eastern Europe,country,3238.0,1276.0,1962.0,0.0,0.0,0.0,False
+2014,Sri Lanka,country,954.0,182.0,772.0,0.0,0.0,0.0,False
+2014,Sub-Saharan Africa,country,3159.0,477.0,2682.0,0.0,0.0,0.0,False
+2014,Taiwan,country,575.0,422.0,153.0,0.0,0.0,0.0,False
+2014,Thailand,country,913.0,613.0,300.0,0.0,0.0,0.0,False
+2014,Tonga,country,1027.0,579.0,448.0,0.0,0.0,0.0,False
+2014,UK,country,8730.0,5306.0,3424.0,0.0,0.0,0.0,False
+2014,USA,country,2807.0,2274.0,533.0,0.0,0.0,0.0,False
+2014,Vietnam,country,770.0,416.0,354.0,0.0,0.0,0.0,False
+2015,Africa and the Middle East,country,5369.0,1286.0,4083.0,0.0,0.0,0.0,False
+2015,All countries,total,140125.0,80316.0,59809.0,0.0,0.0,0.0,False
+2015,All countries excluding New Zealand,non_nz_total,101516.0,36980.0,64536.0,0.0,0.0,0.0,False
+2015,Americas,country,8067.0,4729.0,3338.0,0.0,0.0,0.0,False
+2015,Argentina,country,790.0,437.0,353.0,0.0,0.0,0.0,False
+2015,Asia,country,57664.0,14644.0,43020.0,0.0,0.0,0.0,False
+2015,Australia,country,6556.0,3319.0,3237.0,0.0,0.0,0.0,False
+2015,Brazil,country,1318.0,323.0,995.0,0.0,0.0,0.0,False
+2015,Canada,country,1066.0,637.0,429.0,0.0,0.0,0.0,False
+2015,Chile,country,805.0,475.0,330.0,0.0,0.0,0.0,False
+2015,China,country,15031.0,4470.0,10561.0,0.0,0.0,0.0,False
+2015,Czechia,country,553.0,428.0,125.0,0.0,0.0,0.0,False
+2015,Europe,country,17216.0,10787.0,6429.0,0.0,0.0,0.0,False
+2015,Fiji,country,2445.0,765.0,1680.0,0.0,0.0,0.0,False
+2015,France,country,1659.0,909.0,750.0,0.0,0.0,0.0,False
+2015,Germany,country,1475.0,964.0,511.0,0.0,0.0,0.0,False
+2015,Hong Kong,country,684.0,398.0,286.0,0.0,0.0,0.0,False
+2015,India,country,19537.0,2479.0,17058.0,0.0,0.0,0.0,False
+2015,Indonesia,country,699.0,361.0,338.0,0.0,0.0,0.0,False
+2015,Ireland,country,997.0,981.0,16.0,0.0,0.0,0.0,False
+2015,Italy,country,737.0,340.0,397.0,0.0,0.0,0.0,False
+2015,Japan,country,1572.0,1152.0,420.0,0.0,0.0,0.0,False
+2015,Malaysia,country,1605.0,855.0,750.0,0.0,0.0,0.0,False
+2015,Nepal,country,609.0,68.0,541.0,0.0,0.0,0.0,False
+2015,Netherlands,country,449.0,345.0,104.0,0.0,0.0,0.0,False
+2015,New Zealand,nz,38609.0,43336.0,-4727.0,0.0,0.0,0.0,False
+2015,North Africa and the Middle East,country,1402.0,850.0,552.0,0.0,0.0,0.0,False
+2015,North-East Asia,country,20637.0,8110.0,12527.0,0.0,0.0,0.0,False
+2015,North-West Europe,country,14026.0,9193.0,4833.0,0.0,0.0,0.0,False
+2015,Oceania and Antartica excluding New Zealand,country,51807.0,48870.0,2937.0,0.0,0.0,0.0,False
+2015,Pakistan,country,741.0,112.0,629.0,0.0,0.0,0.0,False
+2015,Philippines,country,8405.0,668.0,7737.0,0.0,0.0,0.0,False
+2015,Samoa,country,2307.0,607.0,1700.0,0.0,0.0,0.0,False
+2015,South Africa,country,3376.0,313.0,3063.0,0.0,0.0,0.0,False
+2015,South Korea,country,2606.0,1601.0,1005.0,0.0,0.0,0.0,False
+2015,South-East Asia,country,13927.0,3559.0,10368.0,0.0,0.0,0.0,False
+2015,Southern and Central Asia,country,23100.0,2975.0,20125.0,0.0,0.0,0.0,False
+2015,Southern and Eastern Europe,country,3190.0,1594.0,1596.0,0.0,0.0,0.0,False
+2015,Sri Lanka,country,1235.0,219.0,1016.0,0.0,0.0,0.0,False
+2015,Sub-Saharan Africa,country,3967.0,436.0,3531.0,0.0,0.0,0.0,False
+2015,Taiwan,country,680.0,464.0,216.0,0.0,0.0,0.0,False
+2015,Thailand,country,976.0,566.0,410.0,0.0,0.0,0.0,False
+2015,Tonga,country,1284.0,556.0,728.0,0.0,0.0,0.0,False
+2015,UK,country,8637.0,5444.0,3193.0,0.0,0.0,0.0,False
+2015,USA,country,3146.0,2524.0,622.0,0.0,0.0,0.0,False
+2015,Vietnam,country,896.0,374.0,522.0,0.0,0.0,0.0,False
+2016,Africa and the Middle East,country,8304.0,1336.0,6968.0,0.0,0.0,0.0,False
+2016,All countries,total,143124.0,80235.0,62889.0,0.0,0.0,0.0,False
+2016,All countries excluding New Zealand,non_nz_total,104023.0,38908.0,65115.0,0.0,0.0,0.0,False
+2016,Americas,country,8575.0,4820.0,3755.0,0.0,0.0,0.0,False
+2016,Argentina,country,878.0,483.0,395.0,0.0,0.0,0.0,False
+2016,Asia,country,55446.0,15708.0,39738.0,0.0,0.0,0.0,False
+2016,Australia,country,6895.0,3753.0,3142.0,0.0,0.0,0.0,False
+2016,Brazil,country,1556.0,387.0,1169.0,0.0,0.0,0.0,False
+2016,Canada,country,1181.0,715.0,466.0,0.0,0.0,0.0,False
+2016,Chile,country,875.0,492.0,383.0,0.0,0.0,0.0,False
+2016,China,country,16447.0,4831.0,11616.0,0.0,0.0,0.0,False
+2016,Czechia,country,617.0,400.0,217.0,0.0,0.0,0.0,False
+2016,Europe,country,17731.0,11158.0,6573.0,0.0,0.0,0.0,False
+2016,Fiji,country,2890.0,688.0,2202.0,0.0,0.0,0.0,False
+2016,France,country,1718.0,1079.0,639.0,0.0,0.0,0.0,False
+2016,Germany,country,1540.0,1051.0,489.0,0.0,0.0,0.0,False
+2016,Hong Kong,country,830.0,427.0,403.0,0.0,0.0,0.0,False
+2016,India,country,14733.0,2992.0,11741.0,0.0,0.0,0.0,False
+2016,Indonesia,country,816.0,334.0,482.0,0.0,0.0,0.0,False
+2016,Ireland,country,797.0,940.0,-143.0,0.0,0.0,0.0,False
+2016,Italy,country,756.0,433.0,323.0,0.0,0.0,0.0,False
+2016,Japan,country,1551.0,1261.0,290.0,0.0,0.0,0.0,False
+2016,Malaysia,country,1842.0,798.0,1044.0,0.0,0.0,0.0,False
+2016,Nepal,country,605.0,90.0,515.0,0.0,0.0,0.0,False
+2016,Netherlands,country,520.0,386.0,134.0,0.0,0.0,0.0,False
+2016,New Zealand,nz,39101.0,41327.0,-2226.0,0.0,0.0,0.0,False
+2016,North Africa and the Middle East,country,1843.0,864.0,979.0,0.0,0.0,0.0,False
+2016,North-East Asia,country,22715.0,8643.0,14072.0,0.0,0.0,0.0,False
+2016,North-West Europe,country,14253.0,9457.0,4796.0,0.0,0.0,0.0,False
+2016,Oceania and Antartica excluding New Zealand,country,53066.0,47212.0,5854.0,0.0,0.0,0.0,False
+2016,Pakistan,country,844.0,117.0,727.0,0.0,0.0,0.0,False
+2016,Philippines,country,8197.0,880.0,7317.0,0.0,0.0,0.0,False
+2016,Samoa,country,2401.0,557.0,1844.0,0.0,0.0,0.0,False
+2016,South Africa,country,5804.0,325.0,5479.0,0.0,0.0,0.0,False
+2016,South Korea,country,3109.0,1594.0,1515.0,0.0,0.0,0.0,False
+2016,South-East Asia,country,14301.0,3565.0,10736.0,0.0,0.0,0.0,False
+2016,Southern and Central Asia,country,18430.0,3500.0,14930.0,0.0,0.0,0.0,False
+2016,Southern and Eastern Europe,country,3478.0,1701.0,1777.0,0.0,0.0,0.0,False
+2016,Sri Lanka,country,1444.0,196.0,1248.0,0.0,0.0,0.0,False
+2016,Sub-Saharan Africa,country,6461.0,472.0,5989.0,0.0,0.0,0.0,False
+2016,Taiwan,country,712.0,505.0,207.0,0.0,0.0,0.0,False
+2016,Thailand,country,1077.0,565.0,512.0,0.0,0.0,0.0,False
+2016,Tonga,country,1260.0,548.0,712.0,0.0,0.0,0.0,False
+2016,UK,country,8769.0,5427.0,3342.0,0.0,0.0,0.0,False
+2016,USA,country,3007.0,2366.0,641.0,0.0,0.0,0.0,False
+2016,Vietnam,country,1057.0,405.0,652.0,0.0,0.0,0.0,False
+2017,Africa and the Middle East,country,8188.0,1244.0,6944.0,0.0,0.0,0.0,False
+2017,All countries,total,140102.0,86822.0,53280.0,0.0,0.0,0.0,False
+2017,All countries excluding New Zealand,non_nz_total,103430.0,45304.0,58126.0,0.0,0.0,0.0,False
+2017,Americas,country,9222.0,5610.0,3612.0,0.0,0.0,0.0,False
+2017,Argentina,country,792.0,659.0,133.0,0.0,0.0,0.0,False
+2017,Asia,country,54292.0,20593.0,33699.0,0.0,0.0,0.0,False
+2017,Australia,country,6841.0,3914.0,2927.0,0.0,0.0,0.0,False
+2017,Brazil,country,1699.0,467.0,1232.0,0.0,0.0,0.0,False
+2017,Canada,country,1298.0,884.0,414.0,0.0,0.0,0.0,False
+2017,Chile,country,789.0,647.0,142.0,0.0,0.0,0.0,False
+2017,China,country,15512.0,6654.0,8858.0,0.0,0.0,0.0,False
+2017,Czechia,country,537.0,499.0,38.0,0.0,0.0,0.0,False
+2017,Europe,country,17736.0,11732.0,6004.0,0.0,0.0,0.0,False
+2017,Fiji,country,2450.0,761.0,1689.0,0.0,0.0,0.0,False
+2017,France,country,1725.0,1217.0,508.0,0.0,0.0,0.0,False
+2017,Germany,country,1574.0,1091.0,483.0,0.0,0.0,0.0,False
+2017,Hong Kong,country,737.0,400.0,337.0,0.0,0.0,0.0,False
+2017,India,country,13992.0,4825.0,9167.0,0.0,0.0,0.0,False
+2017,Indonesia,country,775.0,381.0,394.0,0.0,0.0,0.0,False
+2017,Ireland,country,770.0,817.0,-47.0,0.0,0.0,0.0,False
+2017,Italy,country,792.0,501.0,291.0,0.0,0.0,0.0,False
+2017,Japan,country,1468.0,1300.0,168.0,0.0,0.0,0.0,False
+2017,Malaysia,country,1789.0,922.0,867.0,0.0,0.0,0.0,False
+2017,Nepal,country,624.0,145.0,479.0,0.0,0.0,0.0,False
+2017,Netherlands,country,493.0,338.0,155.0,0.0,0.0,0.0,False
+2017,New Zealand,nz,36672.0,41518.0,-4846.0,0.0,0.0,0.0,False
+2017,North Africa and the Middle East,country,1748.0,673.0,1075.0,0.0,0.0,0.0,False
+2017,North-East Asia,country,21296.0,10857.0,10439.0,0.0,0.0,0.0,False
+2017,North-West Europe,country,14229.0,9774.0,4455.0,0.0,0.0,0.0,False
+2017,Oceania and Antartica excluding New Zealand,country,50662.0,47643.0,3019.0,0.0,0.0,0.0,False
+2017,Pakistan,country,838.0,111.0,727.0,0.0,0.0,0.0,False
+2017,Philippines,country,9073.0,1124.0,7949.0,0.0,0.0,0.0,False
+2017,Samoa,country,2718.0,552.0,2166.0,0.0,0.0,0.0,False
+2017,South Africa,country,5781.0,414.0,5367.0,0.0,0.0,0.0,False
+2017,South Korea,country,2891.0,2024.0,867.0,0.0,0.0,0.0,False
+2017,South-East Asia,country,15128.0,4259.0,10869.0,0.0,0.0,0.0,False
+2017,Southern and Central Asia,country,17868.0,5477.0,12391.0,0.0,0.0,0.0,False
+2017,Southern and Eastern Europe,country,3507.0,1958.0,1549.0,0.0,0.0,0.0,False
+2017,Sri Lanka,country,1697.0,229.0,1468.0,0.0,0.0,0.0,False
+2017,Sub-Saharan Africa,country,6440.0,571.0,5869.0,0.0,0.0,0.0,False
+2017,Taiwan,country,638.0,446.0,192.0,0.0,0.0,0.0,False
+2017,Thailand,country,967.0,741.0,226.0,0.0,0.0,0.0,False
+2017,Tonga,country,1326.0,584.0,742.0,0.0,0.0,0.0,False
+2017,UK,country,8828.0,5679.0,3149.0,0.0,0.0,0.0,False
+2017,USA,country,3345.0,2497.0,848.0,0.0,0.0,0.0,False
+2017,Vietnam,country,1338.0,440.0,898.0,0.0,0.0,0.0,False
+2018,Africa and the Middle East,country,9353.0,1278.0,8075.0,0.0,0.0,0.0,False
+2018,All countries,total,139014.0,89447.0,49567.0,0.0,0.0,0.0,False
+2018,All countries excluding New Zealand,non_nz_total,104224.0,47045.0,57179.0,0.0,0.0,0.0,False
+2018,Americas,country,9805.0,5373.0,4432.0,0.0,0.0,0.0,False
+2018,Argentina,country,964.0,509.0,455.0,0.0,0.0,0.0,False
+2018,Asia,country,54174.0,21815.0,32359.0,0.0,0.0,0.0,False
+2018,Australia,country,6552.0,4274.0,2278.0,0.0,0.0,0.0,False
+2018,Brazil,country,1803.0,457.0,1346.0,0.0,0.0,0.0,False
+2018,Canada,country,1390.0,904.0,486.0,0.0,0.0,0.0,False
+2018,Chile,country,947.0,536.0,411.0,0.0,0.0,0.0,False
+2018,China,country,14907.0,7534.0,7373.0,0.0,0.0,0.0,False
+2018,Czechia,country,620.0,530.0,90.0,0.0,0.0,0.0,False
+2018,Europe,country,17095.0,12261.0,4834.0,0.0,0.0,0.0,False
+2018,Fiji,country,2371.0,619.0,1752.0,0.0,0.0,0.0,False
+2018,France,country,1689.0,1314.0,375.0,0.0,0.0,0.0,False
+2018,Germany,country,1479.0,1184.0,295.0,0.0,0.0,0.0,False
+2018,Hong Kong,country,777.0,455.0,322.0,0.0,0.0,0.0,False
+2018,India,country,14294.0,4461.0,9833.0,0.0,0.0,0.0,False
+2018,Indonesia,country,795.0,492.0,303.0,0.0,0.0,0.0,False
+2018,Ireland,country,898.0,758.0,140.0,0.0,0.0,0.0,False
+2018,Italy,country,763.0,568.0,195.0,0.0,0.0,0.0,False
+2018,Japan,country,1450.0,1412.0,38.0,0.0,0.0,0.0,False
+2018,Malaysia,country,1750.0,1192.0,558.0,0.0,0.0,0.0,False
+2018,Nepal,country,945.0,182.0,763.0,0.0,0.0,0.0,False
+2018,Netherlands,country,549.0,373.0,176.0,0.0,0.0,0.0,False
+2018,New Zealand,nz,34790.0,42402.0,-7612.0,0.0,0.0,0.0,False
+2018,North Africa and the Middle East,country,1725.0,705.0,1020.0,0.0,0.0,0.0,False
+2018,North-East Asia,country,20586.0,11844.0,8742.0,0.0,0.0,0.0,False
+2018,North-West Europe,country,13613.0,10054.0,3559.0,0.0,0.0,0.0,False
+2018,Oceania and Antartica excluding New Zealand,country,48584.0,48720.0,-136.0,0.0,0.0,0.0,False
+2018,Pakistan,country,726.0,105.0,621.0,0.0,0.0,0.0,False
+2018,Philippines,country,9081.0,1321.0,7760.0,0.0,0.0,0.0,False
+2018,Samoa,country,2807.0,529.0,2278.0,0.0,0.0,0.0,False
+2018,South Africa,country,6960.0,377.0,6583.0,0.0,0.0,0.0,False
+2018,South Korea,country,2700.0,1894.0,806.0,0.0,0.0,0.0,False
+2018,South-East Asia,country,15250.0,4847.0,10403.0,0.0,0.0,0.0,False
+2018,Southern and Central Asia,country,18338.0,5124.0,13214.0,0.0,0.0,0.0,False
+2018,Southern and Eastern Europe,country,3482.0,2207.0,1275.0,0.0,0.0,0.0,False
+2018,Sri Lanka,country,1652.0,228.0,1424.0,0.0,0.0,0.0,False
+2018,Sub-Saharan Africa,country,7628.0,573.0,7055.0,0.0,0.0,0.0,False
+2018,Taiwan,country,696.0,522.0,174.0,0.0,0.0,0.0,False
+2018,Thailand,country,1009.0,737.0,272.0,0.0,0.0,0.0,False
+2018,Tonga,country,1362.0,580.0,782.0,0.0,0.0,0.0,False
+2018,UK,country,8125.0,5827.0,2298.0,0.0,0.0,0.0,False
+2018,USA,country,3347.0,2444.0,903.0,0.0,0.0,0.0,False
+2018,Vietnam,country,1362.0,578.0,784.0,0.0,0.0,0.0,False
+2019,Africa and the Middle East,country,14884.0,1403.0,13481.0,0.0,0.0,0.0,False
+2019,All countries,total,165742.0,93154.0,72588.0,0.0,0.0,0.0,False
+2019,All countries excluding New Zealand,non_nz_total,124745.0,55059.0,69686.0,0.0,0.0,0.0,False
+2019,Americas,country,12111.0,6157.0,5954.0,0.0,0.0,0.0,False
+2019,Argentina,country,1336.0,541.0,795.0,0.0,0.0,0.0,False
+2019,Asia,country,59057.0,28534.0,30523.0,0.0,0.0,0.0,False
+2019,Australia,country,7464.0,4302.0,3162.0,0.0,0.0,0.0,False
+2019,Brazil,country,1897.0,627.0,1270.0,0.0,0.0,0.0,False
+2019,Canada,country,1703.0,1081.0,622.0,0.0,0.0,0.0,False
+2019,Chile,country,1149.0,684.0,465.0,0.0,0.0,0.0,False
+2019,China,country,15161.0,13233.0,1928.0,0.0,0.0,0.0,False
+2019,Czechia,country,664.0,575.0,89.0,0.0,0.0,0.0,False
+2019,Europe,country,21165.0,12329.0,8836.0,0.0,0.0,0.0,False
+2019,Fiji,country,2915.0,706.0,2209.0,0.0,0.0,0.0,False
+2019,France,country,2668.0,1433.0,1235.0,0.0,0.0,0.0,False
+2019,Germany,country,1892.0,1180.0,712.0,0.0,0.0,0.0,False
+2019,Hong Kong,country,929.0,465.0,464.0,0.0,0.0,0.0,False
+2019,India,country,15124.0,4582.0,10542.0,0.0,0.0,0.0,False
+2019,Indonesia,country,1119.0,441.0,678.0,0.0,0.0,0.0,False
+2019,Ireland,country,1033.0,712.0,321.0,0.0,0.0,0.0,False
+2019,Italy,country,1130.0,638.0,492.0,0.0,0.0,0.0,False
+2019,Japan,country,1903.0,1480.0,423.0,0.0,0.0,0.0,False
+2019,Malaysia,country,1873.0,1188.0,685.0,0.0,0.0,0.0,False
+2019,Nepal,country,944.0,142.0,802.0,0.0,0.0,0.0,False
+2019,Netherlands,country,687.0,420.0,267.0,0.0,0.0,0.0,False
+2019,New Zealand,nz,40997.0,38095.0,2902.0,0.0,0.0,0.0,False
+2019,North Africa and the Middle East,country,1796.0,756.0,1040.0,0.0,0.0,0.0,False
+2019,North-East Asia,country,21830.0,17955.0,3875.0,0.0,0.0,0.0,False
+2019,North-West Europe,country,17025.0,9908.0,7117.0,0.0,0.0,0.0,False
+2019,Oceania and Antartica excluding New Zealand,country,58522.0,44728.0,13794.0,0.0,0.0,0.0,False
+2019,Pakistan,country,548.0,116.0,432.0,0.0,0.0,0.0,False
+2019,Philippines,country,10604.0,1460.0,9144.0,0.0,0.0,0.0,False
+2019,Samoa,country,3380.0,593.0,2787.0,0.0,0.0,0.0,False
+2019,South Africa,country,12233.0,460.0,11773.0,0.0,0.0,0.0,False
+2019,South Korea,country,2978.0,2003.0,975.0,0.0,0.0,0.0,False
+2019,South-East Asia,country,17947.0,5329.0,12618.0,0.0,0.0,0.0,False
+2019,Southern and Central Asia,country,19280.0,5250.0,14030.0,0.0,0.0,0.0,False
+2019,Southern and Eastern Europe,country,4140.0,2421.0,1719.0,0.0,0.0,0.0,False
+2019,Sri Lanka,country,1875.0,257.0,1618.0,0.0,0.0,0.0,False
+2019,Sub-Saharan Africa,country,13088.0,647.0,12441.0,0.0,0.0,0.0,False
+2019,Taiwan,country,763.0,725.0,38.0,0.0,0.0,0.0,False
+2019,Thailand,country,1323.0,774.0,549.0,0.0,0.0,0.0,False
+2019,Tonga,country,2206.0,590.0,1616.0,0.0,0.0,0.0,False
+2019,UK,country,9634.0,5452.0,4182.0,0.0,0.0,0.0,False
+2019,USA,country,4416.0,2669.0,1747.0,0.0,0.0,0.0,False
+2019,Vietnam,country,1647.0,655.0,992.0,0.0,0.0,0.0,False
+2020,Africa and the Middle East,country,4941.0,1327.0,3614.0,0.0,0.0,0.0,False
+2020,All countries,total,91444.0,54600.0,36844.0,0.0,0.0,0.0,False
+2020,All countries excluding New Zealand,non_nz_total,54502.0,39266.0,15236.0,0.0,0.0,0.0,False
+2020,Americas,country,5574.0,4060.0,1514.0,0.0,0.0,0.0,False
+2020,Argentina,country,479.0,324.0,155.0,0.0,0.0,0.0,False
+2020,Asia,country,24134.0,20903.0,3231.0,0.0,0.0,0.0,False
+2020,Australia,country,3303.0,2582.0,721.0,0.0,0.0,0.0,False
+2020,Brazil,country,517.0,557.0,-40.0,0.0,0.0,0.0,False
+2020,Canada,country,817.0,712.0,105.0,0.0,0.0,0.0,False
+2020,Chile,country,314.0,375.0,-61.0,0.0,0.0,0.0,False
+2020,China,country,3890.0,8160.0,-4270.0,0.0,0.0,0.0,False
+2020,Czechia,country,347.0,423.0,-76.0,0.0,0.0,0.0,False
+2020,Europe,country,10782.0,8977.0,1805.0,0.0,0.0,0.0,False
+2020,Fiji,country,1178.0,396.0,782.0,0.0,0.0,0.0,False
+2020,France,country,1392.0,1201.0,191.0,0.0,0.0,0.0,False
+2020,Germany,country,1135.0,967.0,168.0,0.0,0.0,0.0,False
+2020,Hong Kong,country,673.0,282.0,391.0,0.0,0.0,0.0,False
+2020,India,country,9178.0,4484.0,4694.0,0.0,0.0,0.0,False
+2020,Indonesia,country,488.0,281.0,207.0,0.0,0.0,0.0,False
+2020,Ireland,country,510.0,505.0,5.0,0.0,0.0,0.0,False
+2020,Italy,country,472.0,423.0,49.0,0.0,0.0,0.0,False
+2020,Japan,country,728.0,1196.0,-468.0,0.0,0.0,0.0,False
+2020,Malaysia,country,941.0,761.0,180.0,0.0,0.0,0.0,False
+2020,Nepal,country,466.0,140.0,326.0,0.0,0.0,0.0,False
+2020,Netherlands,country,348.0,328.0,20.0,0.0,0.0,0.0,False
+2020,New Zealand,nz,36942.0,15334.0,21608.0,0.0,0.0,0.0,False
+2020,North Africa and the Middle East,country,672.0,685.0,-13.0,0.0,0.0,0.0,False
+2020,North-East Asia,country,6963.0,12032.0,-5069.0,0.0,0.0,0.0,False
+2020,North-West Europe,country,8761.0,7222.0,1539.0,0.0,0.0,0.0,False
+2020,Oceania and Antartica excluding New Zealand,country,46013.0,19333.0,26680.0,0.0,0.0,0.0,False
+2020,Pakistan,country,232.0,116.0,116.0,0.0,0.0,0.0,False
+2020,Philippines,country,3096.0,1265.0,1831.0,0.0,0.0,0.0,False
+2020,Samoa,country,1820.0,340.0,1480.0,0.0,0.0,0.0,False
+2020,South Africa,country,3911.0,502.0,3409.0,0.0,0.0,0.0,False
+2020,South Korea,country,1375.0,1810.0,-435.0,0.0,0.0,0.0,False
+2020,South-East Asia,country,6228.0,3814.0,2414.0,0.0,0.0,0.0,False
+2020,Southern and Central Asia,country,10943.0,5057.0,5886.0,0.0,0.0,0.0,False
+2020,Southern and Eastern Europe,country,2021.0,1755.0,266.0,0.0,0.0,0.0,False
+2020,Sri Lanka,country,780.0,202.0,578.0,0.0,0.0,0.0,False
+2020,Sub-Saharan Africa,country,4269.0,642.0,3627.0,0.0,0.0,0.0,False
+2020,Taiwan,country,279.0,545.0,-266.0,0.0,0.0,0.0,False
+2020,Thailand,country,538.0,604.0,-66.0,0.0,0.0,0.0,False
+2020,Tonga,country,1172.0,286.0,886.0,0.0,0.0,0.0,False
+2020,UK,country,4781.0,3648.0,1133.0,0.0,0.0,0.0,False
+2020,USA,country,2888.0,1679.0,1209.0,0.0,0.0,0.0,False
+2020,Vietnam,country,612.0,429.0,183.0,0.0,0.0,0.0,False
+2021,Africa and the Middle East,country,1741.0,1499.0,242.0,0.0,0.0,0.0,False
+2021,All countries,total,55459.0,70409.0,-14950.0,0.0,0.0,0.0,False
+2021,All countries excluding New Zealand,non_nz_total,28154.0,44031.0,-15877.0,0.0,0.0,0.0,False
+2021,Americas,country,2209.0,5165.0,-2956.0,0.0,0.0,0.0,False
+2021,Argentina,country,66.0,396.0,-330.0,0.0,0.0,0.0,False
+2021,Asia,country,12661.0,21168.0,-8507.0,0.0,0.0,0.0,False
+2021,Australia,country,3419.0,3562.0,-143.0,0.0,0.0,0.0,False
+2021,Brazil,country,133.0,449.0,-316.0,0.0,0.0,0.0,False
+2021,Canada,country,385.0,786.0,-401.0,0.0,0.0,0.0,False
+2021,Chile,country,60.0,291.0,-231.0,0.0,0.0,0.0,False
+2021,China,country,2880.0,7655.0,-4775.0,0.0,0.0,0.0,False
+2021,Czechia,country,28.0,341.0,-313.0,0.0,0.0,0.0,False
+2021,Europe,country,4269.0,10322.0,-6053.0,0.0,0.0,0.0,False
+2021,Fiji,country,397.0,423.0,-26.0,0.0,0.0,0.0,False
+2021,France,country,206.0,1509.0,-1303.0,0.0,0.0,0.0,False
+2021,Germany,country,311.0,911.0,-600.0,0.0,0.0,0.0,False
+2021,Hong Kong,country,274.0,387.0,-113.0,0.0,0.0,0.0,False
+2021,India,country,3654.0,5778.0,-2124.0,0.0,0.0,0.0,False
+2021,Indonesia,country,197.0,432.0,-235.0,0.0,0.0,0.0,False
+2021,Ireland,country,265.0,546.0,-281.0,0.0,0.0,0.0,False
+2021,Italy,country,115.0,570.0,-455.0,0.0,0.0,0.0,False
+2021,Japan,country,262.0,1114.0,-852.0,0.0,0.0,0.0,False
+2021,Malaysia,country,369.0,505.0,-136.0,0.0,0.0,0.0,False
+2021,Nepal,country,71.0,159.0,-88.0,0.0,0.0,0.0,False
+2021,Netherlands,country,186.0,335.0,-149.0,0.0,0.0,0.0,False
+2021,New Zealand,nz,27305.0,26378.0,927.0,0.0,0.0,0.0,False
+2021,North Africa and the Middle East,country,435.0,517.0,-82.0,0.0,0.0,0.0,False
+2021,North-East Asia,country,3844.0,11200.0,-7356.0,0.0,0.0,0.0,False
+2021,North-West Europe,country,3732.0,8346.0,-4614.0,0.0,0.0,0.0,False
+2021,Oceania and Antartica excluding New Zealand,country,34579.0,32254.0,2325.0,0.0,0.0,0.0,False
+2021,Pakistan,country,223.0,143.0,80.0,0.0,0.0,0.0,False
+2021,Philippines,country,2238.0,1225.0,1013.0,0.0,0.0,0.0,False
+2021,Samoa,country,1593.0,538.0,1055.0,0.0,0.0,0.0,False
+2021,South Africa,country,1028.0,826.0,202.0,0.0,0.0,0.0,False
+2021,South Korea,country,293.0,1745.0,-1452.0,0.0,0.0,0.0,False
+2021,South-East Asia,country,3519.0,3359.0,160.0,0.0,0.0,0.0,False
+2021,Southern and Central Asia,country,5298.0,6609.0,-1311.0,0.0,0.0,0.0,False
+2021,Southern and Eastern Europe,country,537.0,1976.0,-1439.0,0.0,0.0,0.0,False
+2021,Sri Lanka,country,248.0,398.0,-150.0,0.0,0.0,0.0,False
+2021,Sub-Saharan Africa,country,1306.0,982.0,324.0,0.0,0.0,0.0,False
+2021,Taiwan,country,122.0,260.0,-138.0,0.0,0.0,0.0,False
+2021,Thailand,country,160.0,439.0,-279.0,0.0,0.0,0.0,False
+2021,Tonga,country,279.0,687.0,-408.0,0.0,0.0,0.0,False
+2021,UK,country,2528.0,4395.0,-1867.0,0.0,0.0,0.0,False
+2021,USA,country,1335.0,2857.0,-1522.0,0.0,0.0,0.0,False
+2021,Vietnam,country,115.0,410.0,-295.0,0.0,0.0,0.0,False
+2022,Africa and the Middle East,country,7957.0,1246.0,6711.0,0.0,0.0,0.0,False
+2022,All countries,total,119440.0,94540.0,24900.0,0.0,0.0,0.0,False
+2022,All countries excluding New Zealand,non_nz_total,92566.0,42481.0,50085.0,0.0,0.0,0.0,False
+2022,Americas,country,8111.0,5784.0,2327.0,0.0,0.0,0.0,False
+2022,Argentina,country,1195.0,445.0,750.0,0.0,0.0,0.0,False
+2022,Asia,country,52574.0,16176.0,36398.0,0.0,0.0,0.0,False
+2022,Australia,country,5115.0,5014.0,101.0,0.0,0.0,0.0,False
+2022,Brazil,country,1283.0,476.0,807.0,0.0,0.0,0.0,False
+2022,Canada,country,830.0,992.0,-162.0,0.0,0.0,0.0,False
+2022,Chile,country,1128.0,438.0,690.0,0.0,0.0,0.0,False
+2022,China,country,11008.0,4982.0,6026.0,0.0,0.0,0.0,False
+2022,Czechia,country,497.0,252.0,245.0,0.0,0.0,0.0,False
+2022,Europe,country,10608.0,10654.0,-46.0,0.0,0.0,0.0,False
+2022,Fiji,country,4304.0,545.0,3759.0,0.0,0.0,0.0,False
+2022,France,country,1034.0,1271.0,-237.0,0.0,0.0,0.0,False
+2022,Germany,country,902.0,930.0,-28.0,0.0,0.0,0.0,False
+2022,Hong Kong,country,522.0,326.0,196.0,0.0,0.0,0.0,False
+2022,India,country,13976.0,3285.0,10691.0,0.0,0.0,0.0,False
+2022,Indonesia,country,756.0,383.0,373.0,0.0,0.0,0.0,False
+2022,Ireland,country,594.0,722.0,-128.0,0.0,0.0,0.0,False
+2022,Italy,country,460.0,513.0,-53.0,0.0,0.0,0.0,False
+2022,Japan,country,1013.0,1364.0,-351.0,0.0,0.0,0.0,False
+2022,Malaysia,country,2352.0,870.0,1482.0,0.0,0.0,0.0,False
+2022,Nepal,country,796.0,79.0,717.0,0.0,0.0,0.0,False
+2022,Netherlands,country,368.0,387.0,-19.0,0.0,0.0,0.0,False
+2022,New Zealand,nz,26874.0,52059.0,-25185.0,0.0,0.0,0.0,False
+2022,North Africa and the Middle East,country,1222.0,443.0,779.0,0.0,0.0,0.0,False
+2022,North-East Asia,country,14455.0,8602.0,5853.0,0.0,0.0,0.0,False
+2022,North-West Europe,country,7994.0,9022.0,-1028.0,0.0,0.0,0.0,False
+2022,Oceania and Antartica excluding New Zealand,country,40188.0,60679.0,-20491.0,0.0,0.0,0.0,False
+2022,Pakistan,country,588.0,92.0,496.0,0.0,0.0,0.0,False
+2022,Philippines,country,13078.0,992.0,12086.0,0.0,0.0,0.0,False
+2022,Samoa,country,1991.0,917.0,1074.0,0.0,0.0,0.0,False
+2022,South Africa,country,5792.0,661.0,5131.0,0.0,0.0,0.0,False
+2022,South Korea,country,1372.0,1444.0,-72.0,0.0,0.0,0.0,False
+2022,South-East Asia,country,19075.0,3789.0,15286.0,0.0,0.0,0.0,False
+2022,Southern and Central Asia,country,19044.0,3785.0,15259.0,0.0,0.0,0.0,False
+2022,Southern and Eastern Europe,country,2614.0,1632.0,982.0,0.0,0.0,0.0,False
+2022,Sri Lanka,country,2241.0,220.0,2021.0,0.0,0.0,0.0,False
+2022,Sub-Saharan Africa,country,6735.0,803.0,5932.0,0.0,0.0,0.0,False
+2022,Taiwan,country,496.0,453.0,43.0,0.0,0.0,0.0,False
+2022,Thailand,country,1013.0,492.0,521.0,0.0,0.0,0.0,False
+2022,Tonga,country,1104.0,704.0,400.0,0.0,0.0,0.0,False
+2022,UK,country,4525.0,5094.0,-569.0,0.0,0.0,0.0,False
+2022,USA,country,2680.0,3061.0,-381.0,0.0,0.0,0.0,False
+2022,Vietnam,country,932.0,662.0,270.0,0.0,0.0,0.0,False
+2023,Africa and the Middle East,country,13714.0,1001.0,12713.0,0.0,0.0,0.0,False
+2023,All countries,total,229883.0,101932.0,127951.0,0.0,0.0,0.0,False
+2023,All countries excluding New Zealand,non_nz_total,207631.0,36140.0,171491.0,0.0,0.0,0.0,False
+2023,Americas,country,13156.0,4709.0,8447.0,0.0,0.0,0.0,False
+2023,Argentina,country,1862.0,280.0,1582.0,0.0,0.0,0.0,False
+2023,Asia,country,144413.0,14933.0,129480.0,0.0,0.0,0.0,False
+2023,Australia,country,5207.0,4285.0,922.0,0.0,0.0,0.0,False
+2023,Brazil,country,1908.0,341.0,1567.0,0.0,0.0,0.0,False
+2023,Canada,country,1242.0,857.0,385.0,0.0,0.0,0.0,False
+2023,Chile,country,1746.0,348.0,1398.0,0.0,0.0,0.0,False
+2023,China,country,25666.0,5297.0,20369.0,0.0,0.0,0.0,False
+2023,Czechia,country,446.0,229.0,217.0,0.0,0.0,0.0,False
+2023,Europe,country,13103.0,8497.0,4606.0,0.0,0.0,0.0,False
+2023,Fiji,country,11149.0,532.0,10617.0,0.0,0.0,0.0,False
+2023,France,country,1182.0,864.0,318.0,0.0,0.0,0.0,False
+2023,Germany,country,1010.0,777.0,233.0,0.0,0.0,0.0,False
+2023,Hong Kong,country,537.0,252.0,285.0,0.0,0.0,0.0,False
+2023,India,country,47159.0,2791.0,44368.0,0.0,0.0,0.0,False
+2023,Indonesia,country,1075.0,303.0,772.0,0.0,0.0,0.0,False
+2023,Ireland,country,655.0,608.0,47.0,0.0,0.0,0.0,False
+2023,Italy,country,589.0,309.0,280.0,0.0,0.0,0.0,False
+2023,Japan,country,1494.0,910.0,584.0,0.0,0.0,0.0,False
+2023,Malaysia,country,2509.0,1242.0,1267.0,0.0,0.0,0.0,False
+2023,Nepal,country,2809.0,65.0,2744.0,0.0,0.0,0.0,False
+2023,Netherlands,country,397.0,332.0,65.0,0.0,0.0,0.0,False
+2023,New Zealand,nz,22252.0,65792.0,-43540.0,0.0,0.0,0.0,False
+2023,North Africa and the Middle East,country,2440.0,412.0,2028.0,0.0,0.0,0.0,False
+2023,North-East Asia,country,30713.0,8051.0,22662.0,0.0,0.0,0.0,False
+2023,North-West Europe,country,9751.0,7175.0,2576.0,0.0,0.0,0.0,False
+2023,Oceania and Antartica excluding New Zealand,country,45497.0,72792.0,-27295.0,0.0,0.0,0.0,False
+2023,Pakistan,country,1405.0,70.0,1335.0,0.0,0.0,0.0,False
+2023,Philippines,country,38831.0,890.0,37941.0,0.0,0.0,0.0,False
+2023,Samoa,country,2985.0,860.0,2125.0,0.0,0.0,0.0,False
+2023,South Africa,country,8665.0,474.0,8191.0,0.0,0.0,0.0,False
+2023,South Korea,country,2056.0,1067.0,989.0,0.0,0.0,0.0,False
+2023,South-East Asia,country,52864.0,3664.0,49200.0,0.0,0.0,0.0,False
+2023,Southern and Central Asia,country,60836.0,3218.0,57618.0,0.0,0.0,0.0,False
+2023,Southern and Eastern Europe,country,3352.0,1322.0,2030.0,0.0,0.0,0.0,False
+2023,Sri Lanka,country,7045.0,189.0,6856.0,0.0,0.0,0.0,False
+2023,Sub-Saharan Africa,country,11274.0,589.0,10685.0,0.0,0.0,0.0,False
+2023,Taiwan,country,889.0,508.0,381.0,0.0,0.0,0.0,False
+2023,Thailand,country,2041.0,382.0,1659.0,0.0,0.0,0.0,False
+2023,Tonga,country,2648.0,546.0,2102.0,0.0,0.0,0.0,False
+2023,UK,country,5854.0,4077.0,1777.0,0.0,0.0,0.0,False
+2023,USA,country,4182.0,2587.0,1595.0,0.0,0.0,0.0,False
+2023,Vietnam,country,5921.0,432.0,5489.0,0.0,0.0,0.0,False
+2024,Africa and the Middle East,country,8098.0,1615.0,6482.0,4.0,3.0,5.0,True
+2024,All countries,total,142347.0,118525.0,23821.0,73.0,91.0,113.0,True
+2024,All countries excluding New Zealand,non_nz_total,118839.0,51304.0,67535.0,52.0,37.0,64.0,True
+2024,Americas,country,7496.0,8110.0,-613.0,8.0,7.0,11.0,True
+2024,Argentina,country,755.0,1282.0,-527.0,2.0,1.0,2.0,True
+2024,Asia,country,78460.0,23436.0,55024.0,31.0,22.0,38.0,True
+2024,Australia,country,3997.0,4072.0,-75.0,15.0,13.0,19.0,True
+2024,Brazil,country,765.0,752.0,13.0,1.0,2.0,2.0,True
+2024,Canada,country,1088.0,1027.0,61.0,3.0,2.0,4.0,True
+2024,Chile,country,807.0,1190.0,-384.0,1.0,2.0,2.0,True
+2024,China,country,14929.0,6494.0,8435.0,17.0,13.0,22.0,True
+2024,Czechia,country,318.0,561.0,-243.0,1.0,1.0,2.0,True
+2024,Europe,country,11263.0,10890.0,373.0,16.0,10.0,18.0,True
+2024,Fiji,country,4480.0,1042.0,3439.0,5.0,5.0,7.0,True
+2024,France,country,1198.0,1265.0,-67.0,7.0,3.0,7.0,True
+2024,Germany,country,926.0,1063.0,-137.0,3.0,2.0,4.0,True
+2024,Hong Kong,country,461.0,319.0,142.0,2.0,2.0,3.0,True
+2024,India,country,25543.0,5228.0,20315.0,12.0,8.0,14.0,True
+2024,Indonesia,country,848.0,519.0,329.0,1.0,1.0,2.0,True
+2024,Ireland,country,556.0,713.0,-157.0,2.0,2.0,3.0,True
+2024,Italy,country,537.0,569.0,-32.0,2.0,1.0,2.0,True
+2024,Japan,country,1597.0,1258.0,339.0,5.0,3.0,6.0,True
+2024,Malaysia,country,1265.0,1915.0,-650.0,2.0,3.0,3.0,True
+2024,Nepal,country,1921.0,164.0,1757.0,1.0,0.0,1.0,True
+2024,Netherlands,country,359.0,451.0,-92.0,2.0,1.0,2.0,True
+2024,New Zealand,nz,23507.0,67221.0,-43714.0,34.0,66.0,73.0,True
+2024,North Africa and the Middle East,country,1968.0,483.0,1484.0,3.0,1.0,3.0,True
+2024,North-East Asia,country,19362.0,10390.0,8971.0,21.0,15.0,26.0,True
+2024,North-West Europe,country,8861.0,8534.0,327.0,13.0,9.0,16.0,True
+2024,Oceania and Antartica excluding New Zealand,country,37030.0,74472.0,-37442.0,44.0,73.0,82.0,True
+2024,Pakistan,country,1429.0,94.0,1335.0,2.0,1.0,2.0,True
+2024,Philippines,country,14829.0,2379.0,12449.0,4.0,4.0,6.0,True
+2024,Samoa,country,2596.0,740.0,1856.0,3.0,2.0,4.0,True
+2024,South Africa,country,4086.0,928.0,3159.0,2.0,3.0,3.0,True
+2024,South Korea,country,1727.0,1508.0,219.0,4.0,3.0,5.0,True
+2024,South-East Asia,country,21995.0,7037.0,14958.0,7.0,7.0,9.0,True
+2024,Southern and Central Asia,country,37104.0,6009.0,31095.0,13.0,9.0,16.0,True
+2024,Southern and Eastern Europe,country,2402.0,2356.0,46.0,5.0,3.0,5.0,True
+2024,Sri Lanka,country,6141.0,373.0,5769.0,2.0,1.0,3.0,True
+2024,Sub-Saharan Africa,country,6130.0,1132.0,4998.0,3.0,3.0,4.0,True
+2024,Taiwan,country,592.0,792.0,-200.0,2.0,2.0,3.0,True
+2024,Thailand,country,1098.0,717.0,381.0,2.0,1.0,3.0,True
+2024,Tonga,country,1296.0,812.0,483.0,4.0,3.0,5.0,True
+2024,UK,country,5333.0,4423.0,910.0,6.0,6.0,9.0,True
+2024,USA,country,3025.0,2892.0,133.0,5.0,5.0,7.0,True
+2024,Vietnam,country,1999.0,963.0,1036.0,2.0,2.0,3.0,True
+2025,Africa and the Middle East,country,5823.0,1671.0,4152.0,73.0,50.0,89.0,True
+2025,All countries,total,133986.0,119814.0,14173.0,592.0,596.0,817.0,True
+2025,All countries excluding New Zealand,non_nz_total,107710.0,53505.0,54205.0,515.0,344.0,622.0,True
+2025,Americas,country,8148.0,6297.0,1850.0,100.0,65.0,125.0,True
+2025,Argentina,country,660.0,680.0,-20.0,19.0,16.0,26.0,True
+2025,Asia,country,66597.0,27804.0,38793.0,286.0,263.0,398.0,True
+2025,Australia,country,4691.0,3676.0,1016.0,157.0,108.0,213.0,True
+2025,Brazil,country,620.0,615.0,4.0,18.0,16.0,25.0,True
+2025,Canada,country,1188.0,976.0,212.0,28.0,19.0,34.0,True
+2025,Chile,country,615.0,691.0,-76.0,16.0,17.0,23.0,True
+2025,China,country,15405.0,9036.0,6369.0,147.0,141.0,204.0,True
+2025,Czechia,country,333.0,312.0,21.0,13.0,9.0,17.0,True
+2025,Europe,country,14632.0,10237.0,4395.0,183.0,100.0,218.0,True
+2025,Fiji,country,2508.0,1246.0,1262.0,57.0,33.0,64.0,True
+2025,France,country,2626.0,1323.0,1303.0,50.0,28.0,59.0,True
+2025,Germany,country,2253.0,913.0,1341.0,57.0,19.0,59.0,True
+2025,Hong Kong,country,518.0,386.0,132.0,16.0,16.0,21.0,True
+2025,India,country,17286.0,6148.0,11137.0,112.0,124.0,175.0,True
+2025,Indonesia,country,1038.0,466.0,572.0,18.0,14.0,23.0,True
+2025,Ireland,country,511.0,687.0,-175.0,18.0,15.0,23.0,True
+2025,Italy,country,612.0,490.0,122.0,19.0,14.0,24.0,True
+2025,Japan,country,2178.0,1624.0,554.0,43.0,37.0,57.0,True
+2025,Malaysia,country,1120.0,1185.0,-65.0,24.0,25.0,37.0,True
+2025,Nepal,country,2480.0,185.0,2295.0,19.0,9.0,21.0,True
+2025,Netherlands,country,568.0,340.0,228.0,20.0,11.0,22.0,True
+2025,New Zealand,nz,26276.0,66309.0,-40033.0,230.0,443.0,501.0,True
+2025,North Africa and the Middle East,country,1686.0,535.0,1151.0,25.0,19.0,32.0,True
+2025,North-East Asia,country,21011.0,13236.0,7774.0,174.0,163.0,243.0,True
+2025,North-West Europe,country,11834.0,8415.0,3418.0,154.0,88.0,188.0,True
+2025,Oceania and Antartica excluding New Zealand,country,38786.0,73804.0,-35018.0,322.0,473.0,557.0,True
+2025,Pakistan,country,1276.0,138.0,1138.0,13.0,9.0,16.0,True
+2025,Philippines,country,10391.0,3046.0,7345.0,59.0,52.0,82.0,True
+2025,Samoa,country,2699.0,836.0,1862.0,48.0,23.0,55.0,True
+2025,South Africa,country,2349.0,889.0,1460.0,56.0,40.0,71.0,True
+2025,South Korea,country,1936.0,1533.0,404.0,33.0,32.0,47.0,True
+2025,South-East Asia,country,16837.0,7301.0,9536.0,87.0,86.0,126.0,True
+2025,Southern and Central Asia,country,28749.0,7267.0,21483.0,144.0,143.0,219.0,True
+2025,Southern and Eastern Europe,country,2799.0,1822.0,977.0,56.0,31.0,63.0,True
+2025,Sri Lanka,country,5572.0,602.0,4970.0,33.0,17.0,38.0,True
+2025,Sub-Saharan Africa,country,4137.0,1136.0,3001.0,66.0,47.0,83.0,True
+2025,Taiwan,country,884.0,620.0,263.0,21.0,17.0,27.0,True
+2025,Thailand,country,1076.0,748.0,328.0,19.0,19.0,28.0,True
+2025,Tonga,country,1689.0,949.0,740.0,55.0,28.0,61.0,True
+2025,UK,country,4782.0,4589.0,193.0,70.0,58.0,95.0,True
+2025,USA,country,4094.0,2657.0,1438.0,68.0,35.0,81.0,True
+2025,Vietnam,country,1443.0,1213.0,230.0,19.0,23.0,28.0,True

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# World Bank LTIMS microdata: licensed, not redistributable. Download it yourself (see README).
+raw/world bank/
+# Household-level output derived from that microdata
+analysis/test_e/results/microdata_households_central.csv
+
+# Third-party reports (copyright of their publishers); links are in DATA_SOURCES.md
+*.pdf
+raw/au_treasury_varela2021/varela2021.txt
+
+# Local scratch
+*.tmp
+.DS_Store

@@ -1,0 +1,51 @@
+eth,outcome,spec,b,se,n,tas
+European,d_degree,predicted arrivals,0.20710801118436556,0.02941124194914195,130,66
+European,d_degree,predicted arrivals + 2013 level,0.14876868744708882,0.02863357922349247,130,66
+European,d_degree,"predicted arrivals, excl. Auckland",0.31692464461620357,0.06418618196619048,128,65
+European,d_post_school,predicted arrivals,-0.03450384595523798,0.016942816115016628,130,66
+European,d_post_school,predicted arrivals + 2013 level,0.03517344214403607,0.03141608057927009,130,66
+European,d_post_school,"predicted arrivals, excl. Auckland",-0.054441869294352845,0.060325662359377995,128,65
+European,d_none,predicted arrivals,0.30146000961161107,0.039650316576832836,130,66
+European,d_none,predicted arrivals + 2013 level,0.10251575466271437,0.025750551562878265,130,66
+European,d_none,"predicted arrivals, excl. Auckland",0.47205179838952666,0.05414737201923821,128,65
+European,d_degree,"2018-23, actual arrivals",0.021424377657175565,0.023757042860453534,64,64
+Māori,d_degree,predicted arrivals,0.01371519474641596,0.023067917937193805,130,66
+Māori,d_degree,predicted arrivals + 2013 level,-0.02656500473145027,0.024755914009608703,130,66
+Māori,d_degree,"predicted arrivals, excl. Auckland",0.058594655742338866,0.14474772768542346,128,65
+Māori,d_post_school,predicted arrivals,-0.3220124900101369,0.038835459638604436,130,66
+Māori,d_post_school,predicted arrivals + 2013 level,-0.25909753973100813,0.046944141799743655,130,66
+Māori,d_post_school,"predicted arrivals, excl. Auckland",-0.4747968132213026,0.11619106694725148,128,65
+Māori,d_none,predicted arrivals,0.4921206717912295,0.09414865567179456,130,66
+Māori,d_none,predicted arrivals + 2013 level,0.28283964099290637,0.05687403084278058,130,66
+Māori,d_none,"predicted arrivals, excl. Auckland",0.951988829635025,0.08953958422896438,128,65
+Māori,d_degree,"2018-23, actual arrivals",-0.025868321004009848,0.021521632489761966,64,64
+Asian,d_degree,predicted arrivals,-0.06040729539771092,0.04601045561735409,125,65
+Asian,d_degree,predicted arrivals + 2013 level,0.04821858490784932,0.062035380021841634,125,65
+Asian,d_degree,"predicted arrivals, excl. Auckland",-0.15107797817238794,0.10304387849853247,123,64
+Asian,d_post_school,predicted arrivals,-0.1706388932950518,0.05387566964410955,125,65
+Asian,d_post_school,predicted arrivals + 2013 level,-0.04833930572487337,0.06277175889220073,125,65
+Asian,d_post_school,"predicted arrivals, excl. Auckland",-0.27358150912484713,0.11311642964600388,123,64
+Asian,d_none,predicted arrivals,0.22328315867910462,0.04346639638133026,125,65
+Asian,d_none,predicted arrivals + 2013 level,0.15512008166229596,0.0487982733011468,125,65
+Asian,d_none,"predicted arrivals, excl. Auckland",0.2727716792845008,0.10107341772286338,123,64
+Asian,d_degree,"2018-23, actual arrivals",-0.1533205639036822,0.03499676016434549,64,64
+Pacific Peoples,d_degree,predicted arrivals,0.03476861548822795,0.023103242211645603,110,57
+Pacific Peoples,d_degree,predicted arrivals + 2013 level,0.03407401519502467,0.0232087408019404,110,57
+Pacific Peoples,d_degree,"predicted arrivals, excl. Auckland",0.13628830786547796,0.1032672189400988,108,56
+Pacific Peoples,d_post_school,predicted arrivals,-0.1517148037354004,0.03963676872670727,110,57
+Pacific Peoples,d_post_school,predicted arrivals + 2013 level,-0.14725087045592003,0.03783841303495173,110,57
+Pacific Peoples,d_post_school,"predicted arrivals, excl. Auckland",-0.33082012224551305,0.12924080321235806,108,56
+Pacific Peoples,d_none,predicted arrivals,0.3184375349102949,0.057304241321210314,110,57
+Pacific Peoples,d_none,predicted arrivals + 2013 level,0.31240410416033804,0.050303494247565896,110,57
+Pacific Peoples,d_none,"predicted arrivals, excl. Auckland",0.701994586512144,0.10610647654568289,108,56
+Pacific Peoples,d_degree,"2018-23, actual arrivals",-0.05568034095800608,0.019927864135690646,57,57
+Total,d_degree,predicted arrivals,0.22720785834060475,0.0270662739440846,130,66
+Total,d_degree,predicted arrivals + 2013 level,0.2512349966875595,0.03814637948536185,130,66
+Total,d_degree,"predicted arrivals, excl. Auckland",0.3571019003018375,0.07669861347940445,128,65
+Total,d_post_school,predicted arrivals,-0.0056624131143840255,0.01962885103221994,130,66
+Total,d_post_school,predicted arrivals + 2013 level,0.19449649949003486,0.08702415900808128,130,66
+Total,d_post_school,"predicted arrivals, excl. Auckland",-0.06493622092711243,0.056368066991463815,128,65
+Total,d_none,predicted arrivals,0.3508193523207843,0.04271280008404589,130,66
+Total,d_none,predicted arrivals + 2013 level,0.10637819535107397,0.0480838687950436,130,66
+Total,d_none,"predicted arrivals, excl. Auckland",0.583620439037791,0.046217691719870654,128,65
+Total,d_degree,"2018-23, actual arrivals",-0.040049707015371715,0.030421310063265965,64,64

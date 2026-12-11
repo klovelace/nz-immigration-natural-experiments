@@ -1,0 +1,68 @@
+Panel: 46 fields x 10 years; domestic enrolments in matched fields 2025: 250,295 of all-field total (see FOS_ENR.2)
+Australian online vacancies, annual average (all occupations): {2015: 156336.0, 2016: 164730.0, 2017: 171807.0, 2018: 182370.0, 2019: 172993.0, 2020: 137501.0, 2021: 224508.0, 2022: 284732.0, 2023: 276893.0, 2024: 236511.0, 2025: 210648.0, 2026: 211007.0}
+
+== Elasticity of NZ training in a field to last year's Australian vacancies in matching occupations
+                                         spec outcome   regressor      b    se     lo    hi   n  fields
+                          domestic enrolments  ln_dom  ln_vac_lag  0.135 0.085 -0.031 0.301 460      46
+  domestic enrolments, weighted by field size  ln_dom  ln_vac_lag  0.056 0.069 -0.080 0.192 460      46
+          domestic enrolments, + field trends  ln_dom  ln_vac_lag  0.109 0.072 -0.032 0.251 460      46
+domestic enrolments, fields >= 1,000 students  ln_dom  ln_vac_lag  0.120 0.091 -0.058 0.297 410      41
+     domestic enrolments, same-year vacancies  ln_dom      ln_vac  0.104 0.066 -0.025 0.233 460      46
+    domestic enrolments, lag + lead (placebo)  ln_dom  ln_vac_lag  0.144 0.097 -0.046 0.334 460      46
+    domestic enrolments, lag + lead (placebo)  ln_dom ln_vac_lead -0.017 0.063 -0.140 0.105 460      46
+        international enrolments (comparison)  ln_int  ln_vac_lag  0.266 0.115  0.042 0.491 460      46
+                   apprentices (trade fields)  ln_app  ln_vac_lag -0.622 0.591 -1.780 0.536 232      29
+             apprentices, same-year vacancies  ln_app      ln_vac -0.655 0.675 -1.978 0.669 232      29
+            domestic enrolments, trade fields  ln_dom  ln_vac_lag  0.301 0.229 -0.148 0.751 130      13
+        domestic enrolments, non-trade fields  ln_dom  ln_vac_lag  0.121 0.094 -0.062 0.304 330      33
+
+== Long difference: domestic enrolments 2019->2023 vs Australian vacancies 2018->2022 (log points)
+                                                      d_ln_domestic_2019_23  d_ln_au_vac_2018_22
+field                                                                                           
+Tourism                                                               -0.86                -0.17
+Architecture and Urban Environment                                     0.28                -0.08
+Law                                                                   -0.05                -0.04
+Banking, Finance and Related Fields                                    0.30                -0.01
+Graphic and Design Studies                                             0.02                -0.01
+Sales and Marketing                                                    0.05                -0.00
+Accountancy                                                           -0.27                 0.06
+Manufacturing, Engineering and Technology                             -0.40                 0.11
+Mathematical Sciences                                                 -0.07                 0.16
+Other Information Technology                                           0.21                 0.16
+Optical Science                                                        0.04                 0.20
+Computer Science                                                       0.25                 0.21
+Information Systems                                                   -0.17                 0.21
+Civil Engineering                                                      0.23                 0.25
+Building                                                               0.37                 0.25
+Mechanical and Industrial Engineering and Technology                   0.07                 0.32
+Pharmacy                                                               0.30                 0.35
+Personal Services                                                     -0.01                 0.36
+Office Studies                                                         0.04                 0.40
+Process and Resources Engineering                                     -0.03                 0.41
+Radiography                                                            0.33                 0.41
+Automotive Engineering and Technology                                 -0.06                 0.42
+Communication and Media Studies                                       -0.18                 0.43
+Electrical and Electronic Engineering and Technology                   0.67                 0.43
+Forestry Studies                                                      -0.37                 0.45
+Justice and Law Enforcement                                            0.18                 0.46
+Environmental Studies                                                 -0.08                 0.52
+Performing Arts                                                       -0.23                 0.53
+Sport and Recreation                                                  -0.13                 0.61
+Horticulture and Viticulture                                           0.13                 0.63
+Economics and Econometrics                                            -0.23                 0.63
+Aerospace Engineering and Technology                                  -0.10                 0.69
+Behavioural Science                                                    0.22                 0.69
+Food and Hospitality                                                  -0.42                 0.70
+Human Welfare Studies and Services                                     0.08                 0.73
+Nursing                                                                0.08                 0.75
+Dental Studies                                                         0.11                 0.80
+Maritime Engineering and Technology                                   -0.06                 0.81
+Agriculture                                                            0.15                 0.83
+Medical Studies                                                       -0.01                 0.85
+Rehabilitation Therapies                                               0.03                 0.86
+Earth Sciences                                                        -0.12                 0.95
+Teacher Education                                                     -0.20                 1.03
+Biological Sciences                                                   -0.00                 1.08
+Chemical Sciences                                                     -0.09                 1.48
+Veterinary Studies                                                     0.06                 1.79
+corr: 0.01

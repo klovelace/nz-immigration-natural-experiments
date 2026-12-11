@@ -1,0 +1,39 @@
+== Trust by migrant status (% of people 15+)
+Response category  high        low      
+year               2016  2023 2016  2023
+Category                                
+Born in NZ         65.0  55.1  9.7  14.5
+Long-term migrant  73.1  65.7  5.4  10.2
+Recent migrant     81.2  76.1  7.4   5.9
+Total              67.9   NaN  8.5   NaN
+Total (15+)         NaN  58.9  NaN  13.0
+TAs without region: ['Area Outside Territorial Authority', 'Chatham Islands', 'New Zealand']
+Test A TAs without region: []
+
+== 2023 regions: trust (% rating 7-10), overseas-born share, arrivals 2016-23 per 100
+                                          low  high  os_share  arr_actual_per100  arr_pred_per100  high_nzborn_implied
+Category                                                                                                              
+Auckland                                 10.8  61.0      0.43              29.04            14.14                53.57
+Bay of Plenty                            15.3  58.4      0.21              13.88             5.28                55.13
+Canterbury                               11.6  63.5      0.25              15.09             6.32                61.07
+Gisborne, Hawke's Bay                    16.2  48.0      0.16              11.43             3.84                43.53
+Manawatū-Whanganui                       17.5  50.0      0.16               8.69             4.67                46.02
+Nelson, Tasman, Marlborough, West Coast  14.7  56.8      0.21              13.23             4.97                53.07
+Northland                                14.2  52.1      0.17               7.63             3.96                48.22
+Otago                                    12.8  59.9      0.24              17.47             6.12                56.45
+Southland                                14.0  57.8      0.14               8.95             3.77                55.59
+Taranaki                                 15.5  59.2      0.15               7.03             3.97                57.13
+Waikato                                  16.8  52.5      0.22              12.52             5.69                47.33
+Wellington                               11.4  63.8      0.28              13.87             8.41                61.00
+slope, correlation: {'high~os_share': (np.float64(35.528), np.float64(0.54)), 'high~arr_actual_per100': (np.float64(0.401), np.float64(0.46)), 'high_nzborn_implied~os_share': (np.float64(23.239), np.float64(0.32)), 'high_nzborn_implied~arr_actual_per100': (np.float64(0.229), np.float64(0.24)), 'low~os_share': (np.float64(-20.257), np.float64(-0.73)), 'low~arr_actual_per100': (np.float64(-0.242), np.float64(-0.65))}
+
+== 5 region groups, 2016 -> 2023 (high trust = % rating 7-10)
+                      high16  high23  low16  low23  os13  os23  arr_per100_2016_23  nzb16  nzb23  d_high  d_nzb
+g                                                                                                              
+Auckland               68.40   61.00   7.30  10.80  0.39  0.43               29.04  62.51  53.57   -7.40  -8.94
+Canterbury             68.50   63.50   8.00  11.60  0.20  0.25               15.09  66.18  61.07   -5.00  -5.11
+Rest of North Island   64.02   53.19  11.19  16.10  0.16  0.19               11.03  61.37  49.06  -10.83 -12.31
+Rest of South Island   71.40   58.39   7.90  13.71  0.16  0.21               14.27  70.17  55.05  -13.01 -15.12
+Wellington             73.00   63.80   5.90  11.40  0.25  0.28               13.87  71.52  61.00   -9.20 -10.53
+d_high: slope per arrival per 100 = 0.169, corr = 0.39
+d_nzb: slope per arrival per 100 = 0.160, corr = 0.30

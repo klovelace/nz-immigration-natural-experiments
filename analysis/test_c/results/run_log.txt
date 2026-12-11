@@ -1,0 +1,89 @@
+== Calibration (2018/19)
+population in profiles: 4,833,000
+  IDI-allocated direct_tax      $ 40.07bn
+  IDI-allocated indirect_tax    $ 17.28bn
+  IDI-allocated income_support  $ 26.59bn
+  IDI-allocated nzs             $ 14.43bn
+  IDI-allocated education       $ 12.07bn
+  IDI-allocated health          $ 18.00bn
+  health scale 1.015, education scale 1.184
+  core Crown revenue $93.6bn; residual (company tax etc) $36.3bn = $7,505/person
+  residual spending $5,754/person (pure public goods $1,259, congestible $4,495)
+  implied core Crown balance (all residents, average cost): $6.8bn (actual revenue-expenses $6.7bn)
+
+== Validation vs Treasury AN 26/02 (foreign-born 32% of population, 38% of tax)
+   year  overseas_pop_share  overseas_tax_share_age_only  uplift_needed_to_hit_38pct
+0  2013               0.252                        0.293                         NaN
+1  2018               0.274                        0.322                         NaN
+2  2023               0.288                        0.346                       1.156
+long-run direct-tax multipliers: {'Skilled principal': 1.45, 'Skilled secondary': 0.61, 'Partnership': 0.62, 'Pacific quota': 0.71, 'Parent': 0.22, 'Refugee quota': 0.45, 'NZ-born comparator': 1.0}
+approvals-weighted adult multiplier (Australian-based central) 0.90; NZ stock implies 1.16; NZ-calibrated work scale k = 1.28
+
+== Lifetime NPV ($000) by age at arrival, central
+                       0    10     20     25     30     35     40     45     50     55     60     65     70
+type                                                                                                       
+Skilled principal  -39.0  24.0  290.0  324.0  328.0  306.0  270.0  203.0  143.0   67.0   -9.0  -82.0 -122.0
+Skilled secondary  -39.0  24.0   27.0   44.0   44.0   31.0   10.0  -27.0  -53.0  -83.0 -118.0 -145.0 -159.0
+Partnership        -39.0  24.0   12.0   29.0   30.0   19.0   -1.0  -37.0  -61.0  -90.0 -122.0 -147.0 -160.0
+Pacific quota      -39.0  24.0   25.0   45.0   49.0   39.0   20.0  -17.0  -44.0  -76.0 -111.0 -139.0 -156.0
+Parent             -39.0  24.0  -72.0  -59.0  -58.0  -66.0  -83.0 -108.0 -118.0 -126.0 -151.0 -169.0 -173.0
+Refugee quota      -39.0  24.0 -132.0 -124.0 -120.0 -126.0 -136.0 -154.0 -171.0 -184.0 -208.0 -193.0 -200.0
+NZ-born comparator -26.0  50.0  147.0  167.0  162.0  133.0   93.0   28.0  -52.0 -145.0 -238.0 -331.0 -339.0
+
+== Lifetime NPV ($000), NZ-calibrated earnings
+                       0    10     20     25     30     35     40     45     50     55     60     65     70
+type                                                                                                       
+Skilled principal  -39.0  24.0  394.0  435.0  443.0  417.0  376.0  296.0  221.0  126.0   33.0  -57.0 -108.0
+Skilled secondary  -39.0  24.0   72.0   91.0   92.0   78.0   54.0   11.0  -21.0  -59.0 -100.0 -135.0 -153.0
+Partnership        -39.0  24.0   57.0   77.0   79.0   66.0   43.0    2.0  -29.0  -65.0 -105.0 -137.0 -154.0
+Pacific quota      -39.0  24.0   77.0  101.0  106.0   94.0   72.0   28.0   -6.0  -47.0  -91.0 -127.0 -149.0
+Parent             -39.0  24.0  -54.0  -40.0  -38.0  -46.0  -64.0  -91.0 -103.0 -114.0 -143.0 -164.0 -170.0
+Refugee quota      -39.0  24.0 -100.0  -90.0  -85.0  -93.0 -106.0 -127.0 -149.0 -168.0 -197.0 -186.0 -196.0
+NZ-born comparator -26.0  50.0  147.0  167.0  162.0  133.0   93.0   28.0  -52.0 -145.0 -238.0 -331.0 -339.0
+
+== Last adult arrival age with positive lifetime NPV
+type                                         NZ-born comparator  Pacific quota  Parent  Partnership  Refugee quota  Skilled principal  Skilled secondary
+scenario                                                                                                                                                
+NZ-calibrated earnings (Treasury 38% share)                46.0           49.0     NaN         45.0            NaN               61.0               47.0
+central (r 3%, average cost)                               46.0           43.0     NaN         39.0            NaN               59.0               41.0
+child arrivals earn 15% less                               46.0           43.0     NaN         39.0            NaN               59.0               41.0
+company tax follows earnings                               50.0           43.0     NaN         35.0            NaN               60.0               38.0
+health costs +1%/yr faster                                 42.0           37.0     NaN          NaN            NaN               57.0               35.0
+marginal cost of public goods                              48.0           47.0     NaN         43.0            NaN               60.0               44.0
+migrant earnings gaps 50% worse                            46.0           32.0     NaN          NaN            NaN               60.0               32.0
+no onward emigration                                       46.0           31.0     NaN          NaN            NaN               56.0               29.0
+old NZS rule (10 yrs)                                      46.0           43.0     NaN         39.0            NaN               56.0               41.0
+r 2%                                                       42.0           37.0     NaN         31.0            NaN               57.0               35.0
+r 5%                                                       51.0           50.0     NaN         47.0            NaN               61.0               48.0
+
+== Cohort (residence approvals 2016-07 onward) by scenario
+                                       scenario  approvals_mean_npv  share_in_negative_cells  nz_newborn_npv  mean_Pacific quota  mean_Parent  mean_Partnership  mean_Refugee quota  mean_Skilled principal
+0                  central (r 3%, average cost)           81010.559                    0.108      -26020.661           22870.475  -158499.314          6588.219          -72048.991              118442.054
+1   NZ-calibrated earnings (Treasury 38% share)          131437.272                    0.056      -26020.661           53381.603  -152578.435         46176.459          -55943.736              175546.510
+2                                          r 2%           74678.185                    0.179      -32757.299           14652.794  -188110.195        -15759.083          -92740.174              118039.870
+3                                          r 5%           76850.243                    0.104      -46435.127           22229.912  -115024.100         23585.968          -54144.543              105681.992
+4                 marginal cost of public goods          107572.579                    0.079       25331.356           50855.404  -142242.565         33058.130          -44734.517              145319.907
+5                  company tax follows earnings          102998.491                    0.201      -96780.618            6543.932  -227809.057        -20229.072         -121904.253              161496.970
+6                          no onward emigration           73419.102                    0.256      -26020.661            5513.609  -235169.651        -40831.048         -122934.561              126479.576
+7                         old NZS rule (10 yrs)           78543.063                    0.108      -26020.661           22052.584  -170632.594          4077.374          -75085.528              116297.779
+8                    health costs +1%/yr faster           51024.650                    0.298     -114042.854           -7725.049  -177129.781        -23534.543         -105158.410               88230.765
+9               migrant earnings gaps 50% worse           75588.328                    0.275      -26020.661           -1104.263  -167121.273        -24541.364          -91928.977              121524.850
+10                 child arrivals earn 15% less           73840.600                    0.156      -26020.661            8966.308  -158505.459          3237.846          -86537.086              110478.014
+
+== Parent: NPV under new vs old NZS rule
+                npv_new_rule  nzs_age_new  npv_old_rule  nzs_age_old
+age_at_arrival                                                      
+50                 -117832.0           68     -139275.0           65
+55                 -125596.0           71     -174351.0           65
+60                 -150921.0           73     -177031.0           70
+65                 -169285.0           76     -177835.0           75
+70                 -173088.0           80     -173088.0           80
+75                 -162625.0           85     -162625.0           85
+
+Parent approvals by year: {'2016': 1599, '2017': 612, '2018': 1641, '2019': 192, '2020': 60, '2021': 51, '2022': 171, '2023': 1257, '2024': 4494, '2025': 1938, '2026': 2583} 
+by age: {'0-19 Years': 3, '20-29 Years': 33, '30-39 Years': 3, '40-49 Years': 57, '50-59 Years': 2559, '60-64 Years': 4164, '65+ Years': 7779}
+
+== Annual net contribution of the 2013 census stock, 2018/19 policy & prices (BERL 2013: +$2.9bn)
+                                  overseas_bn  nz_born_bn  overseas_per_person  nz_born_per_person
+age only (multipliers = 1)               3.18         2.6              3169.62              871.86
+with Treasury-implied tax uplift         4.68         2.6              4675.53              871.86

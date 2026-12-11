@@ -1,0 +1,115 @@
+== A. Mechanism
+                                                                                        model  b_au  se_au  b_nz  se_nz  n
+NZ-citizen net PLT with Australia (% of working-age pop) ~ AU unemployment + trend, 1979-2017 0.166  0.019   NaN    NaN 39
+                                                             ... + NZ unemployment, 1986-2017 0.157  0.077 0.015  0.062 32
+
+== B. Annual first stage: cumulative net migration (% of WAP) on mean AU unemployment
+     outcome  k  fs_b  fs_se      F  n  start  end
+log_wb_gdppc  1 0.205  0.042 24.273 45   1981 2025
+log_wb_gdppc  2 0.456  0.098 21.592 44   1981 2024
+log_wb_gdppc  3 0.702  0.160 19.150 43   1981 2023
+log_gdp_pwap  1 0.222  0.061 13.074 36   1990 2025
+log_gdp_pwap  2 0.502  0.116 18.740 35   1990 2024
+log_gdp_pwap  3 0.704  0.218 10.482 34   1990 2023
+
+== B. Annual IV, by spec, GDP per person outcomes
+                          spec      outcome  k     b   se  ar_lo  ar_hi     F  ols_b  ols_se  n
+baseline (total net migration) log_wb_gdppc  1  0.69 1.33  -2.37   3.32 24.27   0.57    0.35 45
+baseline (total net migration) log_wb_gdppc  2  1.18 0.95  -1.01   3.11 21.59   0.89    0.36 44
+baseline (total net migration) log_wb_gdppc  3  1.09 0.84  -0.75   2.92 19.15   1.06    0.36 43
+baseline (total net migration) log_gdp_pwap  1  0.78 0.71  -0.45   3.00 13.07   0.30    0.25 36
+baseline (total net migration) log_gdp_pwap  2  0.57 0.61  -0.87   1.80 18.74   0.56    0.26 35
+baseline (total net migration) log_gdp_pwap  3  0.78 0.70  -1.12   2.32 10.48   0.79    0.27 34
+ NZ-citizen net migration as X log_wb_gdppc  1  0.85 1.63  -2.95   3.93 28.30   1.20    0.58 45
+ NZ-citizen net migration as X log_wb_gdppc  2  1.57 1.30  -1.27   4.36 21.32   1.73    0.69 44
+ NZ-citizen net migration as X log_wb_gdppc  3  1.37 1.11  -0.83   3.85 28.10   1.61    0.64 43
+ NZ-citizen net migration as X log_gdp_pwap  1  0.93 0.82  -0.61   3.59 10.38   0.98    0.45 36
+ NZ-citizen net migration as X log_gdp_pwap  2  0.64 0.70  -0.98   2.29 12.38   1.05    0.45 35
+ NZ-citizen net migration as X log_gdp_pwap  3  0.77 0.68  -1.10   2.19 11.86   1.19    0.35 34
+                      no trend log_wb_gdppc  1 -0.71 1.85 -15.00  15.00  1.61   0.35    0.39 45
+                      no trend log_wb_gdppc  2 -0.90 2.14 -15.00  15.00  1.00   0.65    0.44 44
+                      no trend log_wb_gdppc  3 -0.05 1.51 -15.00  15.00  0.93   0.86    0.46 43
+                      no trend log_gdp_pwap  1 -2.02 2.96 -15.00  15.00  0.95   0.17    0.26 36
+                      no trend log_gdp_pwap  2 -4.12 8.82 -15.00  15.00  0.30   0.38    0.26 35
+                      no trend log_gdp_pwap  3 -2.66 4.74 -15.00  15.00  0.40   0.62    0.29 34
+           pre-COVID (to 2019) log_wb_gdppc  1  0.40 1.36  -2.72   3.08 25.94   0.72    0.37 39
+           pre-COVID (to 2019) log_wb_gdppc  2  0.84 0.94  -1.30   2.72 24.94   0.95    0.43 38
+           pre-COVID (to 2019) log_wb_gdppc  3  0.77 0.70  -0.71   2.21 33.46   1.09    0.40 37
+           pre-COVID (to 2019) log_gdp_pwap  1  0.81 0.76  -0.45   3.21 14.55   0.42    0.26 30
+           pre-COVID (to 2019) log_gdp_pwap  2  0.44 0.56  -0.79   1.56 29.51   0.65    0.30 29
+           pre-COVID (to 2019) log_gdp_pwap  3  0.46 0.50  -0.97   1.29 18.93   0.97    0.29 28
+                drop 2020-2023 log_wb_gdppc  1  0.62 1.22  -2.03   3.09 30.29   0.91    0.37 40
+                drop 2020-2023 log_wb_gdppc  2  0.97 0.86  -0.94   2.68 28.42   1.08    0.41 39
+                drop 2020-2023 log_wb_gdppc  3  0.77 0.70  -0.71   2.21 33.46   1.09    0.40 38
+                drop 2020-2023 log_gdp_pwap  1  0.83 0.76  -0.44   3.57 10.41   0.44    0.28 31
+                drop 2020-2023 log_gdp_pwap  2  0.44 0.53  -0.79   1.50 21.49   0.74    0.29 30
+                drop 2020-2023 log_gdp_pwap  3  0.46 0.50  -0.97   1.29 18.93   0.97    0.29 29
+
+== B. Annual IV baseline, all outcomes, k=2
+                                            label     b   se  ar_lo  ar_hi     F  ols_b  ols_se  rf_b  rf_se  n
+    GDP per person (World Bank, total population)  1.18 0.95  -1.01   3.11 21.59   0.89    0.36  0.54   0.47 44
+                       GDP per working-age person  0.57 0.61  -0.87   1.80 18.74   0.56    0.26  0.29   0.32 35
+                                      GDP (total)  1.28 0.76  -0.45   2.95 16.71   1.14    0.32  0.59   0.39 35
+                              GDP per hour worked -2.73 0.92 -13.78  -1.65  5.25  -0.67    0.20 -0.96   0.21 35
+                     Hours per working-age person  5.67 2.66   1.93  15.00  6.05   1.68    0.44  1.46   0.50 37
+                Employment per working-age person  2.96 2.08  -0.25  15.00  4.81   1.19    0.38  0.82   0.45 37
+                Investment per working-age person  5.75 2.90  -0.09  13.24 14.69   2.51    1.37  2.53   1.31 35
+    Residential investment per working-age person 15.39 6.69   5.73  15.00  8.55   3.24    2.97  5.27   1.62 35
+Non-residential investment per working-age person  2.96 3.16  -4.29  10.17 14.45   2.35    1.02  1.37   1.51 35
+                             Real hourly earnings -1.47 1.54 -15.00  15.00  1.94   0.07    0.22 -0.40   0.25 34
+                                Real house prices  4.79 3.58  -1.97  13.42 24.09   2.07    2.10  2.21   1.58 37
+
+== B. NZ-citizen X, all outcomes, k=2
+                                            label     b   se  ar_lo  ar_hi     F  ols_b  n
+    GDP per person (World Bank, total population)  1.57 1.30  -1.27   4.36 21.32   1.73 44
+                       GDP per working-age person  0.64 0.70  -0.98   2.29 12.38   1.05 35
+                                      GDP (total)  1.27 0.73  -0.47   2.82 15.85   1.82 35
+                              GDP per hour worked -2.36 0.65  -5.52  -1.47  8.78  -1.12 35
+                     Hours per working-age person  3.86 1.60   1.26   8.94 14.90   2.32 37
+                Employment per working-age person  2.16 1.23  -0.19   5.45 15.34   1.56 37
+                Investment per working-age person  5.39 2.66  -0.08  11.91 16.22   5.23 35
+    Residential investment per working-age person 11.63 3.40   5.33  15.00 17.47  10.26 35
+Non-residential investment per working-age person  2.96 3.18  -4.22  10.40 14.18   3.57 35
+                             Real hourly earnings -0.81 0.67  -3.53   0.15 10.95   0.03 34
+                                Real house prices  5.03 3.12  -2.68  10.71 26.17  10.93 37
+
+== C. Quarterly 2002-2026 LP-IV (X = cumulative net migration % of WAP)
+ h  fs_b  fs_se     F      b       se  ar_lo  ar_hi  ols_b  ols_se  n
+ 0 -0.01   0.03  0.15 -33.48    88.67 -15.00  15.00   0.97    0.59 98
+ 1  0.00   0.07  0.00 824.37 71558.50 -15.00  15.00   0.61    0.43 97
+ 2  0.07   0.10  0.52  13.04    18.52 -15.00  15.00   0.43    0.37 96
+ 3  0.18   0.12  2.39   6.19     4.31   2.38  15.00   0.38    0.25 95
+ 4  0.32   0.16  4.06   3.97     2.29   1.64  15.00   0.22    0.22 94
+ 5  0.50   0.18  7.88   2.84     1.23   1.38  10.55   0.37    0.17 93
+ 6  0.70   0.19 13.82   2.11     0.77   1.07   5.17   0.37    0.20 92
+ 7  0.89   0.20 20.50   1.81     0.59   0.97   3.78   0.37    0.20 91
+ 8  1.05   0.21 25.51   1.64     0.51   0.90   3.20   0.29    0.20 90
+ 9  1.22   0.21 32.54   1.54     0.45   0.88   2.84   0.17    0.22 89
+10  1.33   0.20 42.12   1.36     0.39   0.76   2.42   0.12    0.23 88
+11  1.48   0.20 55.35   1.16     0.34   0.61   2.03   0.06    0.24 87
+12  1.52   0.22 49.75   0.88     0.43   0.14   1.93   0.01    0.22 86
+                                      ols_b       ols_se      
+h                                         4     8      4     8
+label                                                         
+GDP (total)                            0.97  1.11   0.25  0.24
+GDP per hour worked                   -0.85 -0.87   0.22  0.20
+GDP per working-age person             0.22  0.29   0.22  0.20
+Hours per person                       0.97  1.24   0.34  0.34
+Investment per person                 -0.55 -0.16   0.80  1.39
+Non-residential investment per person -0.36  0.40   0.59  0.85
+Real hourly earnings                   0.46  0.53   0.21  0.14
+Real house prices                      1.87  2.44   1.75  1.87
+Residential investment per person     -0.26 -1.84   2.24  2.88
+
+== D. HLFS working-age population growth as X, 1988-2026 (first attempt)
+ h  fs_b  fs_se     F      b     se   n
+ 0 0.006  0.008 0.595 15.158 25.654 152
+ 4 0.110  0.057 3.693  4.519  3.061 148
+ 8 0.281  0.148 3.625  3.557  1.880 144
+12 0.434  0.194 4.974  2.683  1.211 140
+
+== E. Reduced form of NZ goods exports per person on AU unemployment (2002+)
+ h   rf_b  rf_se  n
+ 0  0.310  0.283 98
+ 4 -0.596  0.431 94
+ 8 -1.146  0.458 90

@@ -1,0 +1,80 @@
+====================================================================================================
+A. CELL EVENT STUDY (region x division, cell FE + division x quarter FE; b per 10 points of 2019 temporary share)
+quarter        2018Q4        2020Q4         2021Q4         2022Q2         2022Q4         2023Q4         2024Q4         2025Q4         2026Q2
+outcome                                                                                                                                     
+citizen  -0.04 (0.22)   -0.15 (0.5)    1.27 (0.51)    2.22 (0.93)    2.48 (0.46)     0.65 (0.8)    0.18 (1.39)    -0.27 (2.0)   -0.65 (1.86)
+migrant    5.3 (0.78)  -9.18 (1.56)  -16.74 (2.69)  -17.51 (2.49)  -13.82 (2.15)  -13.13 (3.67)  -16.66 (4.02)  -18.28 (4.53)  -20.48 (4.62)
+total    -0.12 (0.21)  -2.18 (0.35)    -3.72 (0.7)   -3.12 (0.67)    -2.5 (0.75)    0.72 (0.76)    0.75 (1.07)    0.89 (1.49)     0.7 (1.68)
+
+====================================================================================================
+B. CELL LONG DIFFERENCES, 2SLS (local jobs per migrant job; SEs clustered by region)
+
+-- outcome: citizen employees per migrant job
+window                                                                  reopen                                         shut
+spec                                                                                                                       
+industry + region FE                +0.05 (0.14) F=13 [-0.18,+0.50]  OLS +0.13  -0.25 (0.06) F=270 [-0.38,-0.14]  OLS +0.10
+industry + region FE, net of trend   -0.01 (0.18) F=7 [-0.30,+0.98]  OLS +0.04  -0.32 (0.11) F=119 [-0.55,-0.12]  OLS +0.39
+industry FE                         -0.07 (0.18) F=27 [-0.33,+0.44]  OLS -0.03  -0.19 (0.07) F=280 [-0.33,-0.07]  OLS +0.06
+industry FE, excluding Auckland     +1.15 (0.58) F=15 [+0.29,+3.15]  OLS +0.63    -0.15 (0.33) F=7 [-2.26,+0.32]  OLS +0.49
+industry FE, net of 2017-19 trend   +0.14 (0.28) F=12 [-0.23,+1.30]  OLS +0.03  -0.34 (0.07) F=330 [-0.49,-0.21]  OLS -0.02
+industry FE, unweighted             +0.33 (0.37) F=14 [-0.17,+1.78]  OLS +0.20   -0.02 (0.15) F=51 [-0.37,+0.26]  OLS +0.27
+no fixed effects                    -0.77 (0.13) F=52 [-1.08,-0.55]  OLS -0.55  +0.11 (0.12) F=311 [-0.11,+0.36]  OLS +0.36
+
+-- outcome: total employees per migrant job
+window                                                                  reopen                                         shut
+spec                                                                                                                       
+industry + region FE                +1.05 (0.14) F=13 [+0.82,+1.50]  OLS +1.13  +0.75 (0.06) F=270 [+0.62,+0.86]  OLS +1.10
+industry + region FE, net of trend   +0.99 (0.18) F=7 [+0.70,+1.98]  OLS +1.04  +0.68 (0.11) F=119 [+0.45,+0.88]  OLS +1.39
+industry FE                         +0.93 (0.18) F=27 [+0.67,+1.44]  OLS +0.97  +0.81 (0.07) F=280 [+0.67,+0.93]  OLS +1.06
+industry FE, excluding Auckland     +2.15 (0.58) F=15 [+1.29,+4.15]  OLS +1.63    +0.85 (0.33) F=7 [-1.26,+1.32]  OLS +1.49
+industry FE, net of 2017-19 trend   +1.14 (0.28) F=12 [+0.77,+2.30]  OLS +1.03  +0.66 (0.07) F=330 [+0.51,+0.79]  OLS +0.98
+industry FE, unweighted             +1.33 (0.37) F=14 [+0.83,+2.78]  OLS +1.20   +0.98 (0.15) F=51 [+0.63,+1.26]  OLS +1.27
+no fixed effects                    +0.23 (0.13) F=52 [-0.08,+0.45]  OLS +0.45  +1.11 (0.12) F=311 [+0.89,+1.36]  OLS +1.36
+
+====================================================================================================
+C. REGION LEVEL (16 regions; HC1). Industry-mix control = region's predicted local change if each industry
+   followed the rest of the country; emigration = NZ-citizen net migration over the window (% of 2019 employment).
+
+-- outcome: citizen employees per migrant job
+window                                                                   reopen                                         shut
+spec                                                                                                                        
+industry mix                         +0.13 (0.26) F=35 [-0.26,+0.88]  OLS -0.23   -0.04 (0.17) F=88 [-0.39,+0.28]  OLS +0.03
+industry mix + NZ-citizen migration  +1.44 (1.06) F=12 [-0.04,+5.66]  OLS -0.47    -0.04 (0.46) F=7 [-2.79,+0.61]  OLS +0.12
+no controls                          +0.01 (0.27) F=44 [-0.43,+0.69]  OLS -0.28  +0.00 (0.14) F=107 [-0.27,+0.26]  OLS +0.04
+
+-- outcome: total employees per migrant job
+window                                                                   reopen                                         shut
+spec                                                                                                                        
+industry mix                         +1.13 (0.26) F=35 [+0.74,+1.88]  OLS +0.77   +0.96 (0.17) F=88 [+0.61,+1.28]  OLS +1.03
+industry mix + NZ-citizen migration  +2.44 (1.06) F=12 [+0.96,+6.00]  OLS +0.53    +0.96 (0.46) F=7 [-1.79,+1.61]  OLS +1.12
+no controls                          +1.01 (0.27) F=44 [+0.57,+1.69]  OLS +0.72  +1.00 (0.14) F=107 [+0.73,+1.26]  OLS +1.04
+
+====================================================================================================
+D. HLFS AREAS (12): change in unemployment / employment rate (percentage points) per migrant job equal to
+   1% of the area's 2019 employment. HC1.
+
+-- outcome: urate
+window                                                                   reopen                                         shut
+spec                                                                                                                        
+industry mix                         -0.07 (0.12) F=32 [-0.40,+0.12]  OLS -0.00   -0.10 (0.18) F=76 [-0.51,+0.22]  OLS -0.03
+industry mix + NZ-citizen migration  -0.73 (0.25) F=10 [-1.84,-0.38]  OLS -0.38    -0.19 (0.50) F=5 [-6.00,+0.39]  OLS +0.03
+no controls                          -0.02 (0.10) F=45 [-0.26,+0.15]  OLS +0.03  -0.09 (0.17) F=101 [-0.45,+0.21]  OLS -0.02
+
+-- outcome: erate
+window                                                                   reopen                                         shut
+spec                                                                                                                        
+industry mix                         +0.75 (0.43) F=32 [+0.05,+1.92]  OLS +0.56   -0.27 (0.41) F=76 [-0.99,+0.66]  OLS -0.59
+industry mix + NZ-citizen migration  +1.84 (1.35) F=10 [-0.70,+6.00]  OLS +0.77    +0.24 (1.29) F=5 [-1.49,+6.00]  OLS -0.74
+no controls                          +0.78 (0.36) F=45 [+0.16,+1.66]  OLS +0.59  -0.28 (0.37) F=101 [-0.94,+0.54]  OLS -0.58
+
+-- outcome: citizen
+window                                                                   reopen                                         shut
+spec                                                                                                                        
+industry mix                         +0.14 (0.28) F=32 [-0.28,+0.94]  OLS -0.22   -0.05 (0.22) F=76 [-0.49,+0.37]  OLS -0.00
+industry mix + NZ-citizen migration  +1.43 (1.11) F=10 [-0.11,+6.00]  OLS -0.57    -0.11 (0.57) F=5 [-6.00,+0.62]  OLS +0.03
+no controls                          +0.00 (0.27) F=45 [-0.44,+0.69]  OLS -0.29  -0.01 (0.16) F=101 [-0.33,+0.31]  OLS +0.02
+
+====================================================================================================
+PLACEBO (2017Q2 -> 2019Q4): cell local-employment change on 2019 exposure, industry FE, clustered by region
+  flow_share2019: -0.107 (0.056)
+  temp_share2019: -0.092 (0.042)

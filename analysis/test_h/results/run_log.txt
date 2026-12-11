@@ -1,0 +1,59 @@
+== Flows
+PLT 1979-2017: NZ-citizen arrivals from Australia / departures to Australia = 0.356
+Australia's share of NZ-citizen departures, PLT 2014-17 = 0.617
+       nz_arr   nz_dep  nz_arr_from_au  nz_dep_to_au_est
+year                                                    
+2016  39238.0  41643.0           19496           25695.0
+2017  37551.0  41521.0           17659           25620.0
+2018  35220.0  42503.0           15781           26226.0
+2019  36620.0  39335.0           16223           24271.0
+2020  42706.0  19086.0           18203           11777.0
+2021  31254.0  25033.0           13849           15446.0
+2022  25081.0  44780.0           11896           27631.0
+2023  23158.0  62743.0            9194           38715.0
+2024  22590.0  67352.0            8583           41559.0
+2025  25507.0  64840.0            9987           40009.0
+2026  26658.0  64452.0           10189           39769.0
+
+Departure age mix (all migrant departures 2023-25): {0: 0.059, 5: 0.05, 10: 0.043, 15: 0.06, 20: 0.129, 25: 0.177, 30: 0.129, 35: 0.092, 40: 0.065, 45: 0.048, 50: 0.04, 55: 0.033, 60: 0.025, 65: 0.02, 70: 0.013, 75: 0.007, 80: 0.004, 85: 0.002, 90: 0.001}
+
+== Central: return hazard 0.0081/yr after 5 years (0.0242 in years 1-5)
+      stay  leave   loss   sunk
+age                            
+0    -26.0   15.0  -41.0    0.0
+5     10.3   20.4  -10.0  -36.8
+10    50.5   25.0   25.5  -73.7
+15    97.1   28.4   68.7 -112.7
+18   126.6   29.2   97.3 -135.5
+20   147.3   29.0  118.2 -150.6
+22   155.0   25.2  129.8 -152.4
+25   167.2   17.9  149.2 -155.1
+30   162.4    2.3  160.1 -134.3
+35   133.0  -16.9  149.9  -90.7
+40    93.0  -39.7  132.7  -40.0
+45    27.9  -65.7   93.6   30.8
+50   -52.0  -94.6   42.6  109.4
+55  -145.4 -125.9  -19.4  193.2
+60  -237.6 -160.5  -77.2  267.1
+65  -330.7 -199.9 -130.8  332.5
+Age-mix weighted: stay 62.5k, leave -21.0k, loss per leaver 83.5k
+
+== Scenarios ($000)
+                                   loss_mean  stay_mean  leave_mean  loss_age10  loss_age20  loss_age25  loss_age30  loss_age40  loss_age50  loss_age60
+scenario                                                                                                                                               
+central                                 83.5       62.5       -21.0        25.5       118.2       149.2       160.1       132.7        42.6       -77.2
+r 2%                                    67.0       26.5       -40.5        23.3       107.5       136.0       143.0       107.1        11.6      -105.7
+r 5%                                    85.0       79.9        -5.2         4.3       102.0       137.7       156.4       149.0        77.1       -37.4
+marginal cost of public goods          114.5      102.0       -12.5        62.1       153.0       182.8       192.4       161.9        68.0       -56.4
+no one returns                          95.6       62.5       -33.1        50.5       147.3       175.1       179.9       136.1        27.8      -103.1
+20% return                              89.0       62.5       -26.5        36.0       130.9       160.7       169.2       134.8        36.8       -88.1
+50% return                              75.0       62.5       -12.5        11.6        99.9       132.0       145.9       127.9        49.6       -62.2
+returners pay 20% more direct tax       71.1       62.5        -8.6         8.1       101.6       133.8       146.3       122.9        37.1       -79.3
+NZ pays Super abroad to all (p=1)       94.0       62.5       -31.5        18.8       109.1       144.0       159.8       146.7        78.9        -5.3
+NZ pays no Super abroad (p=0)           67.7       62.5        -5.3        35.6       131.9       157.1       160.5       111.8       -11.8      -185.0
+
+== Annual scale (YE Sep 2023-26 average)
+NZ-citizen departures (all) 64,847; to Australia (x0.62) 40,013; NZ-citizen arrivals from Australia 9,488 (ratio 0.24)
+Fiscal loss: 40,013 x 83k = $3.34bn per year's leavers (PV, 2018/19 $)
+Residence approvals per year 2017-25 56,842; mean PV 81k; total $4.60bn
+Approvals needed to offset one year's leavers to Australia: 41,235

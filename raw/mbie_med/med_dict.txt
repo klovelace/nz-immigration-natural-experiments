@@ -1,0 +1,388 @@
+Migrant Employment Data
+
+Standard Output
+Data dic onary for September 2026 release
+
+This data dic onary details the various outputs produced by the MED process, defines the
+variables observed in the data, and provides a comprehensive list of all categories encoun-
+tered in the data.
+
+The September 2026 release of the Migrant Employment Data (MED) Standard Output contains finalised data
+from January 2012 through May 2026 inclusive, and provisional data from June 2026 through September 2026
+inclusive. The data set includes figures on the head count number of people employed by visa status, area of
+residence, and industry of employment.
+
+The MED is produced from the Integrated Data Infrastructure (IDI), managed by Stats NZ. The results are not
+official sta s cs. They have been created for research purposes from the IDI. The opinions, findings, recom-
+menda ons, and conclusions expressed in this report are those of the authors, not Stats NZ.
+
+Access to the anonymised data used in this study was provided by Stats NZ under the security and confiden-
+ ality provisions of the Sta s cs Act 1975. Only people authorised by the Sta s cs Act 1975 are allowed to
+
+see data about a par cular person, household, business, or organisa on, and the results in this report have
+been confiden alised to protect these groups from iden fica on and to keep their data safe.
+
+Careful considera on has been given to the privacy, security and confiden ality issues associated with using
+administra ve and survey data in the IDI. Further detail can be found in the Privacy impact assessment for the
+IDI available from www.stats.govt.nz.
+
+Contents
+
+Background and context                     2
+
+List of outputs                            4
+
+Caveats and assump ons                     8
+
+Contact us                                 9
+
+Appendix A: Accessing data through SQL     10
+
+                                        1
+Background and context
+
+The MED Standard Output provides a measure of the headcount number of people in waged and salaried
+employment, per month, per category, for a number of different categories. We categorise people based on
+their visa status, area of residence, and industry of employment.
+
+The MED is produced through the Stats NZ Integrated Data Infrastructure (IDI). The IDI is a powerful database
+of unit-level data on New Zealand and New Zealanders. By coupling this data with Immigra on New Zealand's
+administra ve dataset on people's visa status, we are able to produce an incredibly detailed base dataset that
+we then aggregate to form the MED.
+
+The MED includes people in the labour force who are in New Zealand for less than 12 months, such as some
+seasonal workers and working holiday-makers. These people are not included in official migra on sta s cs
+published by Stats NZ (see Stats NZ's webpage on Interna onal Migra on1), and will be generally classified as
+visitors to New Zealand (irrespec ve of their visa type on arrival).
+
+This dataset is built from administra ve data, which may be subject to change. While we make every effort to
+ensure that this data is accurate, you may s ll see revisions to data between releases. For more informa on,
+please see our sec on Caveats and assump ons.
+
+NOTES FOR THIS RELEASE
+
+The release notes below apply only to this most recent release of the MED Standard Output. For historical
+release notes, please contact us.
+
+No specific notes for this release.
+
+USAGE NOTES
+
+The following disclaimer applies to this data. If you publish data from the MED, we ask that you publish this
+disclaimer alongside the data, in compliance with Stats NZ's policies:
+
+    This report contains output produced from the Integrated Data Infrastructure (IDI), managed by Stats
+    NZ. The results are not official sta s cs. They have been created for research purposes from the IDI.
+    The opinions, findings, recommenda ons, and conclusions expressed in this report are those of the
+    authors, not Stats NZ.
+    Access to the data used in this study was provided by Stats NZ under condi ons designed to give effect
+    to the security and confiden ality provisions of the Data and Sta s cs Act 2022. The results presented
+    in this study are the work of the author, not Stats NZ or individual data suppliers.
+    Careful considera on has been given to the privacy, security and confiden ality issues associated with
+    using administra ve and survey data in the IDI. Further detail can be found in the Privacy impact as-
+    sessment for the IDI available from www.stats.govt.nz.
+
+HOW TO ACCESS THE MED
+
+We provide the MED in two forms:
+
+    1https://www.stats.govt.nz/publications/?filters=International+migration%2CInformation+releases
+
+                                                                  2
+· as a series of zipped collec ons of comma-separated value (CSV) files, provided through MBIE's website
+· through MBIE's WIN7207 SQL server.
+
+Please note that the CSV files, even zipped, are rela vely large (on the order of 10MB). This makes them
+imprac cal to email to our stakeholders. By offering them through MBIE's website we are able to provide you
+with a link to download the files.
+
+Data on the WIN7207 SQL server is only accessible to MBIE employees. If you wish to access this data through
+SQL, please get in touch so we can set up your access permissions. If you have access to the data in the
+WIN7207 SQL server, please see the sec on Accessing data through SQL at the end of this dic onary for more
+informa on on the table structure.
+
+We will no fy you via email when we update the MED. This email will include a link to download the CSV files
+off of MBIE's website.
+
+DATA ANONYMISATION
+
+We take privacy seriously when producing the MED, and rigorously follow Stats NZ's microdata output guide to
+ensure the privacy of New Zealanders. We apply the following rules to all counts released as part of the MED:
+
+For outputs which include a breakdown by industry or sector:
+
+· Any counts where the number of employers is less than 3 are suppressed.
+· Any counts below six (including zero counts) are suppressed.
+· All counts which are not suppressed are rounded following the table below:
+
+Count    Rounded to base
+<18      3
+19       2
+20-99    5
+100-999  10
+1000+    100
+
+For outputs which do not include a breakdown by industry or sector:
+
+· Any counts below six (including zero counts) are suppressed.
+· All counts which are not suppressed are random rounded to base three. This means:
+
+      - If a count is a mul ple of three, it is not altered.
+      - If a count is not a mul ple of three, it is randomly rounded either to the nearest mul ple of three
+
+         (two thirds chance) or to the next-nearest mul ple of three (one third chance).
+
+This means that all counts within the MED have an inherent introduced uncertainty. When two counts are
+added or subtracted, their uncertainty is also added together (so if two counts both have an uncertainty of
+±2, the sum of the counts has an uncertainty of ±4). This process--referred to as `compounding'--means that
+totals derived from random-rounded figures tend to have a high uncertainty. We recommend that rather than
+adding together values within the MED yourself, you instead use the data provided by our team at the more
+aggregated level.
+
+         3
+List of outputs
+
+The MED Standard Output contains informa on on the number of people employed per industry (ANZSIC
+division and subdivision), regional council area, and visa type per month. The dataset contains one-, two- and
+three-way breakdowns of the data, providing a total of eleven discrete datasets.
+As each of these sets is randomly-rounded, we provide data at different aggrega ons so that you can access
+the figures you need without calcula ng them.
+
+CATEGORY AND COLUMN DEFINITIONS
+
+Migrant Employment Data counts are broken down by a number of different categories. The categories used
+in crea ng the MED Standard Output, and their defini ons, are as follows. Descrip ons of possible values (for
+category variables) are defined following this sec on.
+
+Date
+
+    Relevant column: Date
+
+The date for which this data applies. Data is provided on a monthly basis, and each date is given as the last day
+of the month. Each value is a snapshot as at that month.
+This release contains finalised data from January 2012 through May 2026 inclusive, and provisional data from
+June 2026 through September 2026 inclusive.
+
+Region
+
+    Relevant column: Region
+
+We generally aggregate MED by Regional Council area, or region. A person's region is determined based on
+their current residen al address at the me of the measurement, which is in turn calculated based on adminis-
+tra ve data (including health, tax, and other data which is linked to a person's residen al address). If a person
+does not have a recognised residen al address, their area is assigned based on the area of their employer.
+The following values of region occur in the MED:
+
+    · Auckland Region
+    · Bay of Plenty Region
+    · Canterbury Region
+    · Gisborne Region
+    · Hawke's Bay Region
+    · Manawatu-Wanganui Region
+    · Marlborough Region
+    · Nelson Region
+    · Northland Region
+    · Otago Region
+    · Southland Region
+
+                                                                  4
+    · Taranaki Region
+    · Tasman Region
+    · Waikato Region
+    · Wellington Region
+    · West Coast Region
+    · Area Outside Region
+    · Unknown
+
+Counts of people who have an address, but whose address cannot be linked to a region, are given the region
+Area Outside Region. Counts of people who cannot be linked to an address are given the region Unknown.
+ANZSIC Division and Subdivision
+
+    Relevant columns: ANZSIC1_Code, ANZSIC1_Descrip on, ANZSIC2_Code, ANZSIC2_Descrip on
+
+Each person is allocated to an industry based on the enterprise that pays their wages. Almost all people are
+allocated at an Enterprise level, rather than a Business Unit (eg site or plant) level. It should be noted that many
+Enterprises operate in mul ple industries: in this case the Enterprise (and the people it pays) will be allocated
+to the industry that most closely matches the Enterprise's main ac vity. The Australian and New Zealand
+Standard Industrial Classifica on (ANZSIC) is a classifica on system for industries and industry groupings. We
+provide our data grouped by ANZSIC division and ANZSIC subdivision, and provide both the ANZSIC code and
+the text descrip on of each ANZSIC division and subdivision code. A person is allocated to a given ANZSIC
+division and subdivision based the Enterprise they are paid by.
+ANZSIC divisions represent the most aggregated categorisa on of industry levels, and can be represented
+either by a a one-le er code (eg `A') or by a broad descrip on (eg `Agriculture, Forestry and Fishing').
+ANZSIC subdivisions represent a more granular layer of detail than ANZSIC divisions, and are represented
+either by a three-symbol code (eg `A01') or a more detailed descrip on (eg `Agriculture').
+Our data is broken down into a total of 20 ANZSIC divisions and 87 ANZSIC subdivisions. For reasons of space,
+we do not list all of these divisions and subdivisions here. The full list can be found on Stats NZ's Ari2 page.
+
+Visa Type
+
+    Relevant column: Visa_Type
+
+New Zealand's popula on can be divided into:
+
+    · New Zealand ci zens. This includes:
+           - Anyone who is born in New Zealand.
+           - Anyone who we know holds a New Zealand passport.
+
+    2http://aria.stats.govt.nz/aria/#ClassificationView:uri=http://stats.govt.nz/cms/ClassificationVersion/CARS5587
+
+                                                                  5
+      - Anyone who has been a New Zealand resident for five years or longer.
+
+· Recent residents, who have been residents or permanent residents for less than five years.
+· Temporary migrants, including people in New Zealand on work or student visas.
+
+Each of these categories is further divided into a number of subgroups, as detailed below:
+
+Name                       Descrip on                                          Applica on criteria
+NZ Ci zen                  Anyone born in New Zealand, who we know
+Recent Resident - Skilled  holds a New Zealand passport, or who has held       Skilled Migrant, Talent - Accredited Em-
+                           a Residence visa for five or more years.            ployer/Sports/Arts and Culture, Long Term Skill
+Recent Resident - Other    Anyone in New Zealand on a Skilled Residence        Shortage List Occupa on, 2021 Resident Visa,
+Work - AEWV                visa. This includes Skilled Migrant Category and    1995 General Skills, Religious Worker, South
+                           Residence from Work visas as well as the 2021       Island Contribu on, 1991 General category
+Work - ES                  Residence Visa
+Work - Hort and Vit                                                            This visa has replaced the Essen al Skills Work
+Work - WHS                 Anyone in New Zealand on any other Residence        Visa, Essen al Skills Work Visa - approved in
+Work - PSW                 class visa. This group mainly comprises those       principle, Talent (Accredited Employer) Work
+Work - WTR                 who achieve their Residence visa through fam-       Visa, Long Term Skill Shortage List Work Visa,
+Work - Family              ily or interna onal/humanitarian criteria.          Silver Fern Job Search Visa and Silver Fern Prac-
+                           Anyone in New Zealand on an Accredited Em-
+Work - Other               ployer Work Visa. Visa applica ons opened on         cal Experience Visa.
+Student                    4 July 2022.                                        Essen al Skills, General, Approved in Principle,
+Other                                                                          Essen al Skills - Level 1, Specialist Skills
+                           Anyone in New Zealand on an Essen al Skills         Recognised Seasonal Employer, WHS Exten-
+                           visa.                                               sion, Supplementary Seasonal Employment,
+                           Anyone in New Zealand on a Hor culture and          Transi onal Recognised Seasonal Employer
+                           Vi culture seasonal work visa (including WHS        All bilateral Working Holiday Scheme visas
+                           Extension visas).
+                           Anyone in New Zealand on a Working Holiday          Post-study - Open, Post-Study - Employer As-
+                           Scheme visa (does not include WHS Extension         sisted, Prac cal experience post study
+                           visas).                                             Talent (Accredited Employer, Long Term Skill
+                           Anyone in New Zealand on a Post-Study Work          Shortage List Occupa on, South Island Contri-
+                           visa.                                               bu on, Skilled Migrant, Talent - Arts, Culture
+                           Anyone in New Zealand on a Work to Residence        and Sports, Global Impact Visa, Job Search
+                           visa.                                               Partner of a worker, Partnership, Partner of
+                                                                               Student, Partner of NZAID Student, Partner of
+                           Anyone in New Zealand on a Family-related           Entrepreneur, Spouse/Partner of Worker, Part-
+                           Work visa.                                          nership deferral, Spouse of NZ cit/res, De fac-
+                                                                               tor partner of NZ cit/res, Fiance(e) of NZ cit/res,
+                           Anyone in New Zealand on a work visa which          Child of NZ cit/res
+                           is not listed above. This can include Work          Specific purpose or event, Sec on 61, Religious
+                           visas granted via Ministerial direc on or visas     Worker, Crew of foreign fishing vessel
+                           to work at specific events.
+                           Anyone in New Zealand on a student visa.            Diploma c, Official, Consular, Military, Events
+                           Anyone in New Zealand on any other visa type.       (Wedding, funeral, etc.), Family Emergency,
+                           This includes diploma c, official, and military     Medical treatment, Milestone events
+                           visas, as well visas for specific events and emer-
+                           gencies
+
+                           6
+Number of people
+    Relevant column: Number_of_People
+
+For each row in the data, we provide the head-count number of people who fall into the specified categories
+for the given month. In par cular:
+
+    · A person is considered to be on a given visa type for the month if they spent any me during the month
+       on that visa type.
+
+    · A person is considered to be in a given region for the month if their residen al address was listed in the
+       region at any point in the month.
+
+    · A person is considered to be working in a given industry for the month if:
+           - they receive any wages or salaries during the month from a business which is considered to be in
+              that industry
+
+    · they receive wages or salaries from the same business for both the previous and the following months,
+       and that business is considered to be in that industry. This allows us to bridge small gaps in a person's
+       pay, which will generally be due to extended leave or administra ve issues and will not actually reflect
+       the person's leaving and re-entering employment.
+
+Note that this means a person may be double-counted in the data. For example, if a person switches from a
+Student visa to a Post-Study Work visa during the month, they will appear under both the Student visa category
+and the Work - PSW visa category for that month. Similarly, someone shi ing regions or industries may be
+double-counted in the data.
+In addi on, this is merely a measure of the number of people working in each visa/region/industry, and is not
+a measure of full- me equivalents.
+Status
+Each value is given a status, which may be Provisional or Final. Provisional values are produced based on
+Inland Revenue's ad-hoc weekly tax filings, while Final values are produced based on Inland Revenue's cleaned
+Employer Monthly Scheduling (EMS) data.
+For more informa on on the difference between provisional and final data, please see the Caveats and as-
+sump ons sec on.
+
+                                                                  7
+Caveats and assump ons
+
+These results are not official sta s cs. They have been created for research purposes from the Stats NZ Inte-
+grated Data Infrastructure (IDI), which is carefully managed by Stats NZ. For more informa on about the IDI,
+please visit Stats NZ's website3.
+
+COVERAGE OF EMPLOYEES
+
+The figures provided in this data only include people who are aged 15 or over, are employed, and receive a
+wage or salary. This means that the data excludes:
+
+    · people aged 14 and under
+    · most people who are self-employed
+    · people who are unemployed
+    · people who are not in the labour force.
+
+It is worth no ng that some people who are self-employed are also waged or salaried. This may occur if the
+person operates a business as a sole trader, and the business then pays the person a wage or salary. In this
+case, the person is included in the MED.
+
+PROVISIONAL AND FINAL DATA
+
+We a empt to make the MED as mely a series as possible. We do this by using both cleaned and ad-hoc tax
+data provided to the datalab by Inland Revenue (IR).
+As IR's ad-hoc tax data is added to their cleaned data series, we may see some revisions. This means you may
+see changes to the data from release to release. When data is derived from IR's ad-hoc tax data, we have
+marked it as Provisional, which means it may change between this release and then next (when it will become
+Final). We expect the last (approximately) half-year of data in each release to be provisional: as IR's cleaned
+tax data becomes available we will replace previous provisional data with the new final data.
+While provisional data should give a good idea of recent trends, we may s ll see revisions to this data as it is
+reconciled with final data. We may also see an increase in the number of people listed against the Unknown
+region and/or industry in our provisional data.
+You may also see revisions to final data between releases. This may be because of revisions IR has made to its
+tax data, revisions we have made to our migra on data, or improvements we have made to our methodology.
+We expect these changes, when they do occur, to be minor. Where possible, we will advise you of these
+changes through our release notes.
+
+FURTHER INFORMATION ON DATA PROCESSING
+
+If you have any concerns about the quality of your data, or further ques ons about the methodology and
+assump ons made in assembling the MED series, we encourage you to get in touch.
+
+    3https://www.stats.govt.nz/integrated-data/
+
+                                                                  8
+Contact us
+
+The MED series is produced by the Migra on, Workforce and Workplace team, Data Service Delivery. For
+informa on about the series, and to be no fied when the data is updated, please get in touch with the team
+through the following email:
+migra on_evidence_insights@mbie.govt.nz.
+
+                                                                  9
+Appendix A: Accessing data through SQL
+
+When you are approved for SQL access, you will be granted SELECT access to the Migration.med schema on
+the WIN7207 SQL Server. This database consists of:
+
+    · A series of data warehousing tables which store historical and current MED data.
+    · A series of views which allow you to access the current MED data.
+We recommend accessing the MED through the provided SQL views, which are prefixed with vw_. For example,
+you could fetch MED for the Auckland region for 2020 as follows:
+ SELECT *
+    FROM [Migration].[med].[vw_base_anzsic2_region_visa]
+ WHERE
+ [Region] = 'Auckland Region'
+ AND
+ YEAR([Date]) = 2020;
+For more informa on on SQL access, please contact us.
+
+                                                                 10
+

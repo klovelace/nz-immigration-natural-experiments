@@ -1,0 +1,39 @@
+Test A districts without business data: []
+
+== Border shock long differences: change in log births vs 2015-19 predicted arrivals per 100
+   period  slope    se  n
+2019-2022 -0.020 0.031 57
+2022-2025  0.049 0.083 55
+
+== Estimates (log points per extra arrival per 100 residents; benchmark ~0.01 if births scale with population)
+     industry                                                           model                term    coef     se    n  n_ta  first_stage_F
+          all                    RF log births ~ predicted arrivals (2010-25)           z_pred_pc  0.0224 0.0284 1007    66            NaN
+          all               RF births per 1000 ~ predicted arrivals (2010-25)           z_pred_pc  0.5247 0.3949 1006    66            NaN
+          all                            2SLS log births ~ arrivals (2015-24) nonnz_arr_scaled_pc  0.0045 0.0100  618    66        47.4911
+          all                             OLS log births ~ arrivals (2015-24) nonnz_arr_scaled_pc  0.0073 0.0050  618    66            NaN
+          all                RF log births ~ predicted arrivals, pop-weighted           z_pred_pc  0.0060 0.0068 1006    66            NaN
+          all RF log births ~ predicted arrivals, excl. Auckland & Queenstown           z_pred_pc -0.0133 0.0287  975    64            NaN
+          all              RF log employees in new units ~ predicted arrivals           z_pred_pc  0.0808 0.0549 1007    66            NaN
+          all               OLS log births ~ population growth (%), benchmark            dlog_pop -0.0209 0.0075 1006    66            NaN
+          all       OLS log births ~ non-NZ and NZ-citizen arrivals (2015-24) nonnz_arr_scaled_pc  0.0068 0.0050  618    66            NaN
+          all       OLS log births ~ non-NZ and NZ-citizen arrivals (2015-24)    nz_arr_scaled_pc  0.0215 0.0432  618    66            NaN
+ professional                    RF log births ~ predicted arrivals (2010-25)           z_pred_pc -0.0980 0.0392  970    66            NaN
+ professional                            2SLS log births ~ arrivals (2015-24) nonnz_arr_scaled_pc -0.0313 0.0204  605    66        47.2831
+ construction                    RF log births ~ predicted arrivals (2010-25)           z_pred_pc  0.0038 0.0547  999    66            NaN
+ construction                            2SLS log births ~ arrivals (2015-24) nonnz_arr_scaled_pc  0.0067 0.0214  615    66        47.4142
+  hospitality                    RF log births ~ predicted arrivals (2010-25)           z_pred_pc  0.1295 0.0744  969    66            NaN
+  hospitality                            2SLS log births ~ arrivals (2015-24) nonnz_arr_scaled_pc  0.0564 0.0266  604    66        47.5093
+       retail                    RF log births ~ predicted arrivals (2010-25)           z_pred_pc -0.0538 0.0473  968    66            NaN
+       retail                            2SLS log births ~ arrivals (2015-24) nonnz_arr_scaled_pc -0.0107 0.0246  603    66        46.8977
+    transport                    RF log births ~ predicted arrivals (2010-25)           z_pred_pc  0.2144 0.0821  903    66            NaN
+    transport                            2SLS log births ~ arrivals (2015-24) nonnz_arr_scaled_pc  0.1039 0.0305  568    66        45.6616
+  real_estate                    RF log births ~ predicted arrivals (2010-25)           z_pred_pc  0.0360 0.0367 1007    66            NaN
+  real_estate                            2SLS log births ~ arrivals (2015-24) nonnz_arr_scaled_pc -0.0106 0.0191  618    66        47.4911
+       health                    RF log births ~ predicted arrivals (2010-25)           z_pred_pc  0.1032 0.0546  900    66            NaN
+       health                            2SLS log births ~ arrivals (2015-24) nonnz_arr_scaled_pc  0.0214 0.0189  561    66        45.7773
+admin_support                    RF log births ~ predicted arrivals (2010-25)           z_pred_pc  0.0631 0.0618  930    66            NaN
+admin_support                            2SLS log births ~ arrivals (2015-24) nonnz_arr_scaled_pc  0.0439 0.0241  576    66        47.1035
+manufacturing                    RF log births ~ predicted arrivals (2010-25)           z_pred_pc -0.0269 0.0444  945    66            NaN
+manufacturing                            2SLS log births ~ arrivals (2015-24) nonnz_arr_scaled_pc -0.0070 0.0247  588    66        45.7630
+  agriculture                    RF log births ~ predicted arrivals (2010-25)           z_pred_pc  0.0289 0.0337 1001    66            NaN
+  agriculture                            2SLS log births ~ arrivals (2015-24) nonnz_arr_scaled_pc  0.0001 0.0181  616    66        47.4878

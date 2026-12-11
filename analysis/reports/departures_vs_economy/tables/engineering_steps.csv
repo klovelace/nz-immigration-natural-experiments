@@ -1,0 +1,9 @@
+step,cv_r2,gain
+"baseline (raw features, ridge)",-12.777862769217885,
+interest_gap_nz_minus_au x unemployment_rate,-8.752261416460444,4.025601352757443
+rolling_3(interest_gap_nz_minus_au),-7.204584454204259,1.5476769622561846
+rolling_3(unemployment_gap_au_minus_nz),-4.969862042984451,2.234722411219807
+lci_wage_growth_yoy^2,-4.502711135847043,0.4671509071374079
+real_house_price_growth_yoy x lci_wage_growth_yoy,-4.222669862447034,0.28004127340000906
+yeo_johnson(nzd_per_aud),-3.99171036323186,0.23095949921517395
+drop participation_rate,-0.14153518609020174,3.850175177141658

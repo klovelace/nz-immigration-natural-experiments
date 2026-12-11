@@ -1,0 +1,12 @@
+step,cv_r2,gain
+"baseline (raw features, ridge)",-33.67195241194069,
+rolling_5(interest_gap_nz_minus_au),-13.023772820429205,20.64817959151149
+rolling_5(house_price_growth_yoy),-8.735593855273816,4.288178965155387
+rolling_5(real_house_price_growth_yoy),-6.919673415003456,1.8159204402703595
+participation_rate^2,-4.819687813566986,2.0999856014364697
+house_price_growth_yoy x cpi_inflation_yoy,-3.109238049507765,1.7104497640592222
+rolling_3(nz_interest_3m),-3.044677074689934,0.0645609748178317
+participation_rate x unemployment_rate,-2.6506085669258317,0.3940685077641016
+real_hourly_earnings_growth_yoy x real_gdp_growth_yoy,-2.1427465119485936,0.5078620549772381
+reflect_log(real_hourly_earnings_growth_yoy),-1.9071650053618074,0.23558150658678603
+drop nzd_per_aud,-1.6057773138026026,0.30138769155920486

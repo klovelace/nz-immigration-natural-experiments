@@ -1,0 +1,68 @@
+Test A districts missing roll / teacher data: [] []
+National (66 districts):
+          roll  teachers    ptr
+year                           
+2010  755637.0   68496.0  11.03
+2011  753080.0   68400.0  11.01
+2012  749428.0   67953.0  11.03
+2013  753741.0   67795.0  11.12
+2014  759589.0   67695.0  11.22
+2015  768370.0   67766.0  11.34
+2016  780356.0   68046.0  11.47
+2017  793101.0   68765.0  11.53
+2018  800169.0   69623.0  11.49
+2019  808139.0   70900.0  11.40
+2020  813305.0   70785.0  11.49
+2021  804022.0   70193.0  11.45
+2022  794659.0   71187.0  11.16
+2023  809636.0   72363.0  11.19
+2024  836140.0   74951.0  11.16
+2025  838380.0   76650.0  10.94
+
+== Per extra predicted arrival per 100 residents (log outcomes x100 = %); ptr = pupils per teacher
+    outcome                               model                term    coef     se    n  first_stage_F
+    ln_roll     RF predicted arrivals (2010-25)           z_pred_pc  0.0418 0.0163 1007            NaN
+    ln_roll RF predicted arrivals, pop-weighted           z_pred_pc  0.0145 0.0054 1006            NaN
+    ln_roll    2SLS recorded arrivals (2015-24) nonnz_arr_scaled_pc  0.0033 0.0035  618        47.4911
+    ln_roll      RF excl. Auckland & Queenstown           z_pred_pc  0.0388 0.0213  975            NaN
+    ln_roll                 RF current + 2 lags           z_pred_pc  0.0277 0.0128  875            NaN
+    ln_roll                 RF current + 2 lags              z_lag1  0.0172 0.0096  875            NaN
+    ln_roll                 RF current + 2 lags              z_lag2  0.0223 0.0128  875            NaN
+ln_teachers     RF predicted arrivals (2010-25)           z_pred_pc  0.0393 0.0162 1007            NaN
+ln_teachers RF predicted arrivals, pop-weighted           z_pred_pc  0.0158 0.0052 1006            NaN
+ln_teachers    2SLS recorded arrivals (2015-24) nonnz_arr_scaled_pc -0.0017 0.0038  618        47.4911
+ln_teachers      RF excl. Auckland & Queenstown           z_pred_pc  0.0381 0.0237  975            NaN
+ln_teachers                 RF current + 2 lags           z_pred_pc  0.0281 0.0148  875            NaN
+ln_teachers                 RF current + 2 lags              z_lag1  0.0064 0.0110  875            NaN
+ln_teachers                 RF current + 2 lags              z_lag2  0.0328 0.0143  875            NaN
+     ln_ptr     RF predicted arrivals (2010-25)           z_pred_pc  0.0025 0.0062 1007            NaN
+     ln_ptr RF predicted arrivals, pop-weighted           z_pred_pc -0.0013 0.0023 1006            NaN
+     ln_ptr    2SLS recorded arrivals (2015-24) nonnz_arr_scaled_pc  0.0051 0.0022  618        47.4911
+     ln_ptr      RF excl. Auckland & Queenstown           z_pred_pc  0.0007 0.0088  975            NaN
+     ln_ptr                 RF current + 2 lags           z_pred_pc -0.0004 0.0072  875            NaN
+     ln_ptr                 RF current + 2 lags              z_lag1  0.0108 0.0051  875            NaN
+     ln_ptr                 RF current + 2 lags              z_lag2 -0.0105 0.0102  875            NaN
+        ptr     RF predicted arrivals (2010-25)           z_pred_pc  0.0286 0.0628 1007            NaN
+        ptr RF predicted arrivals, pop-weighted           z_pred_pc -0.0167 0.0251 1006            NaN
+        ptr    2SLS recorded arrivals (2015-24) nonnz_arr_scaled_pc  0.0474 0.0222  618        47.4911
+        ptr      RF excl. Auckland & Queenstown           z_pred_pc  0.0116 0.0875  975            NaN
+        ptr                 RF current + 2 lags           z_pred_pc  0.0188 0.0703  875            NaN
+        ptr                 RF current + 2 lags              z_lag1  0.0816 0.0463  875            NaN
+        ptr                 RF current + 2 lags              z_lag2 -0.0606 0.0972  875            NaN
+
+== Border shock: change vs 2015-19 predicted arrivals per 100
+   period     outcome  slope     se  n
+2019-2022     ln_roll 0.0194 0.0224 57
+2019-2022 ln_teachers 0.0047 0.0255 57
+2019-2022         ptr 0.1247 0.1138 57
+2022-2025     ln_roll 0.0396 0.0155 55
+2022-2025 ln_teachers 0.0121 0.0136 55
+2022-2025         ptr 0.2375 0.0853 55
+districts with both 2022 and 2025 in Test A panel: 55
+
+== Surge 2022 -> 2025 by thirds of predicted arrivals
+        arrivals_per100_2023_25  roll_change_pct  teacher_change_pct  ptr_2022  ptr_2025
+third                                                                                   
+fewest                     1.53             1.79                5.54      9.83      9.48
+middle                     2.12             1.76                4.93     10.48     10.16
+most                       6.09             6.07                7.53     11.61     11.45

@@ -1,0 +1,78 @@
+MED subdivisions not mapped: []
+NA detailed series per measure (codes): {'nom:Compensation Of Employees - received': 56, 'nom:Consumption of Fixed Capital': 56, 'nom:Gross Domestic Product - production measure': 56, 'nom:Gross Fixed Capital Formation': 56, 'nom:Gross operating surplus and gross mixed income': 56, 'nom:Net Capital Stock': 56, 'real:Net Capital Stock': 56}
+
+Unit panel: 47 units (44 market), years 2013-2026
+Coverage YE Mar 2020: K_real in 47 units, gfcf 47, AES capex 38
+MED employees YE Mar 2020 (all units): 2,263,747; AES employee count: 1,670,949
+Sum of detailed real K / NA total (2020): 0.704 (owner-occupied housing excluded)
+unit                                                           name  emp2019  flow_share2019  temp_share2019   K_real   gfcf  aes_capex
+GH21                                Accommodation and Food Services 162140.4            14.2            24.1   8816.0 1071.0     1912.0
+AA32 Agriculture, Forestry and Fishing Support Services and Hunting  27344.6            12.6            25.3   3817.0  628.0        NaN
+MN21                            Administrative and Support Services 121181.7             9.1            19.4   3809.0  642.0      900.0
+GH12     Supermarket, Grocery Stores and Specialised Food Retailing  70295.2             7.0            12.6   2532.0  368.0      487.0
+AA1X Agriculture (horticulture, sheep/beef, dairy, other livestock)  72345.0             5.7            16.5  17093.0 2200.0        NaN
+CC15                     Beverage and Tobacco Product Manufacturing  10591.3             5.6            10.4   2555.0  394.0      461.0
+GH11       Motor Vehicle and Motor Vehicle Parts and Fuel Retailing  28610.0             4.6            10.7   1028.0  206.0      328.0
+JJ12              Telecommunications, Internet and Library Services  14519.1             4.3             8.6  17949.0 2325.0     1351.0
+RS11                                   Arts and Recreation Services  39962.1             4.2             8.0  10723.0 1168.0      656.0
+LL11                Rental and Hiring Services (except Real Estate)  15016.3             4.1             9.8  11038.0 2566.0     3481.0
+AA31                                        Fishing and Aquaculture   2689.2             3.5            16.7   1273.0  106.0        NaN
+GH13            Other Store-Based Retailing and Non Store Retailing 118323.3             3.1             6.0   4934.0  896.0      845.0
+LL12                    Property Operators and Real Estate Services  20587.3             2.6             5.6 109245.0 8141.0    23378.0
+CC1X                                     Food product manufacturing  80683.3             2.5             7.6  11958.0 1771.0     1650.0
+MN11                Professional, Scientific and Technical Services 172831.2             2.2             6.7  16643.0 3888.0     1876.0
+KK13                       Auxiliary Finance and Insurance Services  16026.3             2.1             5.0   1620.0  351.0        NaN
+II13   Postal, Courier Transport Support, and Warehousing Services.  36565.9             2.1             5.0  60990.0 5467.0     2619.0
+FF11                                                Wholesale Trade 113769.7             2.1             6.2   8958.0 1906.0     1801.0
+RS21                                                 Other Services  76969.1             1.9             7.0   4869.0  578.0      678.0
+CC52              Basic Chemical and Chemical Product Manufacturing   9410.8             1.9             6.1   2296.0  298.0      274.0
+PP11                                         Education and Training 200512.7             1.9             3.5  30549.0 3316.0        NaN
+EE13                                          Construction Services  98762.0             1.8             9.3   7456.0 1604.0     1806.0
+QQ11                              Health Care and Social Assistance 238927.5             1.7             5.6  23507.0 2510.0        NaN
+CC41                                                       Printing   7030.7             1.7             4.8    698.0   73.0       35.0
+EE11                                          Building Construction  44120.6             1.6             8.9   2852.0  657.0      918.0
+CC53               Polymer Product and Rubber Product Manufacturing  12243.2             1.5             6.2   1129.0  178.0      128.0
+II11                                                 Road Transport  40308.0             1.5             5.3   4415.0  721.0      941.0
+CC91                              Furniture and Other Manufacturing   8787.1             1.5             6.6    492.0   88.0       86.0
+II12                           Rail, Water, Air and Other Transport  23471.0             1.4             3.4   8722.0 1400.0      743.0
+JJ11                                     Information Media Services  14890.8             1.3             3.4   3205.0  490.0      168.0
+CC61                     Non-Metallic Mineral Product Manufacturing  10213.1             1.2             8.4   1281.0  200.0      221.0
+CC82                    Machinery and Other Equipment Manufacturing  28942.9             1.2             5.3   4091.0 1001.0      305.0
+CC21          Textile, Leather, Clothing and Footwear Manufacturing   8131.4             1.2             5.3    505.0   74.0       70.0
+CC72                         Fabricated Metal Product Manufacturing  25737.9             1.1             9.0   1349.0  286.0      261.0
+OO1X                               Public administration and safety 129669.5             1.1             2.5  23053.0 3104.0        NaN
+CC31                                     Wood Product Manufacturing  17278.5             1.1             4.8   1680.0  222.0      247.0
+EE12                       Heavy and Civil Engineering Construction  36055.2             1.0             7.1   4207.0  563.0      425.0
+DD12                   Water, Sewerage, Drainage and Waste Services   7911.4             0.9             3.7  22523.0 2273.0     1014.0
+KK12                             Insurance and Superannuation Funds   9490.2             0.7             2.7   1113.0  251.0        NaN
+CC81                              Transport Equipment Manufacturing   9450.0             0.7             7.5    954.0  145.0      129.0
+KK11                                                        Finance  37888.8             0.7             2.5  11618.0 2275.0     5210.0
+DD11                                     Electricity and Gas Supply  11353.1             0.7             3.6  34609.0 2443.0     2454.0
+AA21                                           Forestry and Logging   5107.2             0.5             2.7   2427.0  540.0        NaN
+CC32          Pulp, Paper and Converted Paper Product Manufacturing   5294.8             0.5             2.5    995.0  167.0      191.0
+CC71                  Primary Metal and Metal Product Manufacturing   4849.6             0.4             3.9   1728.0  225.0      208.0
+CC51                       Petroleum and Coal Product Manufacturing   1462.4             0.2             0.5   2256.0  256.0      279.0
+BB11                                                         Mining   5332.1             0.0             1.4  13773.0  928.0     1219.0
+
+Productivity panel: 18 industries, 2013-2025; hours present for 16
+                                       prod_ind  flow_share2019  temp_share2019  hours  kl_ratio    mfp
+                Accommodation and Food Services            14.2            24.1 4367.0    1380.0  679.0
+            Administrative and Support Services             9.1            19.4 3813.0    1255.0  660.0
+              Agriculture, Forestry and Fishing             7.1            18.1 5348.0    2015.0 2476.0
+                   Arts and Recreation Services             4.2             8.0 1253.0    1103.0  921.0
+                                   Construction             1.6             8.8 8708.0    2222.0 1272.0
+                         Education and Training             1.9             3.5    NaN    1358.0  707.0
+     Electricity, Gas, Water and Waste Services             0.8             3.6  794.0    2443.0  934.0
+               Financial and Insurance Services             1.1             3.1 2348.0    5409.0 1315.0
+              Health Care and Social Assistance             1.7             5.6    NaN    1364.0 1149.0
+        Information Media and Telecommunication             2.8             6.0 1179.0   10662.0 2881.0
+                                  Manufacturing             1.8             6.9 9402.0    3193.0 1127.0
+                                         Mining             0.0             1.4  242.0    3648.0  677.0
+                                 Other Services             1.9             7.0 2819.0    1964.0 1303.0
+Professional, Scientific and Technical Services             2.2             6.7 7458.0    1792.0  982.0
+        Rental, Hiring and Real Estate Services             3.2             7.4 1662.0    1054.0 1330.0
+                                   Retail Trade             4.6             8.8 6910.0    3148.0 1410.0
+              Transport, Postal and Warehousing             1.7             4.8 4017.0    1712.0 2847.0
+                                Wholesale Trade             2.1             6.2 4167.0    1891.0 1212.0
+
+Asset panel: 16 industries; columns ['K_nom|Intangible Fixed Assets', 'K_nom|Non residential buildings', 'K_nom|Other construction', 'K_nom|Plant machinery and equipment', 'K_nom|Transport equipment', 'K_real|Intangible Fixed Assets', 'K_real|Non residential buildings', 'K_real|Other construction', 'K_real|Plant machinery and equipment', 'K_real|Transport equipment', 'gfcf|Intangible Fixed Assets', 'gfcf|Non residential buildings', 'gfcf|Other construction', 'gfcf|Plant machinery and equipment', 'gfcf|Transport equipment']

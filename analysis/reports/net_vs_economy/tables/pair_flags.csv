@@ -1,0 +1,106 @@
+feature_a,feature_b,n,pearson,spearman,nonlinear_r,flags
+house_price_growth_yoy,real_house_price_growth_yoy,99,0.9840945282616352,0.9870437482408696,0.9846916044217384,near-duplicate
+unemployment_rate,interest_gap_nz_minus_au,99,-0.7287282178366556,-0.7078990760608519,0.7219271201923645,
+cpi_inflation_yoy,lci_wage_growth_yoy,99,0.6754856922323602,0.692091209146586,0.6879498477769473,
+nzd_per_aud,dwellings_consented_ye,99,-0.7252148088638622,-0.6917220696587667,0.7200247506191018,
+participation_rate,dwellings_consented_ye,99,0.7029718683865975,0.6812339535790668,0.7195247633305502,
+unemployment_rate,lci_wage_growth_yoy,99,-0.6256708783428062,-0.6687298209479672,0.6202682254230416,
+unemployment_gap_au_minus_nz,house_price_growth_yoy,99,0.5758532963066874,0.662335373938693,0.6514390117037301,
+unemployment_gap_au_minus_nz,filled_jobs_growth_yoy,99,0.6415472271966444,0.639064123692665,0.6942167433637649,
+unemployment_gap_au_minus_nz,real_house_price_growth_yoy,99,0.5558748731372078,0.6350218478077941,0.6222393643779176,
+unemployment_rate,dwellings_consented_ye,99,-0.6905197402991611,-0.6281854133977819,0.6843333735535828,
+nz_interest_3m,interest_gap_nz_minus_au,99,0.5548274312317077,0.6098456278749521,0.653285845118106,
+real_gdp_growth_yoy,real_house_price_growth_yoy,99,0.4568723854405597,0.5978588925006739,0.572684622058428,monotonic but non-linear (or outliers dilute Pearson) - try log/rank
+filled_jobs_growth_yoy,real_gdp_growth_yoy,99,0.4715443090439071,0.597732072964246,0.599856199512408,monotonic but non-linear (or outliers dilute Pearson) - try log/rank
+dwellings_consented_ye,covid_closed_share_ye,99,0.6653994696226421,0.5914187640469306,0.5639944538788542,
+real_gdp_growth_yoy,house_price_growth_yoy,99,0.46367760824856397,0.5736024445328778,0.5750753291918814,monotonic but non-linear (or outliers dilute Pearson) - try log/rank
+lci_wage_growth_yoy,interest_gap_nz_minus_au,99,0.5591816437762003,0.5702560615302853,0.5820839898023856,
+participation_rate,nzd_per_aud,99,-0.5410377383269225,-0.5702250249467312,0.5804124380847285,
+lci_wage_growth_yoy,nz_interest_3m,99,0.589535050469955,0.5534232176486447,0.5289676894219308,
+unemployment_rate,unemployment_gap_au_minus_nz,99,-0.5994405771432328,-0.5444295393779773,0.6243133016509514,
+filled_jobs_growth_yoy,house_price_growth_yoy,99,0.473181486318953,0.5436824155316295,0.5495220608275169,
+cpi_inflation_yoy,real_hourly_earnings_growth_yoy,99,-0.5919417196289559,-0.5344363702816209,0.5582389815992856,
+filled_jobs_growth_yoy,real_house_price_growth_yoy,99,0.4351434507411877,0.516214218850837,0.5431765514291906,
+unemployment_gap_au_minus_nz,nzd_per_aud,99,-0.5941709258449767,-0.508766938678804,0.5373278227770714,
+unemployment_gap_au_minus_nz,real_gdp_growth_yoy,99,0.24348018766198418,0.49211277451239654,0.598551884820629,monotonic but non-linear (or outliers dilute Pearson) - try log/rank
+unemployment_rate,cpi_inflation_yoy,99,-0.5072596686116977,-0.4911956934215083,0.5605126179877823,
+unemployment_rate,nzd_per_aud,99,0.6010125338115964,0.482097160936732,0.566491190421716,Pearson inflated by extreme points - check outliers / trim
+filled_jobs_growth_yoy,interest_gap_nz_minus_au,99,0.49209958592370023,0.45353281765519055,0.5117627942647812,
+cpi_inflation_yoy,real_house_price_growth_yoy,99,-0.4755001584340994,-0.4460480845190741,0.5659742564782992,
+unemployment_gap_au_minus_nz,interest_gap_nz_minus_au,99,0.6095832173385609,0.4303315191816736,0.5636874631700156,Pearson inflated by extreme points - check outliers / trim
+participation_rate,covid_closed_share_ye,99,0.4118207484546525,0.42432098061279594,0.21692007792734308,
+unemployment_rate,covid_closed_share_ye,99,-0.39514535032635767,-0.4167577237848247,0.42870394925518324,
+unemployment_rate,filled_jobs_growth_yoy,99,-0.46061174074473177,-0.4055471768048179,0.42964524091866846,
+filled_jobs_growth_yoy,nzd_per_aud,99,-0.44859899201006936,-0.40300325931094627,0.44266194017054766,
+participation_rate,nz_interest_3m,99,-0.4047305408061544,-0.40087696535896666,0.4339259932844613,
+nz_interest_3m,covid_closed_share_ye,99,-0.3993979271863163,-0.39470285192023047,0.4331082974161658,
+unemployment_rate,participation_rate,99,-0.36928513586775863,-0.3823824485264147,0.43082120689539716,
+participation_rate,real_house_price_growth_yoy,99,-0.36044166348178414,-0.36192339893493525,0.4840054399456933,
+nzd_per_aud,covid_closed_share_ye,99,-0.2933694223795099,-0.3580645719729521,0.2986368999574926,
+cpi_inflation_yoy,nz_interest_3m,99,0.2125211167591721,0.355695339043816,0.4145818049404134,monotonic but non-linear (or outliers dilute Pearson) - try log/rank
+participation_rate,house_price_growth_yoy,99,-0.32253953354953346,-0.35460971583646467,0.4630753625293811,
+interest_gap_nz_minus_au,nzd_per_aud,99,-0.6079202305388386,-0.34528985763699427,0.5772150689880312,Pearson inflated by extreme points - check outliers / trim; non-monotonic dependence (U-shape / threshold) - correlation understates it
+unemployment_gap_au_minus_nz,dwellings_consented_ye,99,0.3614283520854625,0.341154788533242,0.4320341929317749,
+real_gdp_growth_yoy,cpi_inflation_yoy,99,-0.11901804293407914,-0.33947215497063415,0.4408689773407861,monotonic but non-linear (or outliers dilute Pearson) - try log/rank
+nz_interest_3m,nzd_per_aud,99,0.11030366146268104,0.33815935142159,0.4959305605326268,monotonic but non-linear (or outliers dilute Pearson) - try log/rank
+cpi_inflation_yoy,house_price_growth_yoy,99,-0.31264517776779976,-0.33735357245397074,0.5090842422581278,
+lci_wage_growth_yoy,real_house_price_growth_yoy,99,-0.4724245985545046,-0.33265405230029926,0.5122184369684619,Pearson inflated by extreme points - check outliers / trim
+real_house_price_growth_yoy,nzd_per_aud,99,-0.30690006802647957,-0.3253439378350035,0.3143311601871868,
+lci_wage_growth_yoy,dwellings_consented_ye,99,0.356423033884032,0.32143829047581157,0.3218834763414056,
+house_price_growth_yoy,nzd_per_aud,99,-0.3235107103858165,-0.31927492907917326,0.30111332642762495,
+cpi_inflation_yoy,interest_gap_nz_minus_au,99,0.1899071164708488,0.3172780441062704,0.46539669182059684,monotonic but non-linear (or outliers dilute Pearson) - try log/rank
+nz_interest_3m,dwellings_consented_ye,99,-0.20404022881379194,-0.2903684646909145,0.4369150749700782,
+cpi_inflation_yoy,covid_closed_share_ye,99,0.47682838084751183,0.28375339310654224,0.3842342416455292,Pearson inflated by extreme points - check outliers / trim
+unemployment_gap_au_minus_nz,covid_closed_share_ye,99,0.291287536128209,0.27057981077407184,0.24051454642379178,
+lci_wage_growth_yoy,house_price_growth_yoy,99,-0.37590325021008025,-0.2701255170926503,0.5029595019934417,Pearson inflated by extreme points - check outliers / trim; non-monotonic dependence (U-shape / threshold) - correlation understates it
+house_price_growth_yoy,interest_gap_nz_minus_au,99,0.21218702207570586,0.26866022487745445,0.459162533364693,
+real_gdp_growth_yoy,interest_gap_nz_minus_au,99,0.1536278993597501,0.26623021202119806,0.24183729213114877,monotonic but non-linear (or outliers dilute Pearson) - try log/rank
+cpi_inflation_yoy,dwellings_consented_ye,99,0.4711269603601945,0.2612465804735786,0.5452064522244173,Pearson inflated by extreme points - check outliers / trim; non-monotonic dependence (U-shape / threshold) - correlation understates it
+unemployment_rate,nz_interest_3m,99,-0.35773374945051073,-0.2559652821529856,0.4847465376759149,Pearson inflated by extreme points - check outliers / trim; non-monotonic dependence (U-shape / threshold) - correlation understates it
+interest_gap_nz_minus_au,dwellings_consented_ye,99,0.38965236881830373,0.2512060271130978,0.5400148784294024,Pearson inflated by extreme points - check outliers / trim; non-monotonic dependence (U-shape / threshold) - correlation understates it
+participation_rate,real_gdp_growth_yoy,99,-0.13457359272618036,-0.24396625473597985,0.3226033463129387,monotonic but non-linear (or outliers dilute Pearson) - try log/rank
+real_gdp_growth_yoy,lci_wage_growth_yoy,99,-0.20253506295407556,-0.23296461341073227,0.2581556536720871,
+filled_jobs_growth_yoy,dwellings_consented_ye,99,0.2948028909495916,0.23253512771809323,0.3780425918351138,
+real_house_price_growth_yoy,interest_gap_nz_minus_au,99,0.1647476931501654,0.22183051816713426,0.43908745191699633,non-monotonic dependence (U-shape / threshold) - correlation understates it
+participation_rate,cpi_inflation_yoy,99,0.3331511619308836,0.21147862556418212,0.38757504752071203,Pearson inflated by extreme points - check outliers / trim
+real_hourly_earnings_growth_yoy,real_house_price_growth_yoy,99,0.15559668711305044,0.20755638856278888,0.17723612676169673,
+real_gdp_growth_yoy,nzd_per_aud,99,-0.1671132631197887,-0.19533547532050274,0.21850907196997604,
+participation_rate,lci_wage_growth_yoy,99,0.30353641273033477,0.19300262980751218,0.5138716716449694,Pearson inflated by extreme points - check outliers / trim; non-monotonic dependence (U-shape / threshold) - correlation understates it
+lci_wage_growth_yoy,covid_closed_share_ye,99,0.1394253377039183,0.17797069495106427,0.10636628268599314,
+unemployment_rate,house_price_growth_yoy,99,-0.1612896166406689,-0.17197561044259724,0.4073297599194098,non-monotonic dependence (U-shape / threshold) - correlation understates it
+real_hourly_earnings_growth_yoy,covid_closed_share_ye,99,-0.2516214568334337,-0.16826593237035248,0.22970723253680256,
+filled_jobs_growth_yoy,real_hourly_earnings_growth_yoy,99,-0.08757025752814904,-0.15082705328896956,0.2018578860780683,
+unemployment_gap_au_minus_nz,real_hourly_earnings_growth_yoy,99,0.212763435778899,0.14895985700617662,0.2404029551197437,
+filled_jobs_growth_yoy,nz_interest_3m,99,0.18579689243998238,0.14367880070860495,0.07509919365550805,
+interest_gap_nz_minus_au,covid_closed_share_ye,99,0.14419078309353517,0.14119511006590063,0.21860937822907578,
+real_hourly_earnings_growth_yoy,interest_gap_nz_minus_au,99,0.31853417108977033,0.1353379041286694,0.4492116326156306,Pearson inflated by extreme points - check outliers / trim; non-monotonic dependence (U-shape / threshold) - correlation understates it
+real_hourly_earnings_growth_yoy,house_price_growth_yoy,99,0.04479181005893344,0.13484587994725902,0.17109453391482998,
+real_gdp_growth_yoy,nz_interest_3m,99,0.04738874305330092,0.12360266314394946,0.0,
+cpi_inflation_yoy,nzd_per_aud,99,0.024813600544271085,0.12335359007658028,0.09378895941818477,
+house_price_growth_yoy,covid_closed_share_ye,99,0.2364313393565859,0.11708901995447997,0.3493030046013597,Pearson inflated by extreme points - check outliers / trim; non-monotonic dependence (U-shape / threshold) - correlation understates it
+participation_rate,interest_gap_nz_minus_au,99,0.11531497279441875,0.1170254760310978,0.22371670246640454,
+real_gdp_growth_yoy,real_hourly_earnings_growth_yoy,99,0.04587040953836515,0.11348539762472289,0.2426890801126565,
+participation_rate,filled_jobs_growth_yoy,99,-0.07579114732493662,-0.11090863373923304,0.42870621000525777,non-monotonic dependence (U-shape / threshold) - correlation understates it
+unemployment_gap_au_minus_nz,cpi_inflation_yoy,99,-0.11183234272790026,-0.1046918347000953,0.0,
+unemployment_rate,real_gdp_growth_yoy,99,-0.09291179469793488,-0.10315144259996642,0.07864365005994611,
+real_hourly_earnings_growth_yoy,nzd_per_aud,99,-0.2271008307287714,-0.10181677620080622,0.2397983834413328,Pearson inflated by extreme points - check outliers / trim
+unemployment_gap_au_minus_nz,participation_rate,99,-0.05398518069284158,-0.10098802111501226,0.222991716852761,
+unemployment_rate,real_house_price_growth_yoy,99,-0.056068419497955435,-0.10092648396626727,0.3498279977167212,non-monotonic dependence (U-shape / threshold) - correlation understates it
+real_gdp_growth_yoy,covid_closed_share_ye,99,0.08404496803231191,-0.08617287152491306,0.12150186355464176,
+real_hourly_earnings_growth_yoy,nz_interest_3m,99,0.15117162458599823,0.08514724122916882,0.31772407925661506,non-monotonic dependence (U-shape / threshold) - correlation understates it
+house_price_growth_yoy,dwellings_consented_ye,99,0.12937197503105918,0.07738428381077134,0.34091229241624127,non-monotonic dependence (U-shape / threshold) - correlation understates it
+real_hourly_earnings_growth_yoy,dwellings_consented_ye,99,-0.12428782331821803,-0.07464168104880109,0.3726314508322637,non-monotonic dependence (U-shape / threshold) - correlation understates it
+real_house_price_growth_yoy,covid_closed_share_ye,99,0.13186723621071206,0.06498516547382724,0.3258797337204519,non-monotonic dependence (U-shape / threshold) - correlation understates it
+participation_rate,real_hourly_earnings_growth_yoy,99,-0.04835383547799282,-0.050467553108026364,0.0,
+real_gdp_growth_yoy,dwellings_consented_ye,99,0.11899327627209313,0.049754628395701515,0.2725733259069751,non-monotonic dependence (U-shape / threshold) - correlation understates it
+filled_jobs_growth_yoy,lci_wage_growth_yoy,99,-0.008693323929940102,0.049020335475888306,0.0,
+real_house_price_growth_yoy,nz_interest_3m,99,-0.08869009142605613,-0.04817976888823967,0.26461654149724984,non-monotonic dependence (U-shape / threshold) - correlation understates it
+unemployment_gap_au_minus_nz,lci_wage_growth_yoy,99,-0.040628097367899206,0.04724648078968853,0.15706231030423426,
+real_house_price_growth_yoy,dwellings_consented_ye,99,0.03515186459207879,0.04325333877742175,0.31239285031815794,non-monotonic dependence (U-shape / threshold) - correlation understates it
+unemployment_rate,real_hourly_earnings_growth_yoy,99,0.005766719487710149,0.029663882054349187,0.37467936861736795,non-monotonic dependence (U-shape / threshold) - correlation understates it
+filled_jobs_growth_yoy,covid_closed_share_ye,99,0.05586630902038797,0.027212064995752714,0.0,
+house_price_growth_yoy,nz_interest_3m,99,-0.054824662782555475,-0.027013404661098313,0.2925188553449513,non-monotonic dependence (U-shape / threshold) - correlation understates it
+lci_wage_growth_yoy,real_hourly_earnings_growth_yoy,99,0.05506641367892299,0.025293086226691824,0.0,
+unemployment_gap_au_minus_nz,nz_interest_3m,99,0.06588471264225149,-0.021439173742264193,0.575168025824325,non-monotonic dependence (U-shape / threshold) - correlation understates it
+filled_jobs_growth_yoy,cpi_inflation_yoy,99,0.04113539636323471,-0.015932854454859813,0.0,
+lci_wage_growth_yoy,nzd_per_aud,99,-0.12235370122695796,0.01233246952657438,0.15776130479151465,Pearson inflated by extreme points - check outliers / trim

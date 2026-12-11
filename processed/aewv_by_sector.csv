@@ -1,0 +1,89 @@
+sector,stage,location,applicants,suppressed
+Not recorded,submitted,total,2222.0,False
+Not recorded,submitted,offshore,518.0,False
+Not recorded,approved,total,1862.0,False
+Not recorded,approved,offshore,388.0,False
+Not recorded,decided,total,2068.0,False
+Not recorded,decided,offshore,466.0,False
+Not recorded,arrived,total,541.0,False
+Not recorded,arrived,offshore,282.0,False
+Construction,submitted,total,73374.0,False
+Construction,submitted,offshore,44470.0,False
+Construction,approved,total,67182.0,False
+Construction,approved,offshore,40486.0,False
+Construction,decided,total,72868.0,False
+Construction,decided,offshore,44201.0,False
+Construction,arrived,total,47899.0,False
+Construction,arrived,offshore,36308.0,False
+Education,submitted,total,5091.0,False
+Education,submitted,offshore,2849.0,False
+Education,approved,total,4940.0,False
+Education,approved,offshore,2787.0,False
+Education,decided,total,5056.0,False
+Education,decided,offshore,2836.0,False
+Education,arrived,total,3482.0,False
+Education,arrived,offshore,2497.0,False
+Health,submitted,total,25251.0,False
+Health,submitted,offshore,9229.0,False
+Health,approved,total,24401.0,False
+Health,approved,offshore,8899.0,False
+Health,decided,total,25096.0,False
+Health,decided,offshore,9169.0,False
+Health,arrived,total,12610.0,False
+Health,arrived,offshore,7885.0,False
+Hospitality,submitted,total,42222.0,False
+Hospitality,submitted,offshore,21447.0,False
+Hospitality,approved,total,38290.0,False
+Hospitality,approved,offshore,19011.0,False
+Hospitality,decided,total,41744.0,False
+Hospitality,decided,offshore,21257.0,False
+Hospitality,arrived,total,25581.0,False
+Hospitality,arrived,offshore,17394.0,False
+ICT,submitted,total,5205.0,False
+ICT,submitted,offshore,3019.0,False
+ICT,approved,total,4958.0,False
+ICT,approved,offshore,2858.0,False
+ICT,decided,total,5167.0,False
+ICT,decided,offshore,2998.0,False
+ICT,arrived,total,3450.0,False
+ICT,arrived,offshore,2534.0,False
+Other,submitted,total,14307.0,False
+Other,submitted,offshore,7616.0,False
+Other,approved,total,13277.0,False
+Other,approved,offshore,7008.0,False
+Other,decided,total,14139.0,False
+Other,decided,offshore,7553.0,False
+Other,arrived,total,9420.0,False
+Other,arrived,offshore,6400.0,False
+Primary Industry,submitted,total,23579.0,False
+Primary Industry,submitted,offshore,12304.0,False
+Primary Industry,approved,total,21375.0,False
+Primary Industry,approved,offshore,11010.0,False
+Primary Industry,decided,total,23265.0,False
+Primary Industry,decided,offshore,12176.0,False
+Primary Industry,arrived,total,14003.0,False
+Primary Industry,arrived,offshore,10063.0,False
+Retail,submitted,total,21030.0,False
+Retail,submitted,offshore,13941.0,False
+Retail,approved,total,17978.0,False
+Retail,approved,offshore,11681.0,False
+Retail,decided,total,20683.0,False
+Retail,decided,offshore,13750.0,False
+Retail,arrived,total,13282.0,False
+Retail,arrived,offshore,10856.0,False
+Tourism,submitted,total,1225.0,False
+Tourism,submitted,offshore,848.0,False
+Tourism,approved,total,1146.0,False
+Tourism,approved,offshore,796.0,False
+Tourism,decided,total,1218.0,False
+Tourism,decided,offshore,844.0,False
+Tourism,arrived,total,877.0,False
+Tourism,arrived,offshore,693.0,False
+Transportation and Logistics,submitted,total,21608.0,False
+Transportation and Logistics,submitted,offshore,13212.0,False
+Transportation and Logistics,approved,total,19183.0,False
+Transportation and Logistics,approved,offshore,11658.0,False
+Transportation and Logistics,decided,total,21321.0,False
+Transportation and Logistics,decided,offshore,13107.0,False
+Transportation and Logistics,arrived,total,13602.0,False
+Transportation and Logistics,arrived,offshore,10777.0,False

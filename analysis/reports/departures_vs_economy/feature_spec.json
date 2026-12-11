@@ -1,0 +1,215 @@
+{
+  "target": "departures_ye",
+  "time": "quarter_end",
+  "entity": null,
+  "winsor": [
+    0.01,
+    0.99
+  ],
+  "features": {
+    "unemployment_rate": {
+      "op": "col",
+      "params": {
+        "name": "unemployment_rate"
+      },
+      "args": []
+    },
+    "unemployment_gap_au_minus_nz": {
+      "op": "rolling_3",
+      "params": {
+        "window": 3
+      },
+      "args": [
+        {
+          "op": "col",
+          "params": {
+            "name": "unemployment_gap_au_minus_nz"
+          },
+          "args": []
+        }
+      ]
+    },
+    "filled_jobs_growth_yoy": {
+      "op": "col",
+      "params": {
+        "name": "filled_jobs_growth_yoy"
+      },
+      "args": []
+    },
+    "real_gdp_growth_yoy": {
+      "op": "col",
+      "params": {
+        "name": "real_gdp_growth_yoy"
+      },
+      "args": []
+    },
+    "cpi_inflation_yoy": {
+      "op": "col",
+      "params": {
+        "name": "cpi_inflation_yoy"
+      },
+      "args": []
+    },
+    "lci_wage_growth_yoy": {
+      "op": "col",
+      "params": {
+        "name": "lci_wage_growth_yoy"
+      },
+      "args": []
+    },
+    "real_hourly_earnings_growth_yoy": {
+      "op": "col",
+      "params": {
+        "name": "real_hourly_earnings_growth_yoy"
+      },
+      "args": []
+    },
+    "house_price_growth_yoy": {
+      "op": "col",
+      "params": {
+        "name": "house_price_growth_yoy"
+      },
+      "args": []
+    },
+    "real_house_price_growth_yoy": {
+      "op": "col",
+      "params": {
+        "name": "real_house_price_growth_yoy"
+      },
+      "args": []
+    },
+    "nz_interest_3m": {
+      "op": "col",
+      "params": {
+        "name": "nz_interest_3m"
+      },
+      "args": []
+    },
+    "interest_gap_nz_minus_au": {
+      "op": "rolling_3",
+      "params": {
+        "window": 3
+      },
+      "args": [
+        {
+          "op": "col",
+          "params": {
+            "name": "interest_gap_nz_minus_au"
+          },
+          "args": []
+        }
+      ]
+    },
+    "nzd_per_aud": {
+      "op": "yeo_johnson",
+      "params": {
+        "lambda": -15.771321287277084
+      },
+      "args": [
+        {
+          "op": "col",
+          "params": {
+            "name": "nzd_per_aud"
+          },
+          "args": []
+        }
+      ]
+    },
+    "dwellings_consented_ye": {
+      "op": "col",
+      "params": {
+        "name": "dwellings_consented_ye"
+      },
+      "args": []
+    },
+    "covid_closed_share_ye": {
+      "op": "col",
+      "params": {
+        "name": "covid_closed_share_ye"
+      },
+      "args": []
+    },
+    "interest_gap_nz_minus_au x unemployment_rate": {
+      "op": "product",
+      "params": {
+        "mean": [
+          0.31989898989898985,
+          4.796969696969697
+        ],
+        "sd": [
+          1.0234430633789848,
+          0.9315835262708841
+        ],
+        "out_mean": -0.7213673267473968,
+        "out_sd": 1.0562617629380648
+      },
+      "args": [
+        {
+          "op": "col",
+          "params": {
+            "name": "interest_gap_nz_minus_au"
+          },
+          "args": []
+        },
+        {
+          "op": "col",
+          "params": {
+            "name": "unemployment_rate"
+          },
+          "args": []
+        }
+      ]
+    },
+    "lci_wage_growth_yoy^2": {
+      "op": "quad",
+      "params": {
+        "mean": [
+          2.4154545454545455
+        ],
+        "sd": [
+          0.8026045265098036
+        ]
+      },
+      "args": [
+        {
+          "op": "col",
+          "params": {
+            "name": "lci_wage_growth_yoy"
+          },
+          "args": []
+        }
+      ]
+    },
+    "real_house_price_growth_yoy x lci_wage_growth_yoy": {
+      "op": "product",
+      "params": {
+        "mean": [
+          4.286363636363636,
+          2.4154545454545455
+        ],
+        "sd": [
+          8.796259925829036,
+          0.8026045265098036
+        ],
+        "out_mean": -0.4676526329125399,
+        "out_sd": 1.2120867370620985
+      },
+      "args": [
+        {
+          "op": "col",
+          "params": {
+            "name": "real_house_price_growth_yoy"
+          },
+          "args": []
+        },
+        {
+          "op": "col",
+          "params": {
+            "name": "lci_wage_growth_yoy"
+          },
+          "args": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+period,outcome,spec,estimator,b,se,n,t
+2014-17,nzfirst,no controls,reduced form (per 1 predicted arrival /100),0.008784871635969688,0.023431594860821005,64,0.3749156507762306
+2014-17,nzfirst,"+ Auckland, starting share",reduced form (per 1 predicted arrival /100),-0.12013983624769864,0.04480109379575596,64,-2.681627301230747
+2014-17,nzfirst,"+ Auckland, starting share, NZ-born growth",reduced form (per 1 predicted arrival /100),-0.09040426127509163,0.06029469523936606,64,-1.499373384610247
+2014-17,nzfirst,"+ Auckland, starting share (unweighted)",reduced form (per 1 predicted arrival /100),-0.11691696994976847,0.045293071299001536,64,-2.5813433842439792
+2014-17,nzfirst,"outside Auckland, starting share",reduced form (per 1 predicted arrival /100),-0.2778456012589461,0.08420239597316888,42,-3.2997350971756396
+2014-17,nzfirst,"+ Auckland, starting share, 2013 overseas-born share",reduced form (per 1 predicted arrival /100),0.08049751099494706,0.10275753783138578,64,0.7833732949794393
+2014-17,nzfirst,"+ Auckland, starting share, predicted arrivals",2013 overseas-born share (per 1 point),-0.09053551473583953,0.047079196586155475,64,-1.923047148227317
+2014-17,nzfirst,"+ Auckland, starting share","2SLS (per +1 overseas-born /100, census; first-stage F=1)",-0.6914448662702573,0.6664160879336078,64,-1.0375572840899707
+2014-17,nzf_plus_fringe_right,no controls,reduced form (per 1 predicted arrival /100),0.10796346035296986,0.03500450650401145,64,3.0842731732440636
+2014-17,nzf_plus_fringe_right,"+ Auckland, starting share",reduced form (per 1 predicted arrival /100),-0.08883030199023888,0.0392538190583395,64,-2.2629722182755825
+2014-17,nzf_plus_fringe_right,"+ Auckland, starting share, NZ-born growth",reduced form (per 1 predicted arrival /100),-0.08180261199104977,0.05095596701242496,64,-1.6053588379767818
+2014-17,nzf_plus_fringe_right,"+ Auckland, starting share (unweighted)",reduced form (per 1 predicted arrival /100),-0.08827708079187159,0.03921818444708759,64,-2.2509221687957868
+2014-17,nzf_plus_fringe_right,"outside Auckland, starting share",reduced form (per 1 predicted arrival /100),-0.14619633225761777,0.08302286590341079,42,-1.760916473633942
+2014-17,nzf_plus_fringe_right,"+ Auckland, starting share, 2013 overseas-born share",reduced form (per 1 predicted arrival /100),0.122552872508225,0.08030717928931354,64,1.526051264566493
+2014-17,nzf_plus_fringe_right,"+ Auckland, starting share, predicted arrivals",2013 overseas-born share (per 1 point),-0.09519990718026775,0.03874226580379731,64,-2.457262248480489
+2014-17,nzf_plus_fringe_right,"+ Auckland, starting share","2SLS (per +1 overseas-born /100, census; first-stage F=1)",-0.4549521961123524,0.3868073284827534,64,-1.1761726384474056
+2014-17,national_act,no controls,reduced form (per 1 predicted arrival /100),0.1437947974503822,0.06323005414685827,64,2.274152685626428
+2014-17,national_act,"+ Auckland, starting share",reduced form (per 1 predicted arrival /100),-0.13752549353745797,0.0954622010311897,64,-1.440627725444181
+2014-17,national_act,"+ Auckland, starting share, NZ-born growth",reduced form (per 1 predicted arrival /100),0.045147532140015045,0.12286792510060364,64,0.3674476646614523
+2014-17,national_act,"+ Auckland, starting share (unweighted)",reduced form (per 1 predicted arrival /100),-0.1392148570158382,0.09754650061850267,64,-1.4271640308276916
+2014-17,national_act,"outside Auckland, starting share",reduced form (per 1 predicted arrival /100),-0.22097324834971271,0.12077036467855791,42,-1.8296976161151335
+2014-17,national_act,"+ Auckland, starting share, 2013 overseas-born share",reduced form (per 1 predicted arrival /100),-0.1331906775014426,0.32206664277568187,64,-0.4135500539688283
+2014-17,national_act,"+ Auckland, starting share, predicted arrivals",2013 overseas-born share (per 1 point),-0.0019300436153922096,0.1352179967342597,64,-0.014273570545385854
+2014-17,national_act,"+ Auckland, starting share","2SLS (per +1 overseas-born /100, census; first-stage F=2)",-0.6528295876955494,0.5967059108597502,64,-1.094055841938845
+2014-17,labour_green,no controls,reduced form (per 1 predicted arrival /100),-0.24520188719780622,0.050189350016984435,64,-4.885536216644132
+2014-17,labour_green,"+ Auckland, starting share",reduced form (per 1 predicted arrival /100),-0.0672137282252083,0.055510798424161435,64,-1.210822581070156
+2014-17,labour_green,"+ Auckland, starting share, NZ-born growth",reduced form (per 1 predicted arrival /100),-0.15257952879892678,0.06958254281660727,64,-2.1927846069245778
+2014-17,labour_green,"+ Auckland, starting share (unweighted)",reduced form (per 1 predicted arrival /100),-0.05537508248564871,0.059364606909501905,64,-0.9327962462560393
+2014-17,labour_green,"outside Auckland, starting share",reduced form (per 1 predicted arrival /100),-0.2500517912718688,0.0812170639956148,42,-3.078808552909152
+2014-17,labour_green,"+ Auckland, starting share, 2013 overseas-born share",reduced form (per 1 predicted arrival /100),-0.018347928309913497,0.2097661634625924,64,-0.08746848398733995
+2014-17,labour_green,"+ Auckland, starting share, predicted arrivals",2013 overseas-born share (per 1 point),-0.022116739255363782,0.08930481700211448,64,-0.24765449387618274
+2014-17,labour_green,"+ Auckland, starting share","2SLS (per +1 overseas-born /100, census; first-stage F=2)",-0.285816752599266,0.3157207182089883,64,-0.905283486686079
+2020-23,nzfirst,no controls,reduced form (per 1 predicted arrival /100),-0.34928345983347664,0.041926894426321595,65,-8.330773471602452
+2020-23,nzfirst,"+ Auckland, starting share",reduced form (per 1 predicted arrival /100),-0.19665000599388943,0.050559012675193644,65,-3.88951436328926
+2020-23,nzfirst,"+ Auckland, starting share, NZ-born growth",reduced form (per 1 predicted arrival /100),-0.1346957484238181,0.06298165925146881,65,-2.138650363052746
+2020-23,nzfirst,"+ Auckland, starting share (unweighted)",reduced form (per 1 predicted arrival /100),-0.181470947282491,0.051700730870164566,65,-3.5100267293748098
+2020-23,nzfirst,"outside Auckland, starting share",reduced form (per 1 predicted arrival /100),-0.5162404834508019,0.06296562462963826,42,-8.198766969871441
+2020-23,nzfirst,"+ Auckland, starting share, 2013 overseas-born share",reduced form (per 1 predicted arrival /100),0.07365605544670017,0.14230382933794675,65,0.5175971426023955
+2020-23,nzfirst,"+ Auckland, starting share, predicted arrivals",2013 overseas-born share (per 1 point),-0.13198124346790252,0.06308482405365508,65,-2.0921235090653414
+2020-23,nzf_plus_fringe_right,no controls,reduced form (per 1 predicted arrival /100),-0.3944776256657891,0.05232043227442831,65,-7.53964767715787
+2020-23,nzf_plus_fringe_right,"+ Auckland, starting share",reduced form (per 1 predicted arrival /100),-0.1923123893307321,0.06382920386336846,65,-3.0129216360334405
+2020-23,nzf_plus_fringe_right,"+ Auckland, starting share, NZ-born growth",reduced form (per 1 predicted arrival /100),-0.16550271696240543,0.07993522595423659,65,-2.070460363209041
+2020-23,nzf_plus_fringe_right,"+ Auckland, starting share (unweighted)",reduced form (per 1 predicted arrival /100),-0.18360967216630628,0.06577241333425535,65,-2.79159092480311
+2020-23,nzf_plus_fringe_right,"outside Auckland, starting share",reduced form (per 1 predicted arrival /100),-0.5715877335535204,0.10333955155681208,42,-5.5311613505433455
+2020-23,nzf_plus_fringe_right,"+ Auckland, starting share, 2013 overseas-born share",reduced form (per 1 predicted arrival /100),0.2183989005998907,0.14544945315175511,65,1.5015450100869308
+2020-23,nzf_plus_fringe_right,"+ Auckland, starting share, predicted arrivals",2013 overseas-born share (per 1 point),-0.19779170215861153,0.0645326662866566,65,-3.0649857434994723
+2020-23,national_act,no controls,reduced form (per 1 predicted arrival /100),0.4190784763932514,0.07398444001476885,65,5.664413710634216
+2020-23,national_act,"+ Auckland, starting share",reduced form (per 1 predicted arrival /100),0.27317956460258946,0.10137438671917617,65,2.694759233013582
+2020-23,national_act,"+ Auckland, starting share, NZ-born growth",reduced form (per 1 predicted arrival /100),0.32421593176723446,0.12191409138397297,65,2.6593802905531594
+2020-23,national_act,"+ Auckland, starting share (unweighted)",reduced form (per 1 predicted arrival /100),0.2771432017619858,0.10150013625022178,65,2.7304712289130575
+2020-23,national_act,"outside Auckland, starting share",reduced form (per 1 predicted arrival /100),0.15737223109700638,0.21411302293667,42,0.7349960732820706
+2020-23,national_act,"+ Auckland, starting share, 2013 overseas-born share",reduced form (per 1 predicted arrival /100),0.15893172788370258,0.2497593454858313,65,0.6363394633924466
+2020-23,national_act,"+ Auckland, starting share, predicted arrivals",2013 overseas-born share (per 1 point),0.0565082286335556,0.10650300618103181,65,0.5305787194166517
+2020-23,labour_green,no controls,reduced form (per 1 predicted arrival /100),-0.039115619070342264,0.07300747987951395,65,-0.535775500467839
+2020-23,labour_green,"+ Auckland, starting share",reduced form (per 1 predicted arrival /100),-0.08299020129471757,0.10313001106758614,65,-0.8047143642826726
+2020-23,labour_green,"+ Auckland, starting share, NZ-born growth",reduced form (per 1 predicted arrival /100),-0.15652713619571582,0.11486718508969311,65,-1.362679307179791
+2020-23,labour_green,"+ Auckland, starting share (unweighted)",reduced form (per 1 predicted arrival /100),-0.10329827463038413,0.10145486987760295,65,-1.0181697020064695
+2020-23,labour_green,"outside Auckland, starting share",reduced form (per 1 predicted arrival /100),0.3954529546518581,0.1817891314648258,42,2.1753388195727963
+2020-23,labour_green,"+ Auckland, starting share, 2013 overseas-born share",reduced form (per 1 predicted arrival /100),-0.22074726437917616,0.2494663060007021,65,-0.8848780739894986
+2020-23,labour_green,"+ Auckland, starting share, predicted arrivals",2013 overseas-born share (per 1 point),0.0689028181419802,0.11102889037854671,65,0.6205845875524825

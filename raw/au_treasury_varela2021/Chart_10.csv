@@ -1,0 +1,442 @@
+Chart 10,"Average lifetime fiscal impact by visa stream, age at arrival and level of government",,
+Age in 2018-19,Per person NPV ($),Level,Visa stream
+20,-61300,Primary,Family
+21,-65777,Primary,Family
+22,-70125,Primary,Family
+23,-74378,Primary,Family
+24,-78583,Primary,Family
+25,-82785,Primary,Family
+26,-87029,Primary,Family
+27,-91360,Primary,Family
+28,-95825,Primary,Family
+29,-100467,Primary,Family
+30,-105333,Primary,Family
+31,-110351,Primary,Family
+32,-115160,Primary,Family
+33,-119835,Primary,Family
+34,-124496,Primary,Family
+35,-129260,Primary,Family
+36,-134245,Primary,Family
+37,-139569,Primary,Family
+38,-145351,Primary,Family
+39,-151709,Primary,Family
+40,-158760,Primary,Family
+40,-166825,Primary,Family
+41,-176988,Primary,Family
+42,-188948,Primary,Family
+43,-202177,Primary,Family
+44,-216146,Primary,Family
+45,-230329,Primary,Family
+46,-244195,Primary,Family
+47,-257217,Primary,Family
+48,-268866,Primary,Family
+49,-278615,Primary,Family
+50,-286116,Primary,Family
+51,-292912,Primary,Family
+52,-299395,Primary,Family
+53,-305464,Primary,Family
+54,-311020,Primary,Family
+55,-315963,Primary,Family
+56,-320191,Primary,Family
+57,-323605,Primary,Family
+58,-326105,Primary,Family
+59,-327591,Primary,Family
+60,-327980,Primary,Family
+61,-327623,Primary,Family
+62,-326661,Primary,Family
+63,-325062,Primary,Family
+64,-322796,Primary,Family
+65,-319831,Primary,Family
+66,-316135,Primary,Family
+67,-311677,Primary,Family
+68,-306425,Primary,Family
+69,-300348,Primary,Family
+70,-293416,Primary,Family
+71,-285643,Primary,Family
+72,-277061,Primary,Family
+73,-267684,Primary,Family
+74,-257526,Primary,Family
+75,-246598,Primary,Family
+76,-234916,Primary,Family
+77,-222492,Primary,Family
+78,-209339,Primary,Family
+79,-195471,Primary,Family
+20,-403080,Primary,Humanitarian
+21,-420593,Primary,Humanitarian
+21,-437829,Primary,Humanitarian
+22,-454495,Primary,Humanitarian
+23,-470300,Primary,Humanitarian
+24,-484952,Primary,Humanitarian
+25,-498158,Primary,Humanitarian
+26,-509625,Primary,Humanitarian
+26,-518874,Primary,Humanitarian
+27,-524940,Primary,Humanitarian
+28,-528261,Primary,Humanitarian
+29,-529469,Primary,Humanitarian
+30,-529194,Primary,Humanitarian
+31,-528068,Primary,Humanitarian
+32,-526721,Primary,Humanitarian
+32,-525784,Primary,Humanitarian
+33,-525889,Primary,Humanitarian
+34,-527655,Primary,Humanitarian
+35,-530032,Primary,Humanitarian
+36,-532038,Primary,Humanitarian
+37,-533730,Primary,Humanitarian
+37,-535165,Primary,Humanitarian
+38,-536398,Primary,Humanitarian
+39,-537486,Primary,Humanitarian
+40,-538486,Primary,Humanitarian
+41,-539454,Primary,Humanitarian
+42,-540446,Primary,Humanitarian
+43,-541519,Primary,Humanitarian
+43,-542734,Primary,Humanitarian
+44,-544116,Primary,Humanitarian
+45,-545576,Primary,Humanitarian
+46,-547010,Primary,Humanitarian
+47,-548317,Primary,Humanitarian
+48,-549393,Primary,Humanitarian
+48,-550136,Primary,Humanitarian
+49,-550443,Primary,Humanitarian
+50,-550212,Primary,Humanitarian
+51,-549340,Primary,Humanitarian
+52,-548033,Primary,Humanitarian
+53,-546507,Primary,Humanitarian
+54,-544746,Primary,Humanitarian
+54,-542734,Primary,Humanitarian
+55,-540454,Primary,Humanitarian
+56,-537891,Primary,Humanitarian
+57,-535028,Primary,Humanitarian
+58,-531850,Primary,Humanitarian
+59,-528341,Primary,Humanitarian
+60,-524484,Primary,Humanitarian
+60,-520266,Primary,Humanitarian
+61,-515700,Primary,Humanitarian
+62,-510795,Primary,Humanitarian
+63,-505559,Primary,Humanitarian
+64,-499997,Primary,Humanitarian
+65,-494118,Primary,Humanitarian
+65,-487928,Primary,Humanitarian
+66,-481433,Primary,Humanitarian
+67,-474642,Primary,Humanitarian
+68,-467560,Primary,Humanitarian
+20,97275,Primary,Skill
+21,105358,Primary,Skill
+21,113389,Primary,Skill
+22,121162,Primary,Skill
+23,128474,Primary,Skill
+24,135118,Primary,Skill
+25,141596,Primary,Skill
+25,149638,Primary,Skill
+26,158851,Primary,Skill
+27,168703,Primary,Skill
+28,178660,Primary,Skill
+28,188187,Primary,Skill
+29,196751,Primary,Skill
+30,203817,Primary,Skill
+31,208852,Primary,Skill
+32,211322,Primary,Skill
+32,210807,Primary,Skill
+33,207779,Primary,Skill
+34,202643,Primary,Skill
+35,195723,Primary,Skill
+36,187347,Primary,Skill
+36,177839,Primary,Skill
+37,167526,Primary,Skill
+38,156734,Primary,Skill
+39,145789,Primary,Skill
+39,135016,Primary,Skill
+40,124642,Primary,Skill
+41,113454,Primary,Skill
+42,101179,Primary,Skill
+43,88044,Primary,Skill
+43,74279,Primary,Skill
+44,60112,Primary,Skill
+45,45771,Primary,Skill
+46,31487,Primary,Skill
+47,17486,Primary,Skill
+47,3998,Primary,Skill
+48,-8756,Primary,Skill
+49,-21368,Primary,Skill
+50,-34282,Primary,Skill
+50,-47454,Primary,Skill
+51,-60842,Primary,Skill
+52,-74404,Primary,Skill
+53,-88096,Primary,Skill
+54,-101876,Primary,Skill
+54,-115701,Primary,Skill
+55,-129527,Primary,Skill
+56,-143313,Primary,Skill
+57,-157044,Primary,Skill
+58,-170759,Primary,Skill
+58,-184479,Primary,Skill
+59,-198226,Primary,Skill
+60,-212024,Primary,Skill
+61,-225893,Primary,Skill
+61,-239857,Primary,Skill
+62,-253937,Primary,Skill
+63,-268155,Primary,Skill
+20,57970,Primary,Australian Population
+21,57774,Primary,Australian Population
+23,56658,Primary,Australian Population
+24,54660,Primary,Australian Population
+25,51816,Primary,Australian Population
+27,48164,Primary,Australian Population
+28,43477,Primary,Australian Population
+29,37307,Primary,Australian Population
+31,29776,Primary,Australian Population
+32,21024,Primary,Australian Population
+34,11189,Primary,Australian Population
+35,410,Primary,Australian Population
+36,-11174,Primary,Australian Population
+38,-23423,Primary,Australian Population
+39,-36200,Primary,Australian Population
+40,-49366,Primary,Australian Population
+42,-63218,Primary,Australian Population
+43,-80349,Primary,Australian Population
+44,-100466,Primary,Australian Population
+46,-122669,Primary,Australian Population
+47,-146061,Primary,Australian Population
+48,-169744,Primary,Australian Population
+50,-192818,Primary,Australian Population
+51,-214385,Primary,Australian Population
+52,-233547,Primary,Australian Population
+54,-249405,Primary,Australian Population
+55,-263212,Primary,Australian Population
+57,-277837,Primary,Australian Population
+58,-292900,Primary,Australian Population
+59,-307971,Primary,Australian Population
+61,-322621,Primary,Australian Population
+62,-336422,Primary,Australian Population
+63,-348945,Primary,Australian Population
+65,-359761,Primary,Australian Population
+66,-368441,Primary,Australian Population
+67,-374557,Primary,Australian Population
+69,-377843,Primary,Australian Population
+70,-379000,Primary,Australian Population
+71,-378359,Primary,Australian Population
+73,-376153,Primary,Australian Population
+74,-372612,Primary,Australian Population
+75,-367966,Primary,Australian Population
+77,-362448,Primary,Australian Population
+78,-356287,Primary,Australian Population
+80,-349714,Primary,Australian Population
+20,29629,Secondary,Family
+21,33347,Secondary,Family
+22,36480,Secondary,Family
+23,39061,Secondary,Family
+24,41133,Secondary,Family
+25,42736,Secondary,Family
+26,43911,Secondary,Family
+27,44700,Secondary,Family
+28,45144,Secondary,Family
+29,45284,Secondary,Family
+30,45162,Secondary,Family
+31,44679,Secondary,Family
+32,43401,Secondary,Family
+33,41416,Secondary,Family
+34,38868,Secondary,Family
+35,35896,Secondary,Family
+36,32641,Secondary,Family
+37,29246,Secondary,Family
+38,25850,Secondary,Family
+39,22595,Secondary,Family
+40,19623,Secondary,Family
+40,16949,Secondary,Family
+41,13952,Secondary,Family
+42,10602,Secondary,Family
+43,6990,Secondary,Family
+44,3207,Secondary,Family
+45,-654,Secondary,Family
+46,-4503,Secondary,Family
+47,-8247,Secondary,Family
+48,-11795,Secondary,Family
+49,-15055,Secondary,Family
+50,-17972,Secondary,Family
+51,-20863,Secondary,Family
+52,-23789,Secondary,Family
+53,-26714,Secondary,Family
+54,-29596,Secondary,Family
+55,-32398,Secondary,Family
+56,-35080,Secondary,Family
+57,-37603,Secondary,Family
+58,-39929,Secondary,Family
+59,-42019,Secondary,Family
+60,-43840,Secondary,Family
+61,-45517,Secondary,Family
+62,-47103,Secondary,Family
+63,-48591,Secondary,Family
+64,-49970,Secondary,Family
+65,-51234,Secondary,Family
+66,-52372,Secondary,Family
+67,-53377,Secondary,Family
+68,-54240,Secondary,Family
+69,-54951,Secondary,Family
+70,-55503,Secondary,Family
+71,-55896,Secondary,Family
+72,-56138,Secondary,Family
+73,-56233,Secondary,Family
+74,-56185,Secondary,Family
+75,-55998,Secondary,Family
+76,-55676,Secondary,Family
+77,-55224,Secondary,Family
+78,-54646,Secondary,Family
+79,-53946,Secondary,Family
+20,2135,Secondary,Humanitarian
+21,5302,Secondary,Humanitarian
+21,8122,Secondary,Humanitarian
+22,10599,Secondary,Humanitarian
+23,12734,Secondary,Humanitarian
+24,14531,Secondary,Humanitarian
+25,15992,Secondary,Humanitarian
+26,17119,Secondary,Humanitarian
+26,17831,Secondary,Humanitarian
+27,17726,Secondary,Humanitarian
+28,16888,Secondary,Humanitarian
+29,15478,Secondary,Humanitarian
+30,13657,Secondary,Humanitarian
+31,11584,Secondary,Humanitarian
+32,9419,Secondary,Humanitarian
+32,7323,Secondary,Humanitarian
+33,5457,Secondary,Humanitarian
+34,3977,Secondary,Humanitarian
+35,2489,Secondary,Humanitarian
+36,691,Secondary,Humanitarian
+37,-1356,Secondary,Humanitarian
+37,-3591,Secondary,Humanitarian
+38,-5950,Secondary,Humanitarian
+39,-8371,Secondary,Humanitarian
+40,-10793,Secondary,Humanitarian
+41,-13153,Secondary,Humanitarian
+42,-15389,Secondary,Humanitarian
+43,-17439,Secondary,Humanitarian
+43,-19281,Secondary,Humanitarian
+44,-21130,Secondary,Humanitarian
+45,-23013,Secondary,Humanitarian
+46,-24911,Secondary,Humanitarian
+47,-26804,Secondary,Humanitarian
+48,-28672,Secondary,Humanitarian
+48,-30497,Secondary,Humanitarian
+49,-32259,Secondary,Humanitarian
+50,-33939,Secondary,Humanitarian
+51,-35517,Secondary,Humanitarian
+52,-37032,Secondary,Humanitarian
+53,-38524,Secondary,Humanitarian
+54,-39992,Secondary,Humanitarian
+54,-41431,Secondary,Humanitarian
+55,-42839,Secondary,Humanitarian
+56,-44211,Secondary,Humanitarian
+57,-45546,Secondary,Humanitarian
+58,-46839,Secondary,Humanitarian
+59,-48088,Secondary,Humanitarian
+60,-49290,Secondary,Humanitarian
+60,-50440,Secondary,Humanitarian
+61,-51544,Secondary,Humanitarian
+62,-52603,Secondary,Humanitarian
+63,-53618,Secondary,Humanitarian
+64,-54591,Secondary,Humanitarian
+65,-55523,Secondary,Humanitarian
+65,-56414,Secondary,Humanitarian
+66,-57268,Secondary,Humanitarian
+67,-58084,Secondary,Humanitarian
+68,-58864,Secondary,Humanitarian
+20,82033,Secondary,Skill
+21,86343,Secondary,Skill
+21,90304,Secondary,Skill
+22,93863,Secondary,Skill
+23,96968,Secondary,Skill
+24,99566,Secondary,Skill
+25,101589,Secondary,Skill
+25,102997,Secondary,Skill
+26,103851,Secondary,Skill
+27,104218,Secondary,Skill
+28,104165,Secondary,Skill
+28,103759,Secondary,Skill
+29,103068,Secondary,Skill
+30,102157,Secondary,Skill
+31,101094,Secondary,Skill
+32,99945,Secondary,Skill
+32,98687,Secondary,Skill
+33,96853,Secondary,Skill
+34,94457,Secondary,Skill
+35,91602,Secondary,Skill
+36,88394,Secondary,Skill
+36,84937,Secondary,Skill
+37,81337,Secondary,Skill
+38,77698,Secondary,Skill
+39,74126,Secondary,Skill
+39,70725,Secondary,Skill
+40,67571,Secondary,Skill
+41,64325,Secondary,Skill
+42,60891,Secondary,Skill
+43,57313,Secondary,Skill
+43,53634,Secondary,Skill
+44,49898,Secondary,Skill
+45,46149,Secondary,Skill
+46,42432,Secondary,Skill
+47,38789,Secondary,Skill
+47,35265,Secondary,Skill
+48,31902,Secondary,Skill
+49,28585,Secondary,Skill
+50,25230,Secondary,Skill
+50,21844,Secondary,Skill
+51,18435,Secondary,Skill
+52,15013,Secondary,Skill
+53,11586,Secondary,Skill
+54,8163,Secondary,Skill
+54,4751,Secondary,Skill
+55,1359,Secondary,Skill
+56,-2004,Secondary,Skill
+57,-5335,Secondary,Skill
+58,-8643,Secondary,Skill
+58,-11931,Secondary,Skill
+59,-15205,Secondary,Skill
+60,-18467,Secondary,Skill
+61,-21724,Secondary,Skill
+61,-24978,Secondary,Skill
+62,-28234,Secondary,Skill
+63,-31498,Secondary,Skill
+20,55810,Secondary,Australian Population
+21,60032,Secondary,Australian Population
+23,63721,Secondary,Australian Population
+24,66909,Secondary,Australian Population
+25,69630,Secondary,Australian Population
+27,71914,Secondary,Australian Population
+28,73525,Secondary,Australian Population
+29,74009,Secondary,Australian Population
+31,73495,Secondary,Australian Population
+32,72131,Secondary,Australian Population
+34,70064,Secondary,Australian Population
+35,67441,Secondary,Australian Population
+36,64410,Secondary,Australian Population
+38,61117,Secondary,Australian Population
+39,57711,Secondary,Australian Population
+40,54337,Secondary,Australian Population
+42,50972,Secondary,Australian Population
+43,46624,Secondary,Australian Population
+44,41331,Secondary,Australian Population
+46,35360,Secondary,Australian Population
+47,28977,Secondary,Australian Population
+48,22451,Secondary,Australian Population
+50,16047,Secondary,Australian Population
+51,10033,Secondary,Australian Population
+52,4676,Secondary,Australian Population
+54,242,Secondary,Australian Population
+55,-3580,Secondary,Australian Population
+57,-7567,Secondary,Australian Population
+58,-11644,Secondary,Australian Population
+59,-15722,Secondary,Australian Population
+61,-19711,Secondary,Australian Population
+62,-23524,Secondary,Australian Population
+63,-27071,Secondary,Australian Population
+65,-30264,Secondary,Australian Population
+66,-33014,Secondary,Australian Population
+67,-35232,Secondary,Australian Population
+69,-36864,Secondary,Australian Population
+70,-38054,Secondary,Australian Population
+71,-38872,Secondary,Australian Population
+73,-39367,Secondary,Australian Population
+74,-39589,Secondary,Australian Population
+75,-39586,Secondary,Australian Population
+77,-39408,Secondary,Australian Population
+78,-39103,Secondary,Australian Population
+80,-38721,Secondary,Australian Population

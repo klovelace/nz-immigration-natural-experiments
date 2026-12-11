@@ -1,0 +1,80 @@
+2014: 72 electorates; vote-weighted shares {'nzfirst': 8.66, 'nzf_plus_fringe_right': 12.63, 'national_act': 47.73, 'labour_green': 35.83}
+2017: 71 electorates; vote-weighted shares {'nzfirst': 7.2, 'nzf_plus_fringe_right': 7.44, 'national_act': 44.95, 'labour_green': 43.16}
+2020: 72 electorates; vote-weighted shares {'nzfirst': 2.6, 'nzf_plus_fringe_right': 5.49, 'national_act': 33.17, 'labour_green': 57.87}
+2023: 72 electorates; vote-weighted shares {'nzfirst': 6.09, 'nzf_plus_fringe_right': 8.65, 'national_act': 46.73, 'labour_green': 38.53}
+
+== 2014->2017: matched 64 of 64 general electorates; unmatched: []
+
+== 2020->2023: matched 65 of 65 general electorates; unmatched: []
+
+== Estimates (pp change in party-vote share)
+ period               outcome                                                 spec                                                 estimator      b    se  n      t
+2014-17               nzfirst                                          no controls               reduced form (per 1 predicted arrival /100)  0.009 0.023 64  0.375
+2014-17               nzfirst                           + Auckland, starting share               reduced form (per 1 predicted arrival /100) -0.120 0.045 64 -2.682
+2014-17               nzfirst           + Auckland, starting share, NZ-born growth               reduced form (per 1 predicted arrival /100) -0.090 0.060 64 -1.499
+2014-17               nzfirst              + Auckland, starting share (unweighted)               reduced form (per 1 predicted arrival /100) -0.117 0.045 64 -2.581
+2014-17               nzfirst                     outside Auckland, starting share               reduced form (per 1 predicted arrival /100) -0.278 0.084 42 -3.300
+2014-17               nzfirst + Auckland, starting share, 2013 overseas-born share               reduced form (per 1 predicted arrival /100)  0.080 0.103 64  0.783
+2014-17               nzfirst       + Auckland, starting share, predicted arrivals                    2013 overseas-born share (per 1 point) -0.091 0.047 64 -1.923
+2014-17               nzfirst                           + Auckland, starting share 2SLS (per +1 overseas-born /100, census; first-stage F=1) -0.691 0.666 64 -1.038
+2014-17 nzf_plus_fringe_right                                          no controls               reduced form (per 1 predicted arrival /100)  0.108 0.035 64  3.084
+2014-17 nzf_plus_fringe_right                           + Auckland, starting share               reduced form (per 1 predicted arrival /100) -0.089 0.039 64 -2.263
+2014-17 nzf_plus_fringe_right           + Auckland, starting share, NZ-born growth               reduced form (per 1 predicted arrival /100) -0.082 0.051 64 -1.605
+2014-17 nzf_plus_fringe_right              + Auckland, starting share (unweighted)               reduced form (per 1 predicted arrival /100) -0.088 0.039 64 -2.251
+2014-17 nzf_plus_fringe_right                     outside Auckland, starting share               reduced form (per 1 predicted arrival /100) -0.146 0.083 42 -1.761
+2014-17 nzf_plus_fringe_right + Auckland, starting share, 2013 overseas-born share               reduced form (per 1 predicted arrival /100)  0.123 0.080 64  1.526
+2014-17 nzf_plus_fringe_right       + Auckland, starting share, predicted arrivals                    2013 overseas-born share (per 1 point) -0.095 0.039 64 -2.457
+2014-17 nzf_plus_fringe_right                           + Auckland, starting share 2SLS (per +1 overseas-born /100, census; first-stage F=1) -0.455 0.387 64 -1.176
+2014-17          national_act                                          no controls               reduced form (per 1 predicted arrival /100)  0.144 0.063 64  2.274
+2014-17          national_act                           + Auckland, starting share               reduced form (per 1 predicted arrival /100) -0.138 0.095 64 -1.441
+2014-17          national_act           + Auckland, starting share, NZ-born growth               reduced form (per 1 predicted arrival /100)  0.045 0.123 64  0.367
+2014-17          national_act              + Auckland, starting share (unweighted)               reduced form (per 1 predicted arrival /100) -0.139 0.098 64 -1.427
+2014-17          national_act                     outside Auckland, starting share               reduced form (per 1 predicted arrival /100) -0.221 0.121 42 -1.830
+2014-17          national_act + Auckland, starting share, 2013 overseas-born share               reduced form (per 1 predicted arrival /100) -0.133 0.322 64 -0.414
+2014-17          national_act       + Auckland, starting share, predicted arrivals                    2013 overseas-born share (per 1 point) -0.002 0.135 64 -0.014
+2014-17          national_act                           + Auckland, starting share 2SLS (per +1 overseas-born /100, census; first-stage F=2) -0.653 0.597 64 -1.094
+2014-17          labour_green                                          no controls               reduced form (per 1 predicted arrival /100) -0.245 0.050 64 -4.886
+2014-17          labour_green                           + Auckland, starting share               reduced form (per 1 predicted arrival /100) -0.067 0.056 64 -1.211
+2014-17          labour_green           + Auckland, starting share, NZ-born growth               reduced form (per 1 predicted arrival /100) -0.153 0.070 64 -2.193
+2014-17          labour_green              + Auckland, starting share (unweighted)               reduced form (per 1 predicted arrival /100) -0.055 0.059 64 -0.933
+2014-17          labour_green                     outside Auckland, starting share               reduced form (per 1 predicted arrival /100) -0.250 0.081 42 -3.079
+2014-17          labour_green + Auckland, starting share, 2013 overseas-born share               reduced form (per 1 predicted arrival /100) -0.018 0.210 64 -0.087
+2014-17          labour_green       + Auckland, starting share, predicted arrivals                    2013 overseas-born share (per 1 point) -0.022 0.089 64 -0.248
+2014-17          labour_green                           + Auckland, starting share 2SLS (per +1 overseas-born /100, census; first-stage F=2) -0.286 0.316 64 -0.905
+2020-23               nzfirst                                          no controls               reduced form (per 1 predicted arrival /100) -0.349 0.042 65 -8.331
+2020-23               nzfirst                           + Auckland, starting share               reduced form (per 1 predicted arrival /100) -0.197 0.051 65 -3.890
+2020-23               nzfirst           + Auckland, starting share, NZ-born growth               reduced form (per 1 predicted arrival /100) -0.135 0.063 65 -2.139
+2020-23               nzfirst              + Auckland, starting share (unweighted)               reduced form (per 1 predicted arrival /100) -0.181 0.052 65 -3.510
+2020-23               nzfirst                     outside Auckland, starting share               reduced form (per 1 predicted arrival /100) -0.516 0.063 42 -8.199
+2020-23               nzfirst + Auckland, starting share, 2013 overseas-born share               reduced form (per 1 predicted arrival /100)  0.074 0.142 65  0.518
+2020-23               nzfirst       + Auckland, starting share, predicted arrivals                    2013 overseas-born share (per 1 point) -0.132 0.063 65 -2.092
+2020-23 nzf_plus_fringe_right                                          no controls               reduced form (per 1 predicted arrival /100) -0.394 0.052 65 -7.540
+2020-23 nzf_plus_fringe_right                           + Auckland, starting share               reduced form (per 1 predicted arrival /100) -0.192 0.064 65 -3.013
+2020-23 nzf_plus_fringe_right           + Auckland, starting share, NZ-born growth               reduced form (per 1 predicted arrival /100) -0.166 0.080 65 -2.070
+2020-23 nzf_plus_fringe_right              + Auckland, starting share (unweighted)               reduced form (per 1 predicted arrival /100) -0.184 0.066 65 -2.792
+2020-23 nzf_plus_fringe_right                     outside Auckland, starting share               reduced form (per 1 predicted arrival /100) -0.572 0.103 42 -5.531
+2020-23 nzf_plus_fringe_right + Auckland, starting share, 2013 overseas-born share               reduced form (per 1 predicted arrival /100)  0.218 0.145 65  1.502
+2020-23 nzf_plus_fringe_right       + Auckland, starting share, predicted arrivals                    2013 overseas-born share (per 1 point) -0.198 0.065 65 -3.065
+2020-23          national_act                                          no controls               reduced form (per 1 predicted arrival /100)  0.419 0.074 65  5.664
+2020-23          national_act                           + Auckland, starting share               reduced form (per 1 predicted arrival /100)  0.273 0.101 65  2.695
+2020-23          national_act           + Auckland, starting share, NZ-born growth               reduced form (per 1 predicted arrival /100)  0.324 0.122 65  2.659
+2020-23          national_act              + Auckland, starting share (unweighted)               reduced form (per 1 predicted arrival /100)  0.277 0.102 65  2.730
+2020-23          national_act                     outside Auckland, starting share               reduced form (per 1 predicted arrival /100)  0.157 0.214 42  0.735
+2020-23          national_act + Auckland, starting share, 2013 overseas-born share               reduced form (per 1 predicted arrival /100)  0.159 0.250 65  0.636
+2020-23          national_act       + Auckland, starting share, predicted arrivals                    2013 overseas-born share (per 1 point)  0.057 0.107 65  0.531
+2020-23          labour_green                                          no controls               reduced form (per 1 predicted arrival /100) -0.039 0.073 65 -0.536
+2020-23          labour_green                           + Auckland, starting share               reduced form (per 1 predicted arrival /100) -0.083 0.103 65 -0.805
+2020-23          labour_green           + Auckland, starting share, NZ-born growth               reduced form (per 1 predicted arrival /100) -0.157 0.115 65 -1.363
+2020-23          labour_green              + Auckland, starting share (unweighted)               reduced form (per 1 predicted arrival /100) -0.103 0.101 65 -1.018
+2020-23          labour_green                     outside Auckland, starting share               reduced form (per 1 predicted arrival /100)  0.395 0.182 42  2.175
+2020-23          labour_green + Auckland, starting share, 2013 overseas-born share               reduced form (per 1 predicted arrival /100) -0.221 0.249 65 -0.885
+2020-23          labour_green       + Auckland, starting share, predicted arrivals                    2013 overseas-born share (per 1 point)  0.069 0.111 65  0.621
+
+== Exposure thirds (vote-weighted shares, %)
+ period  third  n  pred_pc  nzfirst_0  nzfirst_1  nzf_plus_fringe_right_0  nzf_plus_fringe_right_1  national_act_0  national_act_1  labour_green_0  labour_green_1
+2014-17  least 22     3.09      10.06       9.03                    14.86                     9.30           52.28           48.92           30.38           38.42
+2014-17 middle 21     5.73       8.75       7.08                    12.97                     7.33           49.99           46.72           34.65           41.99
+2014-17   most 21    12.14       6.07       4.88                     9.55                     5.11           48.57           46.17           39.73           45.41
+2020-23  least 22     2.49       2.97       8.68                     6.33                    12.11           39.34           52.50           52.07           31.90
+2020-23 middle 21     4.79       2.46       6.02                     5.34                     8.52           32.89           46.35           58.81           40.25
+2020-23   most 22    11.44       1.97       3.61                     3.99                     5.16           32.72           49.12           60.68           41.43

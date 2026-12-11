@@ -1,0 +1,193 @@
+kind,candidate,features,mean_gain,sd_gain,p05_gain,p95_gain,share_improved,verdict
+drop,drop participation_rate,participation_rate,10.311355266937719,21.380663242351694,-1.140336652618434,42.44798862177609,0.6,drop: no loss
+rolling,rolling_5(interest_gap_nz_minus_au),interest_gap_nz_minus_au,9.119651737709011,17.01262395310311,-0.6215173025115777,35.08541140923395,0.6,reject
+curvature,participation_rate^2,participation_rate,9.05850886883174,18.290416880029056,-0.266862631264542,36.536702030773576,0.6,reject
+interaction,dwellings_consented_ye x nz_interest_3m,"dwellings_consented_ye, nz_interest_3m",8.496360072700703,23.528863748734246,-7.502627217754796,44.26803061432244,0.4,reject
+interaction,unemployment_gap_au_minus_nz x nz_interest_3m,"unemployment_gap_au_minus_nz, nz_interest_3m",6.864069956641917,16.75268849036159,-5.211005630301373,32.189470010516025,0.6,reject
+interaction,dwellings_consented_ye x unemployment_rate,"dwellings_consented_ye, unemployment_rate",6.569078523885386,14.879553069311013,-1.5179764941083116,28.991195230311526,0.2,reject
+rolling,rolling_5(nzd_per_aud),nzd_per_aud,5.855492073547338,11.4470213615575,-0.11725998776465504,23.13099979266676,0.6,reject
+interaction,unemployment_rate x nz_interest_3m,"unemployment_rate, nz_interest_3m",5.598817391987753,14.150032691351138,-4.556524134845583,26.965682207220855,0.4,reject
+curvature,unemployment_rate^2,unemployment_rate,5.383841173349991,10.533312814858414,-1.3501533901243177,21.548029266560196,0.4,reject
+interaction,unemployment_gap_au_minus_nz x unemployment_rate,"unemployment_gap_au_minus_nz, unemployment_rate",4.686581515260671,10.333649722932858,-1.5650340885887792,20.34921587652217,0.6,reject
+composite,"C2 = zmean(participation_rate, nzd_per_aud, dwellings_consented_ye)","participation_rate, nzd_per_aud, dwellings_consented_ye",4.647419476140685,8.681991742945131,-0.8653353610139084,17.812150268754525,0.6,simplify: no loss
+rolling,rolling_5(house_price_growth_yoy),house_price_growth_yoy,4.607379734428323,8.86448086324484,-0.29147892372145356,18.04464666292911,0.6,reject
+interaction,nzd_per_aud x nz_interest_3m,"nzd_per_aud, nz_interest_3m",4.586807976064367,10.012119840292193,-2.404020355839117,19.798186367119676,0.6,reject
+interaction,interest_gap_nz_minus_au x unemployment_rate,"interest_gap_nz_minus_au, unemployment_rate",4.025601352757443,7.79192892825162,-0.7533927967180274,15.848821149294507,0.8,keep
+drop,drop nz_interest_3m,nz_interest_3m,3.9671194089660204,7.702369266213936,-0.7618002122486309,15.634662809267036,0.6,drop: no loss
+rolling,rolling_5(real_house_price_growth_yoy),real_house_price_growth_yoy,3.9425301275510334,7.412223655331905,-0.22411225144004482,15.185432422879662,0.6,reject
+rolling,rolling_3(interest_gap_nz_minus_au),interest_gap_nz_minus_au,3.469928051276028,6.119816488656957,0.02041220867914264,12.783789246106805,1.0,keep
+interaction,nzd_per_aud x unemployment_rate,"nzd_per_aud, unemployment_rate",3.2473578453797804,5.2387389969158535,-0.6614508760694586,11.304444042680876,0.8,keep
+rolling,rolling_3(unemployment_gap_au_minus_nz),unemployment_gap_au_minus_nz,2.7974590314664334,5.7032597790574036,-1.3514366552742125,11.4674864920521,0.8,keep
+interaction,house_price_growth_yoy x unemployment_rate,"house_price_growth_yoy, unemployment_rate",2.6695063414196936,3.6008757749133364,-0.029839540896249822,8.227685552877057,0.8,keep
+interaction,unemployment_rate x real_hourly_earnings_growth_yoy,"unemployment_rate, real_hourly_earnings_growth_yoy",2.569166551061222,5.288767530260691,-0.757967725449831,10.657926674900732,0.4,reject
+interaction,nzd_per_aud x real_hourly_earnings_growth_yoy,"nzd_per_aud, real_hourly_earnings_growth_yoy",2.5279629544672426,5.00960226461866,-0.8499748726203143,10.21935760563155,0.6,reject
+interaction,interest_gap_nz_minus_au x dwellings_consented_ye,"interest_gap_nz_minus_au, dwellings_consented_ye",2.412867109973521,5.61704659744574,-1.7546226494918082,10.962681703311105,0.4,reject
+interaction,dwellings_consented_ye x real_hourly_earnings_growth_yoy,"dwellings_consented_ye, real_hourly_earnings_growth_yoy",2.39061530862796,4.909518959804681,-0.5942365794771292,9.8871551802775,0.6,reject
+rolling,rolling_3(house_price_growth_yoy),house_price_growth_yoy,2.3025826465963157,4.259134771952841,-0.10983920550020017,8.811703298800118,0.6,reject
+curvature,unemployment_gap_au_minus_nz^2,unemployment_gap_au_minus_nz,2.1319799606181613,3.7442402860012263,-0.20823162214888796,7.807613814778871,0.8,keep
+rolling,rolling_5(nz_interest_3m),nz_interest_3m,2.1207452938793283,4.68878576603887,-0.7356484989232726,9.293765913776536,0.4,reject
+rolling,rolling_3(nzd_per_aud),nzd_per_aud,2.1207310001502484,4.399604433930916,-0.36296517401202166,8.758460107817752,0.6,reject
+interaction,nzd_per_aud x participation_rate,"nzd_per_aud, participation_rate",1.955255533778799,5.5923313556625205,-2.2725555937520925,10.406593275137672,0.4,reject
+interaction,real_house_price_growth_yoy x unemployment_rate,"real_house_price_growth_yoy, unemployment_rate",1.8973257681487432,2.3831238996143145,0.025732893383787175,5.545925643884706,0.8,keep
+interaction,unemployment_gap_au_minus_nz x real_hourly_earnings_growth_yoy,"unemployment_gap_au_minus_nz, real_hourly_earnings_growth_yoy",1.7732934378192398,4.462266849135053,-1.625697562855166,8.510684418647969,0.6,reject
+rolling,rolling_3(real_house_price_growth_yoy),real_house_price_growth_yoy,1.723857956885153,3.047498796731362,-0.09061939354996866,6.395005126521143,0.6,reject
+interaction,house_price_growth_yoy x real_hourly_earnings_growth_yoy,"house_price_growth_yoy, real_hourly_earnings_growth_yoy",1.7092517295503105,3.262597245107879,-0.18230447971002633,6.681071927955033,0.6,reject
+interaction,unemployment_rate x participation_rate,"unemployment_rate, participation_rate",1.696871469739706,3.0739678981706344,-0.08511149831459833,6.381714343381982,0.8,keep
+interaction,interest_gap_nz_minus_au x nz_interest_3m,"interest_gap_nz_minus_au, nz_interest_3m",1.6932016633511418,7.267346249099473,-6.388548733644896,11.989791663672753,0.8,keep
+curvature,lci_wage_growth_yoy^2,lci_wage_growth_yoy,1.6224101498970875,2.654058250290955,-0.1989491542025748,5.728898637095318,0.8,keep
+rolling,rolling_5(unemployment_gap_au_minus_nz),unemployment_gap_au_minus_nz,1.5347726113481437,15.711516385397589,-17.456303818589138,22.41644964422522,0.8,keep
+interaction,nzd_per_aud x lci_wage_growth_yoy,"nzd_per_aud, lci_wage_growth_yoy",1.4881365241875995,1.8290401465626696,-0.06958202130732946,4.07402945119526,0.8,keep
+interaction,house_price_growth_yoy x cpi_inflation_yoy,"house_price_growth_yoy, cpi_inflation_yoy",1.3605156534791862,3.0447357878843677,-0.42929103999088775,5.975561949410877,0.4,reject
+interaction,unemployment_gap_au_minus_nz x cpi_inflation_yoy,"unemployment_gap_au_minus_nz, cpi_inflation_yoy",1.3422594026629586,2.20209372300241,-0.14221350246131548,4.752698511821352,0.4,reject
+interaction,dwellings_consented_ye x cpi_inflation_yoy,"dwellings_consented_ye, cpi_inflation_yoy",1.0476855000155627,2.7129740021140627,-0.6358619549545976,5.158335084794391,0.2,reject
+interaction,dwellings_consented_ye x lci_wage_growth_yoy,"dwellings_consented_ye, lci_wage_growth_yoy",1.0288393668944364,1.874136749351346,-0.7331059073720229,3.845464277949691,0.6,reject
+interaction,nz_interest_3m x real_hourly_earnings_growth_yoy,"nz_interest_3m, real_hourly_earnings_growth_yoy",0.9243133885753313,2.175779015738234,-0.700152871918454,4.229596502722431,0.4,reject
+interaction,filled_jobs_growth_yoy x real_hourly_earnings_growth_yoy,"filled_jobs_growth_yoy, real_hourly_earnings_growth_yoy",0.9127589465294946,3.563727902971974,-2.426381745274585,6.13902214577955,0.4,reject
+interaction,nz_interest_3m x participation_rate,"nz_interest_3m, participation_rate",0.8747289550040716,2.304879135589932,-0.8797260521957858,4.338330205269184,0.6,reject
+interaction,house_price_growth_yoy x nz_interest_3m,"house_price_growth_yoy, nz_interest_3m",0.8477396862978963,2.883147571026404,-1.9732510530901295,5.107850226260173,0.4,reject
+transform,yeo_johnson(lci_wage_growth_yoy),lci_wage_growth_yoy,0.8156810652655355,1.0483341021981178,0.0023253028871361714,2.3895097479970464,0.8,keep
+interaction,real_house_price_growth_yoy x lci_wage_growth_yoy,"real_house_price_growth_yoy, lci_wage_growth_yoy",0.775789671794762,0.8706869098970621,-0.05011334899781961,1.9705824016328606,0.8,keep
+curvature,interest_gap_nz_minus_au^2,interest_gap_nz_minus_au,0.7072018889123866,2.069908242972195,-1.7299664782911521,3.5959666488967645,0.6,reject
+interaction,real_house_price_growth_yoy x nz_interest_3m,"real_house_price_growth_yoy, nz_interest_3m",0.6858322064335064,2.436207646258011,-1.783457922831635,4.252426615132437,0.4,reject
+interaction,real_house_price_growth_yoy x real_hourly_earnings_growth_yoy,"real_house_price_growth_yoy, real_hourly_earnings_growth_yoy",0.6803888686799481,1.199418824592003,-0.09294198772575904,2.529374443819596,0.6,reject
+interaction,house_price_growth_yoy x lci_wage_growth_yoy,"house_price_growth_yoy, lci_wage_growth_yoy",0.5997593948084798,0.6566244842575596,-0.09007367000336533,1.4157752149021887,0.8,keep
+rolling,rolling_3(nz_interest_3m),nz_interest_3m,0.539144749498766,1.6485517415618993,-0.9126915560947008,3.0390829783119413,0.6,reject
+interaction,filled_jobs_growth_yoy x real_gdp_growth_yoy,"filled_jobs_growth_yoy, real_gdp_growth_yoy",0.5352793361892996,3.160434173856503,-2.2958511778750292,5.268818916223548,0.2,reject
+interaction,real_gdp_growth_yoy x unemployment_rate,"real_gdp_growth_yoy, unemployment_rate",0.5158236719925318,1.6629298646538986,-0.7060449008071534,3.0381342271017195,0.4,reject
+transform,log(lci_wage_growth_yoy),lci_wage_growth_yoy,0.49921107693100153,0.7479625028515646,-0.0017871495012902194,1.6576734722275408,0.8,keep
+interaction,nzd_per_aud x interest_gap_nz_minus_au,"nzd_per_aud, interest_gap_nz_minus_au",0.499125071444641,0.9370624571219103,-0.38495117114210287,1.8619107359464768,0.6,reject
+interaction,unemployment_gap_au_minus_nz x interest_gap_nz_minus_au,"unemployment_gap_au_minus_nz, interest_gap_nz_minus_au",0.4940353487396877,5.389768385155914,-6.316722074302566,7.507079129338654,0.8,keep
+drop,drop real_gdp_growth_yoy,real_gdp_growth_yoy,0.3942277706623397,0.5011842103921719,-0.12387517783745738,1.105348799098335,0.6,drop: no loss
+interaction,lci_wage_growth_yoy x nz_interest_3m,"lci_wage_growth_yoy, nz_interest_3m",0.38761541234405633,0.7434112429346876,-0.06182617629162586,1.5152944995060351,0.6,reject
+drop,drop interest_gap_nz_minus_au,interest_gap_nz_minus_au,0.3843347890909573,0.5670252404722634,-0.10327895885075149,1.1626805888102318,0.4,drop: no loss
+interaction,interest_gap_nz_minus_au x real_hourly_earnings_growth_yoy,"interest_gap_nz_minus_au, real_hourly_earnings_growth_yoy",0.35552246987726865,0.775885525302008,-0.3962605092211324,1.5183380706431409,0.4,reject
+drop,drop house_price_growth_yoy,house_price_growth_yoy,0.34845621941605176,0.4283609142600257,-0.0025280024006030465,0.8850927413221858,0.6,drop: no loss
+transform,yeo_johnson(real_gdp_growth_yoy),real_gdp_growth_yoy,0.3445580807800236,1.3695920484936213,-0.9907858897426127,2.357493644514381,0.4,reject
+interaction,house_price_growth_yoy x participation_rate,"house_price_growth_yoy, participation_rate",0.3392387066993928,4.568674554662478,-5.246769886705968,6.370599444937883,0.4,reject
+transform,yeo_johnson(nzd_per_aud),nzd_per_aud,0.3231415288597749,0.3840687513242086,0.0009039801312847656,0.907715011136236,0.8,keep
+rolling,rolling_5(cpi_inflation_yoy),cpi_inflation_yoy,0.32021749811832007,1.1960765298821328,-1.212841073152898,1.8879598666922839,0.6,reject
+interaction,lci_wage_growth_yoy x cpi_inflation_yoy,"lci_wage_growth_yoy, cpi_inflation_yoy",0.29196727794788996,0.4673533398388468,-0.005941007908235285,1.010934727304173,0.8,keep
+transform,sqrt(lci_wage_growth_yoy),lci_wage_growth_yoy,0.26390285813887465,0.3955932167462743,-0.001847784990660095,0.8765566823388612,0.6,reject
+interaction,real_house_price_growth_yoy x cpi_inflation_yoy,"real_house_price_growth_yoy, cpi_inflation_yoy",0.2580834582653677,1.225499841943398,-0.9632876337772904,2.0365824811017648,0.4,reject
+drop,drop real_house_price_growth_yoy,real_house_price_growth_yoy,0.24850847101637732,0.3195395541847203,-0.009625775673486459,0.6958768344460704,0.4,drop: no loss
+drop,drop cpi_inflation_yoy,cpi_inflation_yoy,0.2260320108697226,0.3374286058073675,0.009509594402816469,0.7375441703935333,0.8,drop: no loss
+interaction,lci_wage_growth_yoy x real_hourly_earnings_growth_yoy,"lci_wage_growth_yoy, real_hourly_earnings_growth_yoy",0.17734822289306235,0.8592847476753979,-0.8224438845068961,1.3885943740658926,0.4,reject
+drop,drop nzd_per_aud,nzd_per_aud,0.1421578042228583,0.1729533205476035,0.0016842437586817916,0.4031709186946981,0.8,drop: no loss
+interaction,house_price_growth_yoy x interest_gap_nz_minus_au,"house_price_growth_yoy, interest_gap_nz_minus_au",0.140877600376368,1.4728956611387307,-1.8939694280095907,1.8822218669799131,0.8,keep
+rolling,rolling_3(cpi_inflation_yoy),cpi_inflation_yoy,0.13345761004191833,0.9895511381406997,-1.2728238794709248,1.1319277545134436,0.6,reject
+transform,winsorize(real_gdp_growth_yoy),real_gdp_growth_yoy,0.11329268980909035,0.19402970242535364,-0.025964775002042993,0.4123633695839547,0.6,reject
+transform,log(nzd_per_aud),nzd_per_aud,0.08853056607137391,0.11525224833385839,0.0013472397390922987,0.26612330946527424,0.8,keep
+transform,reflect_log(interest_gap_nz_minus_au),interest_gap_nz_minus_au,0.05686096500751057,0.6538281411432902,-0.6207150443555947,1.000031763342855,0.2,reject
+transform,sqrt(nzd_per_aud),nzd_per_aud,0.046662784554334966,0.06262135457258436,0.0007361269524249537,0.14319273645647665,0.8,keep
+interaction,unemployment_gap_au_minus_nz x covid_closed_share_ye,"unemployment_gap_au_minus_nz, covid_closed_share_ye",0.04220262480649624,0.0844052496129882,-2.6645352591003756e-16,0.1688104992259795,0.6,reject
+rolling,rolling_3(covid_closed_share_ye),covid_closed_share_ye,0.032517281069895,0.06503456213979,0.0,0.13006912427957995,0.2,reject
+rolling,rolling_5(covid_closed_share_ye),covid_closed_share_ye,0.029226351029178678,0.058452702058357356,0.0,0.11690540411671468,0.2,reject
+interaction,covid_closed_share_ye x interest_gap_nz_minus_au,"covid_closed_share_ye, interest_gap_nz_minus_au",0.028405744487307528,0.05681148897461078,-2.6645352591003756e-16,0.11362297794922466,0.6,reject
+interaction,covid_closed_share_ye x dwellings_consented_ye,"covid_closed_share_ye, dwellings_consented_ye",0.02528589329376667,0.05057178658752907,-2.6645352591003756e-16,0.10114357317506124,0.6,reject
+interaction,covid_closed_share_ye x real_gdp_growth_yoy,"covid_closed_share_ye, real_gdp_growth_yoy",0.024215345058534798,0.04843069011706532,-2.6645352591003756e-16,0.09686138023413375,0.6,reject
+curvature,covid_closed_share_ye^2,covid_closed_share_ye,0.023576383506627364,0.047152767013250454,-2.6645352591003756e-16,0.09430553402650402,0.6,reject
+transform,yeo_johnson(interest_gap_nz_minus_au),interest_gap_nz_minus_au,0.0220664818809607,0.4779564645742071,-0.6562200084238442,0.4976766831181191,0.4,reject
+interaction,nz_interest_3m x cpi_inflation_yoy,"nz_interest_3m, cpi_inflation_yoy",0.01810199036813791,0.08260506754847878,-0.07660505011828903,0.1354918443549576,0.4,reject
+interaction,covid_closed_share_ye x cpi_inflation_yoy,"covid_closed_share_ye, cpi_inflation_yoy",0.008415925071759322,0.01683185014351437,-2.6645352591003756e-16,0.03366370028703186,0.6,reject
+interaction,covid_closed_share_ye x participation_rate,"covid_closed_share_ye, participation_rate",0.002136624623027683,0.004273249246051092,-2.6645352591003756e-16,0.008546498492105313,0.6,reject
+interaction,covid_closed_share_ye x real_hourly_earnings_growth_yoy,"covid_closed_share_ye, real_hourly_earnings_growth_yoy",0.0017560932068123813,0.003512186413620488,-2.6645352591003756e-16,0.007024372827244106,0.6,reject
+interaction,covid_closed_share_ye x nzd_per_aud,"covid_closed_share_ye, nzd_per_aud",0.0005090436283836875,0.0010180872567631006,-2.6645352591003756e-16,0.0020361745135293314,0.6,reject
+interaction,filled_jobs_growth_yoy x covid_closed_share_ye,"filled_jobs_growth_yoy, covid_closed_share_ye",-0.0005233441750511991,0.0010466883501066726,-0.002093376700211702,6.039613253960851e-15,0.4,reject
+interaction,covid_closed_share_ye x nz_interest_3m,"covid_closed_share_ye, nz_interest_3m",-0.0014080253693429467,0.0028160507386901677,-0.005632101477378693,6.039613253960851e-15,0.4,reject
+interaction,covid_closed_share_ye x unemployment_rate,"covid_closed_share_ye, unemployment_rate",-0.003368031293877549,0.0067360625877593725,-0.013472125175517102,6.039613253960851e-15,0.4,reject
+interaction,covid_closed_share_ye x lci_wage_growth_yoy,"covid_closed_share_ye, lci_wage_growth_yoy",-0.014107703227151158,0.02821540645430659,-0.05643081290861154,6.039613253960851e-15,0.4,reject
+transform,log1p(covid_closed_share_ye),covid_closed_share_ye,-0.017053648430549906,0.03410729686109981,-0.06821459372219962,0.0,0.0,reject
+transform,sqrt(covid_closed_share_ye),covid_closed_share_ye,-0.045005314299513974,0.09001062859902795,-0.1800212571980559,0.0,0.0,reject
+interaction,house_price_growth_yoy x covid_closed_share_ye,"house_price_growth_yoy, covid_closed_share_ye",-0.059698631749510754,0.11939726349902578,-0.23879452699804993,6.039613253960851e-15,0.4,reject
+interaction,real_house_price_growth_yoy x covid_closed_share_ye,"real_house_price_growth_yoy, covid_closed_share_ye",-0.0671149677861658,0.13422993557233587,-0.26845987114467007,6.039613253960851e-15,0.4,reject
+drop,drop covid_closed_share_ye,covid_closed_share_ye,-0.08098077266828543,0.16196154533630447,-0.32392309067281355,5.084821452783216e-15,0.4,keep feature
+transform,yeo_johnson(covid_closed_share_ye),covid_closed_share_ye,-0.09955645776032976,0.19911291552065952,-0.39822583104131903,0.0,0.0,reject
+interaction,real_house_price_growth_yoy x interest_gap_nz_minus_au,"real_house_price_growth_yoy, interest_gap_nz_minus_au",-0.1262567551944074,0.8817759478875272,-1.4354840560387727,0.6818204534964056,0.8,reject
+interaction,real_house_price_growth_yoy x participation_rate,"real_house_price_growth_yoy, participation_rate",-0.15024793484790389,3.899292842615083,-5.371073334502914,4.527825052270141,0.6,reject
+interaction,real_hourly_earnings_growth_yoy x participation_rate,"real_hourly_earnings_growth_yoy, participation_rate",-0.19013022643301147,0.2362161028146425,-0.5441817628445854,0.026794820932636472,0.4,reject
+transform,reflect_log(real_hourly_earnings_growth_yoy),real_hourly_earnings_growth_yoy,-0.22903684853099254,0.8543766314551535,-1.5081032875609641,0.5435596197290372,0.4,reject
+interaction,interest_gap_nz_minus_au x participation_rate,"interest_gap_nz_minus_au, participation_rate",-0.3312302100705075,0.9201669617751739,-1.7176099700304903,0.375958308017124,0.4,reject
+transform,yeo_johnson(real_hourly_earnings_growth_yoy),real_hourly_earnings_growth_yoy,-0.46158947628442115,1.0592396757493738,-2.074878589177825,0.19578624469460948,0.4,reject
+drop,drop real_hourly_earnings_growth_yoy,real_hourly_earnings_growth_yoy,-0.4712742289753664,1.046639810923658,-2.068178371352849,0.1954183888075656,0.6,keep feature
+interaction,unemployment_rate x cpi_inflation_yoy,"unemployment_rate, cpi_inflation_yoy",-0.5186848798608291,2.0741148896967156,-3.4815922907940458,1.6075428968754324,0.2,reject
+interaction,real_gdp_growth_yoy x real_hourly_earnings_growth_yoy,"real_gdp_growth_yoy, real_hourly_earnings_growth_yoy",-0.5602771601093244,1.224279907959103,-2.4457735385983366,0.3214033753653597,0.4,reject
+interaction,cpi_inflation_yoy x participation_rate,"cpi_inflation_yoy, participation_rate",-0.6642485070309134,0.8217623489492918,-1.9124826394195913,0.033716341578484854,0.2,reject
+rolling,rolling_3(real_gdp_growth_yoy),real_gdp_growth_yoy,-0.6687003886931968,1.2738764633604713,-2.594070229261168,0.26558942281742864,0.2,reject
+interaction,nzd_per_aud x cpi_inflation_yoy,"nzd_per_aud, cpi_inflation_yoy",-0.7120532561711833,8.96817208560647,-12.608731166821793,10.120412590038569,0.4,reject
+interaction,lci_wage_growth_yoy x unemployment_rate,"lci_wage_growth_yoy, unemployment_rate",-0.7748306179535639,1.047466561112693,-2.3857737016425578,-0.01653629796712331,0.0,reject
+rolling,rolling_3(lci_wage_growth_yoy),lci_wage_growth_yoy,-0.9291323331797774,1.347638373365767,-2.975480242252675,0.21321541890202414,0.2,reject
+transform,reflect_log(filled_jobs_growth_yoy),filled_jobs_growth_yoy,-0.947683087021326,2.8577017570710623,-5.337717707677518,0.7134519064391402,0.6,reject
+interaction,unemployment_gap_au_minus_nz x nzd_per_aud,"unemployment_gap_au_minus_nz, nzd_per_aud",-0.9575381756997672,1.5705608459279394,-2.930157935052216,1.108965417075576,0.4,reject
+interaction,house_price_growth_yoy x nzd_per_aud,"house_price_growth_yoy, nzd_per_aud",-0.9805873745840706,1.9553299164787967,-3.9459941710164466,0.7997088121416485,0.6,reject
+rolling,rolling_3(real_hourly_earnings_growth_yoy),real_hourly_earnings_growth_yoy,-1.0368955022767405,0.9966178087995076,-2.33425936179116,-0.021870513870691628,0.0,reject
+transform,yeo_johnson(filled_jobs_growth_yoy),filled_jobs_growth_yoy,-1.0394896925400998,2.9465743482201145,-5.555227946561975,0.8018565242261848,0.6,reject
+drop,drop lci_wage_growth_yoy,lci_wage_growth_yoy,-1.0670165055229521,1.4929266835224868,-3.3162600688400787,0.1010201005543049,0.4,keep feature
+transform,sqrt(cpi_inflation_yoy),cpi_inflation_yoy,-1.071768693005118,2.1863873872956545,-4.3771712311533015,0.1415600792720517,0.4,reject
+transform,yeo_johnson(cpi_inflation_yoy),cpi_inflation_yoy,-1.0867575566185483,2.418292751401145,-4.7362821686949035,0.23187186383680983,0.6,reject
+curvature,real_hourly_earnings_growth_yoy^2,real_hourly_earnings_growth_yoy,-1.1446459738804613,1.393197842048115,-3.206933631208292,0.029922143271910777,0.4,reject
+transform,signed_log(real_gdp_growth_yoy),real_gdp_growth_yoy,-1.1806079206988351,1.3135435785632619,-2.9089906735793987,-0.04636861541469197,0.0,reject
+interaction,house_price_growth_yoy x dwellings_consented_ye,"house_price_growth_yoy, dwellings_consented_ye",-1.2113834824915242,2.425321307795489,-4.904283328043718,0.15295855841088082,0.6,reject
+interaction,interest_gap_nz_minus_au x lci_wage_growth_yoy,"interest_gap_nz_minus_au, lci_wage_growth_yoy",-1.3192125867270263,2.67534807278688,-5.356276597182965,0.2282712899390731,0.2,reject
+interaction,unemployment_gap_au_minus_nz x dwellings_consented_ye,"unemployment_gap_au_minus_nz, dwellings_consented_ye",-1.3245593597984613,10.348313376856728,-14.509748735934096,12.305509064352782,0.4,reject
+transform,sqrt(nz_interest_3m),nz_interest_3m,-1.449213526852716,2.945767534618395,-5.922577541555435,0.21325798543660798,0.6,reject
+interaction,real_house_price_growth_yoy x dwellings_consented_ye,"real_house_price_growth_yoy, dwellings_consented_ye",-1.4874982476435286,2.9407997200091907,-5.941758071065623,0.08541197418059462,0.6,reject
+interaction,filled_jobs_growth_yoy x interest_gap_nz_minus_au,"filled_jobs_growth_yoy, interest_gap_nz_minus_au",-1.5036782023651556,3.293519933102886,-6.530744291592556,1.2445837296270272,0.4,reject
+interaction,real_house_price_growth_yoy x nzd_per_aud,"real_house_price_growth_yoy, nzd_per_aud",-1.518271169540228,2.583474341893416,-5.4589462914146525,0.6638349928488673,0.6,reject
+drop,drop filled_jobs_growth_yoy,filled_jobs_growth_yoy,-1.5599566633324353,3.492962307822804,-6.883463738990831,1.2113738211841991,0.4,keep feature
+interaction,real_gdp_growth_yoy x interest_gap_nz_minus_au,"real_gdp_growth_yoy, interest_gap_nz_minus_au",-1.5780482394761761,2.056808388776088,-4.572192473402043,0.04245492511502462,0.6,reject
+curvature,dwellings_consented_ye^2,dwellings_consented_ye,-1.7918850689226442,3.061521822518549,-5.497222818858605,1.9636436866642621,0.2,reject
+interaction,real_gdp_growth_yoy x cpi_inflation_yoy,"real_gdp_growth_yoy, cpi_inflation_yoy",-1.7924229072542464,5.893801154283851,-10.62040133292706,3.0327434503621236,0.6,reject
+curvature,house_price_growth_yoy^2,house_price_growth_yoy,-1.870499657493737,7.106765269214257,-12.225245795108643,5.069248251722335,0.4,reject
+transform,yeo_johnson(nz_interest_3m),nz_interest_3m,-1.876734381701556,3.6251717271466988,-7.359562432426703,0.31850102407352726,0.2,reject
+interaction,interest_gap_nz_minus_au x cpi_inflation_yoy,"interest_gap_nz_minus_au, cpi_inflation_yoy",-2.0031686902931813,4.255829070905748,-8.410144512067834,0.23825402844972457,0.8,reject
+interaction,house_price_growth_yoy x real_house_price_growth_yoy,"house_price_growth_yoy, real_house_price_growth_yoy",-2.01624532380173,8.229191689895917,-13.937923302483096,6.19423965198677,0.4,reject
+interaction,nzd_per_aud x real_gdp_growth_yoy,"nzd_per_aud, real_gdp_growth_yoy",-2.0278706693516293,4.941491159698234,-9.485931859506298,1.1066563828826101,0.8,reject
+curvature,real_house_price_growth_yoy^2,real_house_price_growth_yoy,-2.0517461203480907,8.933247430845054,-14.926437650689895,7.017341170863482,0.4,reject
+interaction,unemployment_gap_au_minus_nz x real_gdp_growth_yoy,"unemployment_gap_au_minus_nz, real_gdp_growth_yoy",-2.14954133869755,6.561770083417614,-11.888852156373337,3.935819707152492,0.4,reject
+rolling,rolling_5(real_gdp_growth_yoy),real_gdp_growth_yoy,-2.3307015838166842,4.47794584178975,-9.10174804402366,0.5011901588517087,0.2,reject
+interaction,unemployment_gap_au_minus_nz x participation_rate,"unemployment_gap_au_minus_nz, participation_rate",-2.4131177741997387,4.128591521249944,-8.637556780236899,1.272534480178444,0.6,reject
+interaction,real_gdp_growth_yoy x lci_wage_growth_yoy,"real_gdp_growth_yoy, lci_wage_growth_yoy",-2.774044304727403,7.773810342503881,-14.443277398956075,3.3543258267720213,0.6,reject
+interaction,lci_wage_growth_yoy x participation_rate,"lci_wage_growth_yoy, participation_rate",-2.782092334517713,5.627496289266803,-11.350699695885744,0.4395565566540556,0.6,reject
+rolling,rolling_5(real_hourly_earnings_growth_yoy),real_hourly_earnings_growth_yoy,-2.79745629270962,2.5501178639554962,-5.88700176698934,-0.018537692299630516,0.2,reject
+curvature,nzd_per_aud^2,nzd_per_aud,-2.8167689612662565,7.56909797201574,-14.339343914267932,2.1847000829438787,0.6,reject
+interaction,filled_jobs_growth_yoy x cpi_inflation_yoy,"filled_jobs_growth_yoy, cpi_inflation_yoy",-3.0300834904224905,5.792109373523201,-11.824478282379577,0.5077449078013294,0.2,reject
+rolling,rolling_5(lci_wage_growth_yoy),lci_wage_growth_yoy,-3.0433994573631726,4.818126032879348,-10.468811922693265,0.17882124571119323,0.2,reject
+transform,log(nz_interest_3m),nz_interest_3m,-3.129842112037406,6.535383866586645,-13.015140945410632,0.38152970320319285,0.6,reject
+rolling,rolling_3(filled_jobs_growth_yoy),filled_jobs_growth_yoy,-3.4246366986893073,4.327303980988752,-9.70534442486643,0.14371485673881323,0.2,reject
+rolling,rolling_3(unemployment_rate),unemployment_rate,-3.646851134743006,6.9319021077472485,-14.23923713142329,0.524642336795207,0.4,reject
+interaction,nzd_per_aud x dwellings_consented_ye,"nzd_per_aud, dwellings_consented_ye",-3.8756298080833553,7.90568526363355,-15.951835885321826,1.2245675828500264,0.4,reject
+rolling,rolling_3(dwellings_consented_ye),dwellings_consented_ye,-4.038274344359875,8.317215335132218,-16.587797772458504,0.446606580336292,0.4,reject
+transform,log(cpi_inflation_yoy),cpi_inflation_yoy,-4.176388265782553,8.456699552845832,-16.914835982404618,0.2812941625268607,0.4,reject
+interaction,dwellings_consented_ye x participation_rate,"dwellings_consented_ye, participation_rate",-4.700890095772221,7.311864859571267,-16.027789287208027,0.03423378729985335,0.2,reject
+rolling,rolling_5(filled_jobs_growth_yoy),filled_jobs_growth_yoy,-4.722849445906538,6.690883846269209,-15.006915530845674,0.2452901028818793,0.4,reject
+interaction,cpi_inflation_yoy x real_hourly_earnings_growth_yoy,"cpi_inflation_yoy, real_hourly_earnings_growth_yoy",-4.822575681765289,8.815241872915129,-18.227727681345414,-0.026901569921292903,0.0,reject
+interaction,real_gdp_growth_yoy x dwellings_consented_ye,"real_gdp_growth_yoy, dwellings_consented_ye",-4.881404448962532,9.489009268467747,-19.233038157036848,0.17856248474498854,0.4,reject
+drop,drop dwellings_consented_ye,dwellings_consented_ye,-5.292197358761613,11.839974721050465,-23.245382211370252,1.5683818791322872,0.4,keep feature
+rolling,rolling_5(dwellings_consented_ye),dwellings_consented_ye,-5.792408203169209,12.121571834027593,-24.17750885863233,1.2675525692788085,0.4,reject
+interaction,unemployment_gap_au_minus_nz x lci_wage_growth_yoy,"unemployment_gap_au_minus_nz, lci_wage_growth_yoy",-5.9831117411674795,13.602506864585022,-26.609088626130138,2.9631532809364978,0.6,reject
+interaction,unemployment_gap_au_minus_nz x real_house_price_growth_yoy,"unemployment_gap_au_minus_nz, real_house_price_growth_yoy",-6.119683305397707,12.390923615346551,-24.83081960655346,0.7244719073665602,0.4,reject
+interaction,real_gdp_growth_yoy x nz_interest_3m,"real_gdp_growth_yoy, nz_interest_3m",-6.345847192538007,14.279081155946384,-27.855740390586895,2.6601709060924534,0.2,reject
+composite,"C4 = zmean(unemployment_rate, cpi_inflation_yoy, lci_wage_growth_yoy, interest_gap_nz_minus_au)","unemployment_rate, cpi_inflation_yoy, lci_wage_growth_yoy, interest_gap_nz_minus_au",-6.366095632299771,13.177786061914642,-26.43277322092095,1.6520725974740236,0.4,reject
+curvature,cpi_inflation_yoy^2,cpi_inflation_yoy,-7.239408246040651,13.634273974898992,-27.90337933360218,0.060362086227150585,0.4,reject
+rolling,rolling_5(unemployment_rate),unemployment_rate,-7.280804685560173,13.750971387667372,-28.391169366407368,1.0558017533768638,0.4,reject
+composite,"C1 = zmean(unemployment_gap_au_minus_nz, filled_jobs_growth_yoy, real_gdp_growth_yoy, house_price_growth_yoy, real_house_price_growth_yoy)","unemployment_gap_au_minus_nz, filled_jobs_growth_yoy, real_gdp_growth_yoy, house_price_growth_yoy, real_house_price_growth_yoy",-7.292807027767388,14.957278287792533,-29.879701801201815,1.0413456640629704,0.4,reject
+drop,drop unemployment_rate,unemployment_rate,-7.311111591901755,14.962612920452496,-30.021383830651693,1.1566375283236499,0.4,keep feature
+interaction,filled_jobs_growth_yoy x unemployment_rate,"filled_jobs_growth_yoy, unemployment_rate",-7.455406238371594,13.683725948358271,-28.374408657972346,0.539945929502741,0.2,reject
+interaction,filled_jobs_growth_yoy x nzd_per_aud,"filled_jobs_growth_yoy, nzd_per_aud",-7.921662863442167,14.444527931093166,-29.867122697348066,0.2932541602997951,0.2,reject
+interaction,unemployment_gap_au_minus_nz x house_price_growth_yoy,"unemployment_gap_au_minus_nz, house_price_growth_yoy",-8.046173298742845,15.468705706321346,-31.340265990494352,0.014896839341492097,0.2,reject
+curvature,nz_interest_3m^2,nz_interest_3m,-8.331286346387959,10.581907857562756,-23.227436526630463,0.7047614245960439,0.4,reject
+interaction,filled_jobs_growth_yoy x participation_rate,"filled_jobs_growth_yoy, participation_rate",-9.732934005557377,12.37232236091931,-27.43279766499995,0.5604345025931174,0.2,reject
+rolling,rolling_5(participation_rate),participation_rate,-10.214006475496252,19.98159164963202,-40.277866964208464,-7.721727226024449e-05,0.2,reject
+interaction,filled_jobs_growth_yoy x lci_wage_growth_yoy,"filled_jobs_growth_yoy, lci_wage_growth_yoy",-10.294485969941016,20.172009469415553,-40.68454333968273,0.39814200037430875,0.4,reject
+interaction,real_gdp_growth_yoy x participation_rate,"real_gdp_growth_yoy, participation_rate",-11.141396641044622,17.402190127955603,-38.091394333925905,0.34636577601475993,0.2,reject
+curvature,real_gdp_growth_yoy^2,real_gdp_growth_yoy,-12.660081314675162,25.974632745617203,-52.13562435739968,3.556227403141934,0.4,reject
+rolling,rolling_3(participation_rate),participation_rate,-13.70496803142633,26.449746333088846,-53.657087085424976,0.0081222734076833,0.6,reject
+drop,drop unemployment_gap_au_minus_nz,unemployment_gap_au_minus_nz,-14.573038252426139,25.557276777898576,-53.24717727671678,-0.35112242920848324,0.0,keep feature
+interaction,real_house_price_growth_yoy x real_gdp_growth_yoy,"real_house_price_growth_yoy, real_gdp_growth_yoy",-14.9042067648948,32.0400248611823,-63.13780963059003,3.830362028248286,0.2,reject
+interaction,house_price_growth_yoy x real_gdp_growth_yoy,"house_price_growth_yoy, real_gdp_growth_yoy",-15.98460429365382,33.54938699829733,-66.47145561229823,2.88793845692312,0.2,reject
+interaction,filled_jobs_growth_yoy x nz_interest_3m,"filled_jobs_growth_yoy, nz_interest_3m",-27.67578690404781,54.65416074279654,-109.93380292775886,0.2886909695826244,0.4,reject
+interaction,filled_jobs_growth_yoy x dwellings_consented_ye,"filled_jobs_growth_yoy, dwellings_consented_ye",-28.60544875202014,56.62421817640668,-114.04885126724643,1.0516942420629878,0.6,reject
+interaction,real_house_price_growth_yoy x filled_jobs_growth_yoy,"real_house_price_growth_yoy, filled_jobs_growth_yoy",-30.428804950423284,60.656617193146715,-121.4865062175115,0.24794807075141706,0.4,reject
+interaction,house_price_growth_yoy x filled_jobs_growth_yoy,"house_price_growth_yoy, filled_jobs_growth_yoy",-35.35741496769337,69.85612625872382,-140.2523629365599,-0.033411523827584486,0.2,reject
+interaction,unemployment_gap_au_minus_nz x filled_jobs_growth_yoy,"unemployment_gap_au_minus_nz, filled_jobs_growth_yoy",-67.21695568834497,134.29730661684167,-269.0953022035933,1.6774544484416447,0.4,reject
+curvature,filled_jobs_growth_yoy^2,filled_jobs_growth_yoy,-237.93952660637615,479.12349189290126,-957.5069007097129,7.349594655839548,0.6,reject

@@ -1,0 +1,214 @@
+{
+  "target": "net_ye",
+  "time": "quarter_end",
+  "entity": null,
+  "winsor": [
+    0.01,
+    0.99
+  ],
+  "features": {
+    "unemployment_rate": {
+      "op": "col",
+      "params": {
+        "name": "unemployment_rate"
+      },
+      "args": []
+    },
+    "unemployment_gap_au_minus_nz": {
+      "op": "col",
+      "params": {
+        "name": "unemployment_gap_au_minus_nz"
+      },
+      "args": []
+    },
+    "participation_rate": {
+      "op": "col",
+      "params": {
+        "name": "participation_rate"
+      },
+      "args": []
+    },
+    "filled_jobs_growth_yoy": {
+      "op": "col",
+      "params": {
+        "name": "filled_jobs_growth_yoy"
+      },
+      "args": []
+    },
+    "real_gdp_growth_yoy": {
+      "op": "col",
+      "params": {
+        "name": "real_gdp_growth_yoy"
+      },
+      "args": []
+    },
+    "cpi_inflation_yoy": {
+      "op": "col",
+      "params": {
+        "name": "cpi_inflation_yoy"
+      },
+      "args": []
+    },
+    "lci_wage_growth_yoy": {
+      "op": "col",
+      "params": {
+        "name": "lci_wage_growth_yoy"
+      },
+      "args": []
+    },
+    "real_hourly_earnings_growth_yoy": {
+      "op": "yeo_johnson",
+      "params": {
+        "lambda": 1.7300145510417868
+      },
+      "args": [
+        {
+          "op": "col",
+          "params": {
+            "name": "real_hourly_earnings_growth_yoy"
+          },
+          "args": []
+        }
+      ]
+    },
+    "house_price_growth_yoy": {
+      "op": "rolling_5",
+      "params": {
+        "window": 5
+      },
+      "args": [
+        {
+          "op": "col",
+          "params": {
+            "name": "house_price_growth_yoy"
+          },
+          "args": []
+        }
+      ]
+    },
+    "real_house_price_growth_yoy": {
+      "op": "col",
+      "params": {
+        "name": "real_house_price_growth_yoy"
+      },
+      "args": []
+    },
+    "nz_interest_3m": {
+      "op": "col",
+      "params": {
+        "name": "nz_interest_3m"
+      },
+      "args": []
+    },
+    "interest_gap_nz_minus_au": {
+      "op": "col",
+      "params": {
+        "name": "interest_gap_nz_minus_au"
+      },
+      "args": []
+    },
+    "nzd_per_aud": {
+      "op": "col",
+      "params": {
+        "name": "nzd_per_aud"
+      },
+      "args": []
+    },
+    "dwellings_consented_ye": {
+      "op": "col",
+      "params": {
+        "name": "dwellings_consented_ye"
+      },
+      "args": []
+    },
+    "covid_closed_share_ye": {
+      "op": "col",
+      "params": {
+        "name": "covid_closed_share_ye"
+      },
+      "args": []
+    },
+    "nzd_per_aud x unemployment_rate": {
+      "op": "product",
+      "params": {
+        "mean": [
+          1.135959595959596,
+          4.796969696969697
+        ],
+        "sd": [
+          0.07823752547001868,
+          0.9315835262708841
+        ],
+        "out_mean": 0.5949417001367325,
+        "out_sd": 1.1017195288238173
+      },
+      "args": [
+        {
+          "op": "col",
+          "params": {
+            "name": "nzd_per_aud"
+          },
+          "args": []
+        },
+        {
+          "op": "col",
+          "params": {
+            "name": "unemployment_rate"
+          },
+          "args": []
+        }
+      ]
+    },
+    "real_hourly_earnings_growth_yoy x unemployment_rate": {
+      "op": "product",
+      "params": {
+        "mean": [
+          1.0787878787878789,
+          4.796969696969697
+        ],
+        "sd": [
+          1.1522633208897624,
+          0.9315835262708841
+        ],
+        "out_mean": 0.005708469795915067,
+        "out_sd": 1.2453905537164272
+      },
+      "args": [
+        {
+          "op": "col",
+          "params": {
+            "name": "real_hourly_earnings_growth_yoy"
+          },
+          "args": []
+        },
+        {
+          "op": "col",
+          "params": {
+            "name": "unemployment_rate"
+          },
+          "args": []
+        }
+      ]
+    },
+    "participation_rate^2": {
+      "op": "quad",
+      "params": {
+        "mean": [
+          69.07272727272728
+        ],
+        "sd": [
+          1.7093272445446146
+        ]
+      },
+      "args": [
+        {
+          "op": "col",
+          "params": {
+            "name": "participation_rate"
+          },
+          "args": []
+        }
+      ]
+    }
+  }
+}

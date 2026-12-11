@@ -1,0 +1,75 @@
+MED check, 2019 average headcount: sum of subdivisions / division file
+   division_file  sum_of_subdivisions  ratio
+A     105890.833           107486.000  1.015
+B       5402.417             5332.083  0.987
+C     239334.167           240107.000  1.003
+D      19305.250            19264.500  0.998
+E     178497.500           178937.750  1.002
+F     113313.750           113769.667  1.004
+G     216377.500           217228.583  1.004
+H     160931.667           162140.417  1.008
+I     100123.417           100344.917  1.002
+J      29424.583            29409.833  0.999
+K      63452.500            63405.250  0.999
+L      35601.667            35603.667  1.000
+M     172706.583           172831.250  1.001
+N     120536.667           121181.667  1.005
+O     142746.250           129669.500  0.908
+P     198990.250           200512.667  1.008
+Q     234831.250           238927.500  1.017
+R      39828.167            39962.083  1.003
+S      76935.500            76969.083  1.000
+
+Provisional MED data from 2026-06
+group panel: 28 groups x 59 quarters (2012Q1-2026Q3); LCI non-missing 100%, GDP 98%
+subdivision panel: 84 subdivisions
+
+2019 exposure by industry group (% of employees):
+group                                label  emp2019  temp_share2019  flow_share2019  migrant_share2019
+  AA3  Fishing, aquaculture & farm support  30033.8            24.6            11.8               27.4
+  GH2        Accommodation & food services 162140.4            24.1            14.2               30.2
+  MN2             Administrative & support 121181.7            19.4             9.1               25.3
+  AA1                          Agriculture  72345.0            16.5             5.7               19.1
+  EE1                         Construction 178937.8             8.8             1.6               12.8
+  GH1                         Retail trade 217228.6             8.8             4.6               13.2
+  CC6             Non-metallic mineral mfg  10213.1             8.4             1.2               13.7
+  CC7                    Metal product mfg  30587.5             8.2             1.0               12.4
+  RS1                    Arts & recreation  39962.1             8.0             4.2               11.4
+  CC1        Food & beverage manufacturing  91274.7             7.9             2.9               13.1
+  LL1         Rental, hiring & real estate  35603.7             7.4             3.2               11.3
+  RS2                       Other services  76969.1             7.0             1.9               10.6
+  MN1 Professional, scientific & technical 172831.2             6.7             2.2               13.1
+  CC9                Furniture & other mfg   8787.1             6.6             1.5               10.7
+  FF1                      Wholesale trade 113769.7             6.2             2.1               10.8
+  JJ1         Information media & telecoms  29409.8             6.0             2.8               12.3
+  CC8  Machinery & transport equipment mfg  38392.9             5.8             1.1               11.3
+  CC5   Petroleum, chemical & plastics mfg  23116.4             5.8             1.6               11.1
+  QQ1      Health care & social assistance 238927.5             5.6             1.7               11.3
+  CC2     Textile & clothing manufacturing   8131.4             5.3             1.2                9.3
+  CC4                             Printing   7030.7             4.8             1.7                8.1
+  II1      Transport, postal & warehousing 100344.9             4.8             1.7                8.3
+  CC3           Wood & paper manufacturing  22573.2             4.3             1.0                7.4
+  DD1      Electricity, gas, water & waste  19264.5             3.6             0.8                7.8
+  PP1                 Education & training 200512.7             3.5             1.9                6.5
+  KK1                Financial & insurance  63405.2             3.1             1.1                8.3
+  AA2                 Forestry and logging   5107.2             2.7             0.5                3.6
+  BB1                               Mining   5332.1             1.4             0.0                3.1
+
+National headcount (000s), Q2 each year:
+         citizen  recent  temp_flow  temp_other   temp  migrant   total
+quarter                                                                
+2012Q2    1607.0    70.0       40.0        67.0  106.0    176.0  1783.0
+2013Q2    1634.0    81.0       42.0        54.0   96.0    177.0  1810.0
+2014Q2    1673.0    85.0       47.0        53.0  100.0    185.0  1859.0
+2015Q2    1707.0    85.0       59.0        60.0  119.0    204.0  1911.0
+2016Q2    1734.0    92.0       71.0        67.0  139.0    230.0  1964.0
+2017Q2    1776.0    98.0       81.0        79.0  159.0    257.0  2033.0
+2018Q2    1808.0   101.0       81.0        93.0  174.0    275.0  2083.0
+2019Q2    1823.0   101.0       83.0       113.0  195.0    296.0  2119.0
+2020Q2    1791.0    99.0       74.0       132.0  205.0    304.0  2094.0
+2021Q2    1872.0    99.0       55.0       134.0  189.0    288.0  2160.0
+2022Q2    1949.0   113.0       38.0       113.0  151.0    264.0  2213.0
+2023Q2    1977.0   184.0       47.0        88.0  135.0    319.0  2296.0
+2024Q2    1911.0   200.0       46.0       127.0  173.0    374.0  2285.0
+2025Q2    1860.0   202.0       51.0       127.0  179.0    381.0  2241.0
+2026Q2    1840.0   206.0       59.0       134.0  194.0    400.0  2240.0

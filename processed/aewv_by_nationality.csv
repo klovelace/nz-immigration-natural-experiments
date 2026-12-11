@@ -1,0 +1,1313 @@
+nationality,stage,location,applicants,suppressed
+Afghanistan,submitted,total,397.0,False
+Afghanistan,submitted,offshore,382.0,False
+Afghanistan,approved,total,188.0,False
+Afghanistan,approved,offshore,177.0,False
+Afghanistan,decided,total,395.0,False
+Afghanistan,decided,offshore,381.0,False
+Afghanistan,arrived,total,131.0,False
+Afghanistan,arrived,offshore,129.0,False
+Albania,submitted,total,32.0,False
+Albania,submitted,offshore,19.0,False
+Albania,approved,total,30.0,False
+Albania,approved,offshore,18.0,False
+Albania,decided,total,32.0,False
+Albania,decided,offshore,19.0,False
+Albania,arrived,total,23.0,False
+Albania,arrived,offshore,16.0,False
+Algeria,submitted,total,13.0,False
+Algeria,submitted,offshore,6.0,False
+Algeria,approved,total,13.0,False
+Algeria,approved,offshore,6.0,False
+Algeria,decided,total,13.0,False
+Algeria,decided,offshore,6.0,False
+Algeria,arrived,total,9.0,False
+Algeria,arrived,offshore,6.0,False
+American Samoa,submitted,total,,True
+American Samoa,submitted,offshore,,True
+American Samoa,approved,total,,True
+American Samoa,approved,offshore,,True
+American Samoa,decided,total,,True
+American Samoa,decided,offshore,,True
+American Samoa,arrived,total,,True
+American Samoa,arrived,offshore,,True
+Andorra,submitted,total,,True
+Andorra,submitted,offshore,,True
+Andorra,approved,total,,True
+Andorra,approved,offshore,,True
+Andorra,decided,total,,True
+Andorra,decided,offshore,,True
+Andorra,arrived,total,,True
+Andorra,arrived,offshore,,True
+Angola,submitted,total,,True
+Angola,submitted,offshore,,True
+Angola,approved,total,,True
+Angola,approved,offshore,,True
+Angola,decided,total,,True
+Angola,decided,offshore,,True
+Angola,arrived,total,,True
+Angola,arrived,offshore,,True
+Antigua & Barbuda,submitted,total,,True
+Antigua & Barbuda,submitted,offshore,,True
+Antigua & Barbuda,approved,total,,True
+Antigua & Barbuda,approved,offshore,,True
+Antigua & Barbuda,decided,total,,True
+Antigua & Barbuda,decided,offshore,,True
+Antigua & Barbuda,arrived,total,,True
+Antigua & Barbuda,arrived,offshore,,True
+Argentina,submitted,total,2217.0,False
+Argentina,submitted,offshore,552.0,False
+Argentina,approved,total,2092.0,False
+Argentina,approved,offshore,525.0,False
+Argentina,decided,total,2192.0,False
+Argentina,decided,offshore,547.0,False
+Argentina,arrived,total,1251.0,False
+Argentina,arrived,offshore,464.0,False
+Armenia,submitted,total,,True
+Armenia,submitted,offshore,,True
+Armenia,approved,total,,True
+Armenia,approved,offshore,0.0,False
+Armenia,decided,total,,True
+Armenia,decided,offshore,,True
+Armenia,arrived,total,0.0,False
+Armenia,arrived,offshore,0.0,False
+Austria,submitted,total,63.0,False
+Austria,submitted,offshore,37.0,False
+Austria,approved,total,61.0,False
+Austria,approved,offshore,37.0,False
+Austria,decided,total,63.0,False
+Austria,decided,offshore,37.0,False
+Austria,arrived,total,37.0,False
+Austria,arrived,offshore,30.0,False
+Azerbaijan,submitted,total,12.0,False
+Azerbaijan,submitted,offshore,8.0,False
+Azerbaijan,approved,total,12.0,False
+Azerbaijan,approved,offshore,8.0,False
+Azerbaijan,decided,total,12.0,False
+Azerbaijan,decided,offshore,8.0,False
+Azerbaijan,arrived,total,9.0,False
+Azerbaijan,arrived,offshore,8.0,False
+Bahamas,submitted,total,,True
+Bahamas,submitted,offshore,,True
+Bahamas,approved,total,,True
+Bahamas,approved,offshore,,True
+Bahamas,decided,total,,True
+Bahamas,decided,offshore,,True
+Bahamas,arrived,total,,True
+Bahamas,arrived,offshore,,True
+Bahrain,submitted,total,,True
+Bahrain,submitted,offshore,,True
+Bahrain,approved,total,,True
+Bahrain,approved,offshore,,True
+Bahrain,decided,total,,True
+Bahrain,decided,offshore,,True
+Bahrain,arrived,total,,True
+Bahrain,arrived,offshore,,True
+Bangladesh,submitted,total,2672.0,False
+Bangladesh,submitted,offshore,1713.0,False
+Bangladesh,approved,total,2282.0,False
+Bangladesh,approved,offshore,1417.0,False
+Bangladesh,decided,total,2640.0,False
+Bangladesh,decided,offshore,1700.0,False
+Bangladesh,arrived,total,1523.0,False
+Bangladesh,arrived,offshore,1228.0,False
+Belarus,submitted,total,13.0,False
+Belarus,submitted,offshore,10.0,False
+Belarus,approved,total,13.0,False
+Belarus,approved,offshore,10.0,False
+Belarus,decided,total,13.0,False
+Belarus,decided,offshore,10.0,False
+Belarus,arrived,total,9.0,False
+Belarus,arrived,offshore,8.0,False
+Belgium,submitted,total,190.0,False
+Belgium,submitted,offshore,99.0,False
+Belgium,approved,total,180.0,False
+Belgium,approved,offshore,95.0,False
+Belgium,decided,total,189.0,False
+Belgium,decided,offshore,98.0,False
+Belgium,arrived,total,138.0,False
+Belgium,arrived,offshore,81.0,False
+Belize,submitted,total,,True
+Belize,submitted,offshore,,True
+Belize,approved,total,,True
+Belize,approved,offshore,,True
+Belize,decided,total,,True
+Belize,decided,offshore,,True
+Belize,arrived,total,,True
+Belize,arrived,offshore,,True
+Bhutan,submitted,total,32.0,False
+Bhutan,submitted,offshore,19.0,False
+Bhutan,approved,total,32.0,False
+Bhutan,approved,offshore,19.0,False
+Bhutan,decided,total,32.0,False
+Bhutan,decided,offshore,19.0,False
+Bhutan,arrived,total,21.0,False
+Bhutan,arrived,offshore,19.0,False
+Bolivia,submitted,total,16.0,False
+Bolivia,submitted,offshore,,True
+Bolivia,approved,total,16.0,False
+Bolivia,approved,offshore,,True
+Bolivia,decided,total,16.0,False
+Bolivia,decided,offshore,,True
+Bolivia,arrived,total,7.0,False
+Bolivia,arrived,offshore,,True
+Bosnia & Herzegovina,submitted,total,,True
+Bosnia & Herzegovina,submitted,offshore,,True
+Bosnia & Herzegovina,approved,total,,True
+Bosnia & Herzegovina,approved,offshore,,True
+Bosnia & Herzegovina,decided,total,,True
+Bosnia & Herzegovina,decided,offshore,,True
+Bosnia & Herzegovina,arrived,total,,True
+Bosnia & Herzegovina,arrived,offshore,,True
+Botswana,submitted,total,24.0,False
+Botswana,submitted,offshore,21.0,False
+Botswana,approved,total,23.0,False
+Botswana,approved,offshore,21.0,False
+Botswana,decided,total,24.0,False
+Botswana,decided,offshore,21.0,False
+Botswana,arrived,total,22.0,False
+Botswana,arrived,offshore,20.0,False
+Brazil,submitted,total,2790.0,False
+Brazil,submitted,offshore,770.0,False
+Brazil,approved,total,2593.0,False
+Brazil,approved,offshore,708.0,False
+Brazil,decided,total,2762.0,False
+Brazil,decided,offshore,765.0,False
+Brazil,arrived,total,1278.0,False
+Brazil,arrived,offshore,634.0,False
+British Indian Ocean Territory,submitted,total,14.0,False
+British Indian Ocean Territory,submitted,offshore,8.0,False
+British Indian Ocean Territory,approved,total,14.0,False
+British Indian Ocean Territory,approved,offshore,8.0,False
+British Indian Ocean Territory,decided,total,14.0,False
+British Indian Ocean Territory,decided,offshore,8.0,False
+British Indian Ocean Territory,arrived,total,,True
+British Indian Ocean Territory,arrived,offshore,,True
+Brunei Darussalam,submitted,total,7.0,False
+Brunei Darussalam,submitted,offshore,,True
+Brunei Darussalam,approved,total,7.0,False
+Brunei Darussalam,approved,offshore,,True
+Brunei Darussalam,decided,total,7.0,False
+Brunei Darussalam,decided,offshore,,True
+Brunei Darussalam,arrived,total,6.0,False
+Brunei Darussalam,arrived,offshore,,True
+Bulgaria,submitted,total,17.0,False
+Bulgaria,submitted,offshore,11.0,False
+Bulgaria,approved,total,15.0,False
+Bulgaria,approved,offshore,11.0,False
+Bulgaria,decided,total,16.0,False
+Bulgaria,decided,offshore,11.0,False
+Bulgaria,arrived,total,13.0,False
+Bulgaria,arrived,offshore,10.0,False
+Cambodia,submitted,total,1954.0,False
+Cambodia,submitted,offshore,1407.0,False
+Cambodia,approved,total,1631.0,False
+Cambodia,approved,offshore,1148.0,False
+Cambodia,decided,total,1941.0,False
+Cambodia,decided,offshore,1403.0,False
+Cambodia,arrived,total,1207.0,False
+Cambodia,arrived,offshore,1066.0,False
+Cameroon,submitted,total,22.0,False
+Cameroon,submitted,offshore,19.0,False
+Cameroon,approved,total,16.0,False
+Cameroon,approved,offshore,13.0,False
+Cameroon,decided,total,22.0,False
+Cameroon,decided,offshore,19.0,False
+Cameroon,arrived,total,13.0,False
+Cameroon,arrived,offshore,12.0,False
+Canada,submitted,total,1050.0,False
+Canada,submitted,offshore,574.0,False
+Canada,approved,total,992.0,False
+Canada,approved,offshore,543.0,False
+Canada,decided,total,1030.0,False
+Canada,decided,offshore,566.0,False
+Canada,arrived,total,768.0,False
+Canada,arrived,offshore,479.0,False
+Chile,submitted,total,1987.0,False
+Chile,submitted,offshore,501.0,False
+Chile,approved,total,1871.0,False
+Chile,approved,offshore,473.0,False
+Chile,decided,total,1970.0,False
+Chile,decided,offshore,499.0,False
+Chile,arrived,total,1046.0,False
+Chile,arrived,offshore,417.0,False
+China,submitted,total,29139.0,False
+China,submitted,offshore,18142.0,False
+China,approved,total,26933.0,False
+China,approved,offshore,16656.0,False
+China,decided,total,28978.0,False
+China,decided,offshore,18044.0,False
+China,arrived,total,20679.0,False
+China,arrived,offshore,15423.0,False
+Colombia,submitted,total,617.0,False
+Colombia,submitted,offshore,230.0,False
+Colombia,approved,total,582.0,False
+Colombia,approved,offshore,221.0,False
+Colombia,decided,total,614.0,False
+Colombia,decided,offshore,230.0,False
+Colombia,arrived,total,351.0,False
+Colombia,arrived,offshore,208.0,False
+Congo,submitted,total,7.0,False
+Congo,submitted,offshore,,True
+Congo,approved,total,6.0,False
+Congo,approved,offshore,,True
+Congo,decided,total,7.0,False
+Congo,decided,offshore,,True
+Congo,arrived,total,,True
+Congo,arrived,offshore,,True
+Costa Rica,submitted,total,12.0,False
+Costa Rica,submitted,offshore,9.0,False
+Costa Rica,approved,total,11.0,False
+Costa Rica,approved,offshore,8.0,False
+Costa Rica,decided,total,12.0,False
+Costa Rica,decided,offshore,9.0,False
+Costa Rica,arrived,total,7.0,False
+Costa Rica,arrived,offshore,7.0,False
+Croatia,submitted,total,39.0,False
+Croatia,submitted,offshore,18.0,False
+Croatia,approved,total,35.0,False
+Croatia,approved,offshore,16.0,False
+Croatia,decided,total,37.0,False
+Croatia,decided,offshore,18.0,False
+Croatia,arrived,total,23.0,False
+Croatia,arrived,offshore,14.0,False
+Cuba,submitted,total,,True
+Cuba,submitted,offshore,,True
+Cuba,approved,total,,True
+Cuba,approved,offshore,,True
+Cuba,decided,total,,True
+Cuba,decided,offshore,,True
+Cuba,arrived,total,,True
+Cuba,arrived,offshore,,True
+Cyprus,submitted,total,,True
+Cyprus,submitted,offshore,,True
+Cyprus,approved,total,,True
+Cyprus,approved,offshore,,True
+Cyprus,decided,total,,True
+Cyprus,decided,offshore,,True
+Cyprus,arrived,total,,True
+Cyprus,arrived,offshore,,True
+Czech Republic,submitted,total,378.0,False
+Czech Republic,submitted,offshore,126.0,False
+Czech Republic,approved,total,347.0,False
+Czech Republic,approved,offshore,115.0,False
+Czech Republic,decided,total,371.0,False
+Czech Republic,decided,offshore,125.0,False
+Czech Republic,arrived,total,246.0,False
+Czech Republic,arrived,offshore,106.0,False
+Democratic Republic of Congo,submitted,total,21.0,False
+Democratic Republic of Congo,submitted,offshore,17.0,False
+Democratic Republic of Congo,approved,total,20.0,False
+Democratic Republic of Congo,approved,offshore,16.0,False
+Democratic Republic of Congo,decided,total,21.0,False
+Democratic Republic of Congo,decided,offshore,17.0,False
+Democratic Republic of Congo,arrived,total,13.0,False
+Democratic Republic of Congo,arrived,offshore,13.0,False
+Denmark,submitted,total,87.0,False
+Denmark,submitted,offshore,53.0,False
+Denmark,approved,total,79.0,False
+Denmark,approved,offshore,48.0,False
+Denmark,decided,total,86.0,False
+Denmark,decided,offshore,52.0,False
+Denmark,arrived,total,56.0,False
+Denmark,arrived,offshore,41.0,False
+Dominica,submitted,total,,True
+Dominica,submitted,offshore,,True
+Dominica,approved,total,,True
+Dominica,approved,offshore,,True
+Dominica,decided,total,,True
+Dominica,decided,offshore,,True
+Dominica,arrived,total,0.0,False
+Dominica,arrived,offshore,0.0,False
+Dominican Republic,submitted,total,,True
+Dominican Republic,submitted,offshore,,True
+Dominican Republic,approved,total,,True
+Dominican Republic,approved,offshore,,True
+Dominican Republic,decided,total,,True
+Dominican Republic,decided,offshore,,True
+Dominican Republic,arrived,total,,True
+Dominican Republic,arrived,offshore,,True
+Ecuador,submitted,total,44.0,False
+Ecuador,submitted,offshore,16.0,False
+Ecuador,approved,total,41.0,False
+Ecuador,approved,offshore,15.0,False
+Ecuador,decided,total,43.0,False
+Ecuador,decided,offshore,16.0,False
+Ecuador,arrived,total,21.0,False
+Ecuador,arrived,offshore,11.0,False
+Egypt,submitted,total,242.0,False
+Egypt,submitted,offshore,171.0,False
+Egypt,approved,total,211.0,False
+Egypt,approved,offshore,145.0,False
+Egypt,decided,total,238.0,False
+Egypt,decided,offshore,168.0,False
+Egypt,arrived,total,144.0,False
+Egypt,arrived,offshore,123.0,False
+El Salvador,submitted,total,6.0,False
+El Salvador,submitted,offshore,,True
+El Salvador,approved,total,6.0,False
+El Salvador,approved,offshore,,True
+El Salvador,decided,total,6.0,False
+El Salvador,decided,offshore,,True
+El Salvador,arrived,total,,True
+El Salvador,arrived,offshore,,True
+Eritrea,submitted,total,,True
+Eritrea,submitted,offshore,,True
+Eritrea,approved,total,,True
+Eritrea,approved,offshore,,True
+Eritrea,decided,total,,True
+Eritrea,decided,offshore,,True
+Eritrea,arrived,total,0.0,False
+Eritrea,arrived,offshore,0.0,False
+Estonia,submitted,total,61.0,False
+Estonia,submitted,offshore,19.0,False
+Estonia,approved,total,55.0,False
+Estonia,approved,offshore,19.0,False
+Estonia,decided,total,60.0,False
+Estonia,decided,offshore,19.0,False
+Estonia,arrived,total,29.0,False
+Estonia,arrived,offshore,17.0,False
+Ethiopia,submitted,total,12.0,False
+Ethiopia,submitted,offshore,11.0,False
+Ethiopia,approved,total,9.0,False
+Ethiopia,approved,offshore,8.0,False
+Ethiopia,decided,total,12.0,False
+Ethiopia,decided,offshore,11.0,False
+Ethiopia,arrived,total,7.0,False
+Ethiopia,arrived,offshore,7.0,False
+Fiji,submitted,total,13240.0,False
+Fiji,submitted,offshore,7413.0,False
+Fiji,approved,total,11868.0,False
+Fiji,approved,offshore,6657.0,False
+Fiji,decided,total,13112.0,False
+Fiji,decided,offshore,7379.0,False
+Fiji,arrived,total,8827.0,False
+Fiji,arrived,offshore,6184.0,False
+Finland,submitted,total,86.0,False
+Finland,submitted,offshore,36.0,False
+Finland,approved,total,79.0,False
+Finland,approved,offshore,32.0,False
+Finland,decided,total,86.0,False
+Finland,decided,offshore,36.0,False
+Finland,arrived,total,56.0,False
+Finland,arrived,offshore,30.0,False
+France,submitted,total,1145.0,False
+France,submitted,offshore,394.0,False
+France,approved,total,1060.0,False
+France,approved,offshore,367.0,False
+France,decided,total,1121.0,False
+France,decided,offshore,391.0,False
+France,arrived,total,744.0,False
+France,arrived,offshore,301.0,False
+French Polynesia,submitted,total,,True
+French Polynesia,submitted,offshore,,True
+French Polynesia,approved,total,,True
+French Polynesia,approved,offshore,,True
+French Polynesia,decided,total,,True
+French Polynesia,decided,offshore,,True
+French Polynesia,arrived,total,,True
+French Polynesia,arrived,offshore,0.0,False
+Georgia,submitted,total,7.0,False
+Georgia,submitted,offshore,6.0,False
+Georgia,approved,total,,True
+Georgia,approved,offshore,,True
+Georgia,decided,total,7.0,False
+Georgia,decided,offshore,6.0,False
+Georgia,arrived,total,,True
+Georgia,arrived,offshore,,True
+Germany,submitted,total,844.0,False
+Germany,submitted,offshore,352.0,False
+Germany,approved,total,796.0,False
+Germany,approved,offshore,336.0,False
+Germany,decided,total,833.0,False
+Germany,decided,offshore,350.0,False
+Germany,arrived,total,517.0,False
+Germany,arrived,offshore,295.0,False
+Ghana,submitted,total,170.0,False
+Ghana,submitted,offshore,99.0,False
+Ghana,approved,total,158.0,False
+Ghana,approved,offshore,92.0,False
+Ghana,decided,total,167.0,False
+Ghana,decided,offshore,98.0,False
+Ghana,arrived,total,92.0,False
+Ghana,arrived,offshore,80.0,False
+Great Britain,submitted,total,7253.0,False
+Great Britain,submitted,offshore,4472.0,False
+Great Britain,approved,total,6917.0,False
+Great Britain,approved,offshore,4293.0,False
+Great Britain,decided,total,7175.0,False
+Great Britain,decided,offshore,4437.0,False
+Great Britain,arrived,total,5353.0,False
+Great Britain,arrived,offshore,3898.0,False
+Greece,submitted,total,27.0,False
+Greece,submitted,offshore,25.0,False
+Greece,approved,total,27.0,False
+Greece,approved,offshore,25.0,False
+Greece,decided,total,27.0,False
+Greece,decided,offshore,25.0,False
+Greece,arrived,total,21.0,False
+Greece,arrived,offshore,20.0,False
+Guatemala,submitted,total,,True
+Guatemala,submitted,offshore,,True
+Guatemala,approved,total,,True
+Guatemala,approved,offshore,,True
+Guatemala,decided,total,,True
+Guatemala,decided,offshore,,True
+Guatemala,arrived,total,,True
+Guatemala,arrived,offshore,,True
+Haiti,submitted,total,,True
+Haiti,submitted,offshore,,True
+Haiti,approved,total,,True
+Haiti,approved,offshore,,True
+Haiti,decided,total,,True
+Haiti,decided,offshore,,True
+Haiti,arrived,total,,True
+Haiti,arrived,offshore,,True
+Honduras,submitted,total,,True
+Honduras,submitted,offshore,,True
+Honduras,approved,total,,True
+Honduras,approved,offshore,0.0,False
+Honduras,decided,total,,True
+Honduras,decided,offshore,,True
+Honduras,arrived,total,0.0,False
+Honduras,arrived,offshore,0.0,False
+Hong Kong,submitted,total,196.0,False
+Hong Kong,submitted,offshore,84.0,False
+Hong Kong,approved,total,185.0,False
+Hong Kong,approved,offshore,78.0,False
+Hong Kong,decided,total,193.0,False
+Hong Kong,decided,offshore,82.0,False
+Hong Kong,arrived,total,123.0,False
+Hong Kong,arrived,offshore,64.0,False
+Hungary,submitted,total,173.0,False
+Hungary,submitted,offshore,76.0,False
+Hungary,approved,total,168.0,False
+Hungary,approved,offshore,74.0,False
+Hungary,decided,total,173.0,False
+Hungary,decided,offshore,76.0,False
+Hungary,arrived,total,93.0,False
+Hungary,arrived,offshore,62.0,False
+Iceland,submitted,total,16.0,False
+Iceland,submitted,offshore,11.0,False
+Iceland,approved,total,15.0,False
+Iceland,approved,offshore,11.0,False
+Iceland,decided,total,16.0,False
+Iceland,decided,offshore,11.0,False
+Iceland,arrived,total,11.0,False
+Iceland,arrived,offshore,9.0,False
+India,submitted,total,60549.0,False
+India,submitted,offshore,34033.0,False
+India,approved,total,53252.0,False
+India,approved,offshore,28864.0,False
+India,decided,total,59684.0,False
+India,decided,offshore,33651.0,False
+India,arrived,total,33902.0,False
+India,arrived,offshore,26578.0,False
+Indonesia,submitted,total,1162.0,False
+Indonesia,submitted,offshore,644.0,False
+Indonesia,approved,total,1058.0,False
+Indonesia,approved,offshore,579.0,False
+Indonesia,decided,total,1139.0,False
+Indonesia,decided,offshore,627.0,False
+Indonesia,arrived,total,766.0,False
+Indonesia,arrived,offshore,517.0,False
+Iran,submitted,total,367.0,False
+Iran,submitted,offshore,281.0,False
+Iran,approved,total,314.0,False
+Iran,approved,offshore,235.0,False
+Iran,decided,total,362.0,False
+Iran,decided,offshore,278.0,False
+Iran,arrived,total,228.0,False
+Iran,arrived,offshore,206.0,False
+Iraq,submitted,total,77.0,False
+Iraq,submitted,offshore,71.0,False
+Iraq,approved,total,43.0,False
+Iraq,approved,offshore,37.0,False
+Iraq,decided,total,77.0,False
+Iraq,decided,offshore,71.0,False
+Iraq,arrived,total,35.0,False
+Iraq,arrived,offshore,32.0,False
+Ireland,submitted,total,1533.0,False
+Ireland,submitted,offshore,670.0,False
+Ireland,approved,total,1446.0,False
+Ireland,approved,offshore,631.0,False
+Ireland,decided,total,1510.0,False
+Ireland,decided,offshore,662.0,False
+Ireland,arrived,total,1088.0,False
+Ireland,arrived,offshore,559.0,False
+Israel,submitted,total,124.0,False
+Israel,submitted,offshore,89.0,False
+Israel,approved,total,116.0,False
+Israel,approved,offshore,85.0,False
+Israel,decided,total,121.0,False
+Israel,decided,offshore,88.0,False
+Israel,arrived,total,85.0,False
+Israel,arrived,offshore,74.0,False
+Italy,submitted,total,841.0,False
+Italy,submitted,offshore,299.0,False
+Italy,approved,total,776.0,False
+Italy,approved,offshore,273.0,False
+Italy,decided,total,831.0,False
+Italy,decided,offshore,295.0,False
+Italy,arrived,total,521.0,False
+Italy,arrived,offshore,244.0,False
+Jamaica,submitted,total,10.0,False
+Jamaica,submitted,offshore,7.0,False
+Jamaica,approved,total,9.0,False
+Jamaica,approved,offshore,7.0,False
+Jamaica,decided,total,10.0,False
+Jamaica,decided,offshore,7.0,False
+Jamaica,arrived,total,,True
+Jamaica,arrived,offshore,,True
+Japan,submitted,total,1116.0,False
+Japan,submitted,offshore,385.0,False
+Japan,approved,total,1033.0,False
+Japan,approved,offshore,356.0,False
+Japan,decided,total,1101.0,False
+Japan,decided,offshore,381.0,False
+Japan,arrived,total,763.0,False
+Japan,arrived,offshore,317.0,False
+Jordan,submitted,total,427.0,False
+Jordan,submitted,offshore,308.0,False
+Jordan,approved,total,370.0,False
+Jordan,approved,offshore,263.0,False
+Jordan,decided,total,424.0,False
+Jordan,decided,offshore,305.0,False
+Jordan,arrived,total,263.0,False
+Jordan,arrived,offshore,240.0,False
+Kazakhstan,submitted,total,36.0,False
+Kazakhstan,submitted,offshore,19.0,False
+Kazakhstan,approved,total,33.0,False
+Kazakhstan,approved,offshore,16.0,False
+Kazakhstan,decided,total,36.0,False
+Kazakhstan,decided,offshore,19.0,False
+Kazakhstan,arrived,total,18.0,False
+Kazakhstan,arrived,offshore,15.0,False
+Kenya,submitted,total,193.0,False
+Kenya,submitted,offshore,121.0,False
+Kenya,approved,total,183.0,False
+Kenya,approved,offshore,116.0,False
+Kenya,decided,total,192.0,False
+Kenya,decided,offshore,120.0,False
+Kenya,arrived,total,132.0,False
+Kenya,arrived,offshore,108.0,False
+Kiribati,submitted,total,65.0,False
+Kiribati,submitted,offshore,39.0,False
+Kiribati,approved,total,61.0,False
+Kiribati,approved,offshore,37.0,False
+Kiribati,decided,total,65.0,False
+Kiribati,decided,offshore,39.0,False
+Kiribati,arrived,total,39.0,False
+Kiribati,arrived,offshore,35.0,False
+Kosovo - Republic of,submitted,total,,True
+Kosovo - Republic of,submitted,offshore,,True
+Kosovo - Republic of,approved,total,,True
+Kosovo - Republic of,approved,offshore,,True
+Kosovo - Republic of,decided,total,,True
+Kosovo - Republic of,decided,offshore,,True
+Kosovo - Republic of,arrived,total,,True
+Kosovo - Republic of,arrived,offshore,,True
+Kuwait,submitted,total,,True
+Kuwait,submitted,offshore,0.0,False
+Kuwait,approved,total,0.0,False
+Kuwait,approved,offshore,0.0,False
+Kuwait,decided,total,,True
+Kuwait,decided,offshore,0.0,False
+Kuwait,arrived,total,0.0,False
+Kuwait,arrived,offshore,0.0,False
+Kyrgyzstan,submitted,total,23.0,False
+Kyrgyzstan,submitted,offshore,16.0,False
+Kyrgyzstan,approved,total,20.0,False
+Kyrgyzstan,approved,offshore,14.0,False
+Kyrgyzstan,decided,total,23.0,False
+Kyrgyzstan,decided,offshore,16.0,False
+Kyrgyzstan,arrived,total,16.0,False
+Kyrgyzstan,arrived,offshore,13.0,False
+Laos,submitted,total,67.0,False
+Laos,submitted,offshore,32.0,False
+Laos,approved,total,62.0,False
+Laos,approved,offshore,29.0,False
+Laos,decided,total,66.0,False
+Laos,decided,offshore,32.0,False
+Laos,arrived,total,41.0,False
+Laos,arrived,offshore,27.0,False
+Latvia,submitted,total,64.0,False
+Latvia,submitted,offshore,19.0,False
+Latvia,approved,total,62.0,False
+Latvia,approved,offshore,19.0,False
+Latvia,decided,total,64.0,False
+Latvia,decided,offshore,19.0,False
+Latvia,arrived,total,46.0,False
+Latvia,arrived,offshore,17.0,False
+Lebanon,submitted,total,56.0,False
+Lebanon,submitted,offshore,42.0,False
+Lebanon,approved,total,45.0,False
+Lebanon,approved,offshore,32.0,False
+Lebanon,decided,total,56.0,False
+Lebanon,decided,offshore,42.0,False
+Lebanon,arrived,total,32.0,False
+Lebanon,arrived,offshore,28.0,False
+Lesotho,submitted,total,11.0,False
+Lesotho,submitted,offshore,8.0,False
+Lesotho,approved,total,10.0,False
+Lesotho,approved,offshore,8.0,False
+Lesotho,decided,total,11.0,False
+Lesotho,decided,offshore,8.0,False
+Lesotho,arrived,total,10.0,False
+Lesotho,arrived,offshore,8.0,False
+Liberia,submitted,total,9.0,False
+Liberia,submitted,offshore,,True
+Liberia,approved,total,9.0,False
+Liberia,approved,offshore,,True
+Liberia,decided,total,9.0,False
+Liberia,decided,offshore,,True
+Liberia,arrived,total,,True
+Liberia,arrived,offshore,,True
+Libya,submitted,total,,True
+Libya,submitted,offshore,,True
+Libya,approved,total,,True
+Libya,approved,offshore,,True
+Libya,decided,total,,True
+Libya,decided,offshore,,True
+Libya,arrived,total,,True
+Libya,arrived,offshore,,True
+Lithuania,submitted,total,44.0,False
+Lithuania,submitted,offshore,16.0,False
+Lithuania,approved,total,38.0,False
+Lithuania,approved,offshore,13.0,False
+Lithuania,decided,total,43.0,False
+Lithuania,decided,offshore,16.0,False
+Lithuania,arrived,total,25.0,False
+Lithuania,arrived,offshore,10.0,False
+Luxembourg,submitted,total,,True
+Luxembourg,submitted,offshore,0.0,False
+Luxembourg,approved,total,,True
+Luxembourg,approved,offshore,0.0,False
+Luxembourg,decided,total,,True
+Luxembourg,decided,offshore,0.0,False
+Luxembourg,arrived,total,0.0,False
+Luxembourg,arrived,offshore,0.0,False
+Macau,submitted,total,12.0,False
+Macau,submitted,offshore,,True
+Macau,approved,total,10.0,False
+Macau,approved,offshore,,True
+Macau,decided,total,11.0,False
+Macau,decided,offshore,,True
+Macau,arrived,total,6.0,False
+Macau,arrived,offshore,,True
+Macedonia,submitted,total,62.0,False
+Macedonia,submitted,offshore,37.0,False
+Macedonia,approved,total,62.0,False
+Macedonia,approved,offshore,37.0,False
+Macedonia,decided,total,62.0,False
+Macedonia,decided,offshore,37.0,False
+Macedonia,arrived,total,42.0,False
+Macedonia,arrived,offshore,34.0,False
+Malawi,submitted,total,19.0,False
+Malawi,submitted,offshore,13.0,False
+Malawi,approved,total,16.0,False
+Malawi,approved,offshore,10.0,False
+Malawi,decided,total,19.0,False
+Malawi,decided,offshore,13.0,False
+Malawi,arrived,total,10.0,False
+Malawi,arrived,offshore,9.0,False
+Malaysia,submitted,total,2201.0,False
+Malaysia,submitted,offshore,841.0,False
+Malaysia,approved,total,2064.0,False
+Malaysia,approved,offshore,787.0,False
+Malaysia,decided,total,2174.0,False
+Malaysia,decided,offshore,832.0,False
+Malaysia,arrived,total,1379.0,False
+Malaysia,arrived,offshore,710.0,False
+Maldives,submitted,total,6.0,False
+Maldives,submitted,offshore,,True
+Maldives,approved,total,6.0,False
+Maldives,approved,offshore,,True
+Maldives,decided,total,6.0,False
+Maldives,decided,offshore,,True
+Maldives,arrived,total,6.0,False
+Maldives,arrived,offshore,,True
+Malta,submitted,total,,True
+Malta,submitted,offshore,,True
+Malta,approved,total,,True
+Malta,approved,offshore,,True
+Malta,decided,total,,True
+Malta,decided,offshore,,True
+Malta,arrived,total,,True
+Malta,arrived,offshore,,True
+Mauritius,submitted,total,58.0,False
+Mauritius,submitted,offshore,31.0,False
+Mauritius,approved,total,51.0,False
+Mauritius,approved,offshore,28.0,False
+Mauritius,decided,total,58.0,False
+Mauritius,decided,offshore,31.0,False
+Mauritius,arrived,total,34.0,False
+Mauritius,arrived,offshore,24.0,False
+Mexico,submitted,total,379.0,False
+Mexico,submitted,offshore,129.0,False
+Mexico,approved,total,358.0,False
+Mexico,approved,offshore,120.0,False
+Mexico,decided,total,376.0,False
+Mexico,decided,offshore,126.0,False
+Mexico,arrived,total,212.0,False
+Mexico,arrived,offshore,105.0,False
+Moldova,submitted,total,6.0,False
+Moldova,submitted,offshore,,True
+Moldova,approved,total,6.0,False
+Moldova,approved,offshore,,True
+Moldova,decided,total,6.0,False
+Moldova,decided,offshore,,True
+Moldova,arrived,total,,True
+Moldova,arrived,offshore,,True
+Mongolia,submitted,total,69.0,False
+Mongolia,submitted,offshore,56.0,False
+Mongolia,approved,total,64.0,False
+Mongolia,approved,offshore,53.0,False
+Mongolia,decided,total,69.0,False
+Mongolia,decided,offshore,56.0,False
+Mongolia,arrived,total,51.0,False
+Mongolia,arrived,offshore,47.0,False
+Morocco,submitted,total,46.0,False
+Morocco,submitted,offshore,30.0,False
+Morocco,approved,total,42.0,False
+Morocco,approved,offshore,29.0,False
+Morocco,decided,total,46.0,False
+Morocco,decided,offshore,30.0,False
+Morocco,arrived,total,31.0,False
+Morocco,arrived,offshore,24.0,False
+Mozambique,submitted,total,,True
+Mozambique,submitted,offshore,,True
+Mozambique,approved,total,,True
+Mozambique,approved,offshore,,True
+Mozambique,decided,total,,True
+Mozambique,decided,offshore,,True
+Mozambique,arrived,total,,True
+Mozambique,arrived,offshore,,True
+Myanmar,submitted,total,184.0,False
+Myanmar,submitted,offshore,141.0,False
+Myanmar,approved,total,172.0,False
+Myanmar,approved,offshore,131.0,False
+Myanmar,decided,total,181.0,False
+Myanmar,decided,offshore,139.0,False
+Myanmar,arrived,total,115.0,False
+Myanmar,arrived,offshore,102.0,False
+Namibia,submitted,total,32.0,False
+Namibia,submitted,offshore,21.0,False
+Namibia,approved,total,31.0,False
+Namibia,approved,offshore,21.0,False
+Namibia,decided,total,31.0,False
+Namibia,decided,offshore,21.0,False
+Namibia,arrived,total,24.0,False
+Namibia,arrived,offshore,21.0,False
+Nepal,submitted,total,3866.0,False
+Nepal,submitted,offshore,1500.0,False
+Nepal,approved,total,3524.0,False
+Nepal,approved,offshore,1307.0,False
+Nepal,decided,total,3812.0,False
+Nepal,decided,offshore,1471.0,False
+Nepal,arrived,total,1893.0,False
+Nepal,arrived,offshore,1199.0,False
+Netherlands,submitted,total,455.0,False
+Netherlands,submitted,offshore,260.0,False
+Netherlands,approved,total,437.0,False
+Netherlands,approved,offshore,253.0,False
+Netherlands,decided,total,453.0,False
+Netherlands,decided,offshore,258.0,False
+Netherlands,arrived,total,315.0,False
+Netherlands,arrived,offshore,218.0,False
+New Caledonia,submitted,total,,True
+New Caledonia,submitted,offshore,,True
+New Caledonia,approved,total,,True
+New Caledonia,approved,offshore,,True
+New Caledonia,decided,total,,True
+New Caledonia,decided,offshore,,True
+New Caledonia,arrived,total,0.0,False
+New Caledonia,arrived,offshore,0.0,False
+Nicaragua,submitted,total,,True
+Nicaragua,submitted,offshore,,True
+Nicaragua,approved,total,,True
+Nicaragua,approved,offshore,,True
+Nicaragua,decided,total,,True
+Nicaragua,decided,offshore,,True
+Nicaragua,arrived,total,,True
+Nicaragua,arrived,offshore,,True
+Nigeria,submitted,total,329.0,False
+Nigeria,submitted,offshore,228.0,False
+Nigeria,approved,total,304.0,False
+Nigeria,approved,offshore,207.0,False
+Nigeria,decided,total,325.0,False
+Nigeria,decided,offshore,225.0,False
+Nigeria,arrived,total,194.0,False
+Nigeria,arrived,offshore,179.0,False
+North Korea,submitted,total,,True
+North Korea,submitted,offshore,0.0,False
+North Korea,approved,total,,True
+North Korea,approved,offshore,0.0,False
+North Korea,decided,total,,True
+North Korea,decided,offshore,0.0,False
+North Korea,arrived,total,,True
+North Korea,arrived,offshore,0.0,False
+Norway,submitted,total,37.0,False
+Norway,submitted,offshore,28.0,False
+Norway,approved,total,36.0,False
+Norway,approved,offshore,27.0,False
+Norway,decided,total,37.0,False
+Norway,decided,offshore,28.0,False
+Norway,arrived,total,32.0,False
+Norway,arrived,offshore,27.0,False
+Not Record,submitted,total,,True
+Not Record,submitted,offshore,0.0,False
+Not Record,approved,total,,True
+Not Record,approved,offshore,0.0,False
+Not Record,decided,total,,True
+Not Record,decided,offshore,0.0,False
+Not Record,arrived,total,,True
+Not Record,arrived,offshore,0.0,False
+Oman,submitted,total,,True
+Oman,submitted,offshore,,True
+Oman,approved,total,,True
+Oman,approved,offshore,,True
+Oman,decided,total,,True
+Oman,decided,offshore,,True
+Oman,arrived,total,,True
+Oman,arrived,offshore,,True
+Pakistan,submitted,total,1667.0,False
+Pakistan,submitted,offshore,1296.0,False
+Pakistan,approved,total,1349.0,False
+Pakistan,approved,offshore,1043.0,False
+Pakistan,decided,total,1615.0,False
+Pakistan,decided,offshore,1256.0,False
+Pakistan,arrived,total,1034.0,False
+Pakistan,arrived,offshore,940.0,False
+Palestine,submitted,total,23.0,False
+Palestine,submitted,offshore,17.0,False
+Palestine,approved,total,16.0,False
+Palestine,approved,offshore,10.0,False
+Palestine,decided,total,23.0,False
+Palestine,decided,offshore,17.0,False
+Palestine,arrived,total,10.0,False
+Palestine,arrived,offshore,9.0,False
+Panama,submitted,total,,True
+Panama,submitted,offshore,0.0,False
+Panama,approved,total,,True
+Panama,approved,offshore,0.0,False
+Panama,decided,total,,True
+Panama,decided,offshore,0.0,False
+Panama,arrived,total,,True
+Panama,arrived,offshore,0.0,False
+Papua New Guinea,submitted,total,124.0,False
+Papua New Guinea,submitted,offshore,82.0,False
+Papua New Guinea,approved,total,113.0,False
+Papua New Guinea,approved,offshore,76.0,False
+Papua New Guinea,decided,total,120.0,False
+Papua New Guinea,decided,offshore,81.0,False
+Papua New Guinea,arrived,total,79.0,False
+Papua New Guinea,arrived,offshore,67.0,False
+Paraguay,submitted,total,9.0,False
+Paraguay,submitted,offshore,,True
+Paraguay,approved,total,9.0,False
+Paraguay,approved,offshore,,True
+Paraguay,decided,total,9.0,False
+Paraguay,decided,offshore,,True
+Paraguay,arrived,total,7.0,False
+Paraguay,arrived,offshore,,True
+Peru,submitted,total,204.0,False
+Peru,submitted,offshore,59.0,False
+Peru,approved,total,191.0,False
+Peru,approved,offshore,53.0,False
+Peru,decided,total,202.0,False
+Peru,decided,offshore,58.0,False
+Peru,arrived,total,110.0,False
+Peru,arrived,offshore,45.0,False
+Philippines,submitted,total,52245.0,False
+Philippines,submitted,offshore,25234.0,False
+Philippines,approved,total,49518.0,False
+Philippines,approved,offshore,24047.0,False
+Philippines,decided,total,51787.0,False
+Philippines,decided,offshore,25045.0,False
+Philippines,arrived,total,30443.0,False
+Philippines,arrived,offshore,20846.0,False
+Poland,submitted,total,149.0,False
+Poland,submitted,offshore,74.0,False
+Poland,approved,total,139.0,False
+Poland,approved,offshore,69.0,False
+Poland,decided,total,148.0,False
+Poland,decided,offshore,74.0,False
+Poland,arrived,total,103.0,False
+Poland,arrived,offshore,62.0,False
+Portugal,submitted,total,107.0,False
+Portugal,submitted,offshore,64.0,False
+Portugal,approved,total,104.0,False
+Portugal,approved,offshore,62.0,False
+Portugal,decided,total,107.0,False
+Portugal,decided,offshore,64.0,False
+Portugal,arrived,total,72.0,False
+Portugal,arrived,offshore,54.0,False
+Romania,submitted,total,46.0,False
+Romania,submitted,offshore,36.0,False
+Romania,approved,total,44.0,False
+Romania,approved,offshore,34.0,False
+Romania,decided,total,45.0,False
+Romania,decided,offshore,35.0,False
+Romania,arrived,total,38.0,False
+Romania,arrived,offshore,32.0,False
+Russia,submitted,total,498.0,False
+Russia,submitted,offshore,280.0,False
+Russia,approved,total,475.0,False
+Russia,approved,offshore,270.0,False
+Russia,decided,total,494.0,False
+Russia,decided,offshore,277.0,False
+Russia,arrived,total,308.0,False
+Russia,arrived,offshore,244.0,False
+Rwanda,submitted,total,,True
+Rwanda,submitted,offshore,0.0,False
+Rwanda,approved,total,,True
+Rwanda,approved,offshore,0.0,False
+Rwanda,decided,total,,True
+Rwanda,decided,offshore,0.0,False
+Rwanda,arrived,total,0.0,False
+Rwanda,arrived,offshore,0.0,False
+Samoa,submitted,total,1853.0,False
+Samoa,submitted,offshore,1107.0,False
+Samoa,approved,total,1672.0,False
+Samoa,approved,offshore,1015.0,False
+Samoa,decided,total,1835.0,False
+Samoa,decided,offshore,1105.0,False
+Samoa,arrived,total,1277.0,False
+Samoa,arrived,offshore,929.0,False
+Saudi Arabia,submitted,total,,True
+Saudi Arabia,submitted,offshore,,True
+Saudi Arabia,approved,total,,True
+Saudi Arabia,approved,offshore,,True
+Saudi Arabia,decided,total,,True
+Saudi Arabia,decided,offshore,,True
+Saudi Arabia,arrived,total,,True
+Saudi Arabia,arrived,offshore,,True
+Serbia,submitted,total,66.0,False
+Serbia,submitted,offshore,36.0,False
+Serbia,approved,total,63.0,False
+Serbia,approved,offshore,35.0,False
+Serbia,decided,total,66.0,False
+Serbia,decided,offshore,36.0,False
+Serbia,arrived,total,38.0,False
+Serbia,arrived,offshore,29.0,False
+Seychelles,submitted,total,,True
+Seychelles,submitted,offshore,,True
+Seychelles,approved,total,0.0,False
+Seychelles,approved,offshore,0.0,False
+Seychelles,decided,total,,True
+Seychelles,decided,offshore,,True
+Seychelles,arrived,total,0.0,False
+Seychelles,arrived,offshore,0.0,False
+Singapore,submitted,total,344.0,False
+Singapore,submitted,offshore,210.0,False
+Singapore,approved,total,328.0,False
+Singapore,approved,offshore,202.0,False
+Singapore,decided,total,339.0,False
+Singapore,decided,offshore,209.0,False
+Singapore,arrived,total,242.0,False
+Singapore,arrived,offshore,173.0,False
+Slovakia,submitted,total,70.0,False
+Slovakia,submitted,offshore,33.0,False
+Slovakia,approved,total,65.0,False
+Slovakia,approved,offshore,32.0,False
+Slovakia,decided,total,69.0,False
+Slovakia,decided,offshore,32.0,False
+Slovakia,arrived,total,48.0,False
+Slovakia,arrived,offshore,31.0,False
+Slovenia,submitted,total,38.0,False
+Slovenia,submitted,offshore,15.0,False
+Slovenia,approved,total,35.0,False
+Slovenia,approved,offshore,15.0,False
+Slovenia,decided,total,37.0,False
+Slovenia,decided,offshore,15.0,False
+Slovenia,arrived,total,22.0,False
+Slovenia,arrived,offshore,13.0,False
+Solomon Islands,submitted,total,202.0,False
+Solomon Islands,submitted,offshore,175.0,False
+Solomon Islands,approved,total,193.0,False
+Solomon Islands,approved,offshore,170.0,False
+Solomon Islands,decided,total,198.0,False
+Solomon Islands,decided,offshore,175.0,False
+Solomon Islands,arrived,total,164.0,False
+Solomon Islands,arrived,offshore,154.0,False
+Somalia,submitted,total,,True
+Somalia,submitted,offshore,,True
+Somalia,approved,total,,True
+Somalia,approved,offshore,,True
+Somalia,decided,total,,True
+Somalia,decided,offshore,,True
+Somalia,arrived,total,0.0,False
+Somalia,arrived,offshore,0.0,False
+South Africa,submitted,total,8524.0,False
+South Africa,submitted,offshore,5466.0,False
+South Africa,approved,total,8205.0,False
+South Africa,approved,offshore,5323.0,False
+South Africa,decided,total,8480.0,False
+South Africa,decided,offshore,5449.0,False
+South Africa,arrived,total,5637.0,False
+South Africa,arrived,offshore,4965.0,False
+South Korea,submitted,total,1271.0,False
+South Korea,submitted,offshore,417.0,False
+South Korea,approved,total,1189.0,False
+South Korea,approved,offshore,400.0,False
+South Korea,decided,total,1256.0,False
+South Korea,decided,offshore,413.0,False
+South Korea,arrived,total,791.0,False
+South Korea,arrived,offshore,345.0,False
+Spain,submitted,total,305.0,False
+Spain,submitted,offshore,141.0,False
+Spain,approved,total,282.0,False
+Spain,approved,offshore,132.0,False
+Spain,decided,total,292.0,False
+Spain,decided,offshore,137.0,False
+Spain,arrived,total,200.0,False
+Spain,arrived,offshore,112.0,False
+Sri Lanka,submitted,total,6732.0,False
+Sri Lanka,submitted,offshore,4305.0,False
+Sri Lanka,approved,total,6234.0,False
+Sri Lanka,approved,offshore,3954.0,False
+Sri Lanka,decided,total,6676.0,False
+Sri Lanka,decided,offshore,4279.0,False
+Sri Lanka,arrived,total,4410.0,False
+Sri Lanka,arrived,offshore,3739.0,False
+St Kitts - Nevis,submitted,total,,True
+St Kitts - Nevis,submitted,offshore,0.0,False
+St Kitts - Nevis,approved,total,,True
+St Kitts - Nevis,approved,offshore,0.0,False
+St Kitts - Nevis,decided,total,,True
+St Kitts - Nevis,decided,offshore,0.0,False
+St Kitts - Nevis,arrived,total,,True
+St Kitts - Nevis,arrived,offshore,0.0,False
+Stateless,submitted,total,,True
+Stateless,submitted,offshore,,True
+Stateless,approved,total,0.0,False
+Stateless,approved,offshore,0.0,False
+Stateless,decided,total,,True
+Stateless,decided,offshore,,True
+Stateless,arrived,total,0.0,False
+Stateless,arrived,offshore,0.0,False
+Sudan,submitted,total,20.0,False
+Sudan,submitted,offshore,16.0,False
+Sudan,approved,total,14.0,False
+Sudan,approved,offshore,11.0,False
+Sudan,decided,total,19.0,False
+Sudan,decided,offshore,15.0,False
+Sudan,arrived,total,13.0,False
+Sudan,arrived,offshore,11.0,False
+Swaziland,submitted,total,10.0,False
+Swaziland,submitted,offshore,,True
+Swaziland,approved,total,8.0,False
+Swaziland,approved,offshore,,True
+Swaziland,decided,total,10.0,False
+Swaziland,decided,offshore,,True
+Swaziland,arrived,total,6.0,False
+Swaziland,arrived,offshore,,True
+Sweden,submitted,total,166.0,False
+Sweden,submitted,offshore,110.0,False
+Sweden,approved,total,161.0,False
+Sweden,approved,offshore,108.0,False
+Sweden,decided,total,165.0,False
+Sweden,decided,offshore,110.0,False
+Sweden,arrived,total,124.0,False
+Sweden,arrived,offshore,92.0,False
+Switzerland,submitted,total,132.0,False
+Switzerland,submitted,offshore,90.0,False
+Switzerland,approved,total,121.0,False
+Switzerland,approved,offshore,83.0,False
+Switzerland,decided,total,130.0,False
+Switzerland,decided,offshore,88.0,False
+Switzerland,arrived,total,90.0,False
+Switzerland,arrived,offshore,75.0,False
+Syria,submitted,total,36.0,False
+Syria,submitted,offshore,33.0,False
+Syria,approved,total,22.0,False
+Syria,approved,offshore,20.0,False
+Syria,decided,total,36.0,False
+Syria,decided,offshore,33.0,False
+Syria,arrived,total,11.0,False
+Syria,arrived,offshore,11.0,False
+Taiwan,submitted,total,452.0,False
+Taiwan,submitted,offshore,144.0,False
+Taiwan,approved,total,430.0,False
+Taiwan,approved,offshore,136.0,False
+Taiwan,decided,total,446.0,False
+Taiwan,decided,offshore,144.0,False
+Taiwan,arrived,total,312.0,False
+Taiwan,arrived,offshore,126.0,False
+Tajikistan,submitted,total,,True
+Tajikistan,submitted,offshore,,True
+Tajikistan,approved,total,,True
+Tajikistan,approved,offshore,,True
+Tajikistan,decided,total,,True
+Tajikistan,decided,offshore,,True
+Tajikistan,arrived,total,,True
+Tajikistan,arrived,offshore,,True
+Tanzania,submitted,total,7.0,False
+Tanzania,submitted,offshore,,True
+Tanzania,approved,total,7.0,False
+Tanzania,approved,offshore,,True
+Tanzania,decided,total,7.0,False
+Tanzania,decided,offshore,,True
+Tanzania,arrived,total,,True
+Tanzania,arrived,offshore,,True
+Thailand,submitted,total,2946.0,False
+Thailand,submitted,offshore,1688.0,False
+Thailand,approved,total,2658.0,False
+Thailand,approved,offshore,1501.0,False
+Thailand,decided,total,2900.0,False
+Thailand,decided,offshore,1656.0,False
+Thailand,arrived,total,1936.0,False
+Thailand,arrived,offshore,1402.0,False
+Timor Leste,submitted,total,45.0,False
+Timor Leste,submitted,offshore,44.0,False
+Timor Leste,approved,total,41.0,False
+Timor Leste,approved,offshore,40.0,False
+Timor Leste,decided,total,44.0,False
+Timor Leste,decided,offshore,43.0,False
+Timor Leste,arrived,total,39.0,False
+Timor Leste,arrived,offshore,39.0,False
+Tonga,submitted,total,1568.0,False
+Tonga,submitted,offshore,761.0,False
+Tonga,approved,total,1338.0,False
+Tonga,approved,offshore,657.0,False
+Tonga,decided,total,1556.0,False
+Tonga,decided,offshore,759.0,False
+Tonga,arrived,total,907.0,False
+Tonga,arrived,offshore,571.0,False
+Trinidad and Tobago,submitted,total,12.0,False
+Trinidad and Tobago,submitted,offshore,9.0,False
+Trinidad and Tobago,approved,total,11.0,False
+Trinidad and Tobago,approved,offshore,8.0,False
+Trinidad and Tobago,decided,total,12.0,False
+Trinidad and Tobago,decided,offshore,9.0,False
+Trinidad and Tobago,arrived,total,8.0,False
+Trinidad and Tobago,arrived,offshore,7.0,False
+Tunisia,submitted,total,13.0,False
+Tunisia,submitted,offshore,13.0,False
+Tunisia,approved,total,13.0,False
+Tunisia,approved,offshore,13.0,False
+Tunisia,decided,total,13.0,False
+Tunisia,decided,offshore,13.0,False
+Tunisia,arrived,total,13.0,False
+Tunisia,arrived,offshore,13.0,False
+Turkey,submitted,total,431.0,False
+Turkey,submitted,offshore,225.0,False
+Turkey,approved,total,396.0,False
+Turkey,approved,offshore,205.0,False
+Turkey,decided,total,429.0,False
+Turkey,decided,offshore,224.0,False
+Turkey,arrived,total,281.0,False
+Turkey,arrived,offshore,191.0,False
+Turkmenistan,submitted,total,,True
+Turkmenistan,submitted,offshore,0.0,False
+Turkmenistan,approved,total,,True
+Turkmenistan,approved,offshore,0.0,False
+Turkmenistan,decided,total,,True
+Turkmenistan,decided,offshore,0.0,False
+Turkmenistan,arrived,total,0.0,False
+Turkmenistan,arrived,offshore,0.0,False
+Tuvalu,submitted,total,72.0,False
+Tuvalu,submitted,offshore,26.0,False
+Tuvalu,approved,total,60.0,False
+Tuvalu,approved,offshore,24.0,False
+Tuvalu,decided,total,69.0,False
+Tuvalu,decided,offshore,26.0,False
+Tuvalu,arrived,total,32.0,False
+Tuvalu,arrived,offshore,23.0,False
+Uganda,submitted,total,53.0,False
+Uganda,submitted,offshore,39.0,False
+Uganda,approved,total,46.0,False
+Uganda,approved,offshore,34.0,False
+Uganda,decided,total,52.0,False
+Uganda,decided,offshore,38.0,False
+Uganda,arrived,total,38.0,False
+Uganda,arrived,offshore,33.0,False
+Ukraine,submitted,total,52.0,False
+Ukraine,submitted,offshore,36.0,False
+Ukraine,approved,total,45.0,False
+Ukraine,approved,offshore,31.0,False
+Ukraine,decided,total,51.0,False
+Ukraine,decided,offshore,35.0,False
+Ukraine,arrived,total,35.0,False
+Ukraine,arrived,offshore,29.0,False
+United States of America,submitted,total,2333.0,False
+United States of America,submitted,offshore,1518.0,False
+United States of America,approved,total,2208.0,False
+United States of America,approved,offshore,1453.0,False
+United States of America,decided,total,2309.0,False
+United States of America,decided,offshore,1508.0,False
+United States of America,arrived,total,1663.0,False
+United States of America,arrived,offshore,1258.0,False
+Uruguay,submitted,total,494.0,False
+Uruguay,submitted,offshore,123.0,False
+Uruguay,approved,total,455.0,False
+Uruguay,approved,offshore,113.0,False
+Uruguay,decided,total,492.0,False
+Uruguay,decided,offshore,123.0,False
+Uruguay,arrived,total,280.0,False
+Uruguay,arrived,offshore,103.0,False
+Uzbekistan,submitted,total,54.0,False
+Uzbekistan,submitted,offshore,40.0,False
+Uzbekistan,approved,total,47.0,False
+Uzbekistan,approved,offshore,36.0,False
+Uzbekistan,decided,total,54.0,False
+Uzbekistan,decided,offshore,40.0,False
+Uzbekistan,arrived,total,42.0,False
+Uzbekistan,arrived,offshore,35.0,False
+Vanuatu,submitted,total,63.0,False
+Vanuatu,submitted,offshore,46.0,False
+Vanuatu,approved,total,51.0,False
+Vanuatu,approved,offshore,38.0,False
+Vanuatu,decided,total,61.0,False
+Vanuatu,decided,offshore,46.0,False
+Vanuatu,arrived,total,44.0,False
+Vanuatu,arrived,offshore,36.0,False
+Venezuela,submitted,total,51.0,False
+Venezuela,submitted,offshore,35.0,False
+Venezuela,approved,total,47.0,False
+Venezuela,approved,offshore,31.0,False
+Venezuela,decided,total,50.0,False
+Venezuela,decided,offshore,34.0,False
+Venezuela,arrived,total,35.0,False
+Venezuela,arrived,offshore,27.0,False
+Vietnam,submitted,total,8324.0,False
+Vietnam,submitted,offshore,5937.0,False
+Vietnam,approved,total,7049.0,False
+Vietnam,approved,offshore,4958.0,False
+Vietnam,decided,total,8245.0,False
+Vietnam,decided,offshore,5886.0,False
+Vietnam,arrived,total,5500.0,False
+Vietnam,arrived,offshore,4600.0,False
+"Virgin Islands, British",submitted,total,,True
+"Virgin Islands, British",submitted,offshore,,True
+"Virgin Islands, British",approved,total,,True
+"Virgin Islands, British",approved,offshore,,True
+"Virgin Islands, British",decided,total,,True
+"Virgin Islands, British",decided,offshore,,True
+"Virgin Islands, British",arrived,total,,True
+"Virgin Islands, British",arrived,offshore,,True
+Yemen,submitted,total,,True
+Yemen,submitted,offshore,0.0,False
+Yemen,approved,total,,True
+Yemen,approved,offshore,0.0,False
+Yemen,decided,total,,True
+Yemen,decided,offshore,0.0,False
+Yemen,arrived,total,0.0,False
+Yemen,arrived,offshore,0.0,False
+Zambia,submitted,total,48.0,False
+Zambia,submitted,offshore,30.0,False
+Zambia,approved,total,44.0,False
+Zambia,approved,offshore,29.0,False
+Zambia,decided,total,48.0,False
+Zambia,decided,offshore,30.0,False
+Zambia,arrived,total,29.0,False
+Zambia,arrived,offshore,24.0,False
+Zimbabwe,submitted,total,1286.0,False
+Zimbabwe,submitted,offshore,995.0,False
+Zimbabwe,approved,total,1204.0,False
+Zimbabwe,approved,offshore,927.0,False
+Zimbabwe,decided,total,1272.0,False
+Zimbabwe,decided,offshore,983.0,False
+Zimbabwe,arrived,total,915.0,False
+Zimbabwe,arrived,offshore,840.0,False
