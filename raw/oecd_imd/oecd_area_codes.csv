@@ -1,0 +1,507 @@
+code,name
+AUS,Australia
+AUT,Austria
+BEL,Belgium
+CAN,Canada
+CHL,Chile
+COL,Colombia
+CRI,Costa Rica
+CZE,Czechia
+DNK,Denmark
+EST,Estonia
+FIN,Finland
+FRA,France
+DEU,Germany
+GRC,Greece
+HUN,Hungary
+ISL,Iceland
+IRL,Ireland
+ISR,Israel
+ITA,Italy
+JPN,Japan
+KOR,Korea
+LVA,Latvia
+LTU,Lithuania
+LUX,Luxembourg
+MEX,Mexico
+NLD,Netherlands
+NZL,New Zealand
+NOR,Norway
+POL,Poland
+PRT,Portugal
+SVK,Slovak Republic
+SVN,Slovenia
+ESP,Spain
+SWE,Sweden
+CHE,Switzerland
+TUR,Türkiye
+GBR,United Kingdom
+USA,United States
+G4E,Major four European countries
+E4M,Major four euro area countries
+G7,G7
+G20,G20
+G20XEU,G20 excl. European Union
+G20OECD,G20 OECD countries
+G20XOECD,G20 non-OECD economies
+G20_A,G20 advanced economies
+G20_E,G20 emerging economies
+EA,Euro area
+EA00,Euro area (evolving composition)
+EA11,Euro area (11 countries)
+EA12,Euro area (12 countries)
+EA13,Euro area (13 countries)
+EA15,Euro area (15 countries)
+EA16,Euro area (16 countries)
+EA17,Euro area (17 countries)
+EA18,Euro area (18 countries)
+EA19,Euro area (19 countries)
+EA20,Euro area (20 countries)
+EA_X,Euro area unspecified
+EA00_X,Euro area (evolving composition) unspecified
+EU,European Union
+EU00,European Union (evolving composition)
+EU15,European Union (15 countries)
+EU25,European Union (25 countries)
+EU25_REP,European Union (25 countries) average country
+EU27,European Union (27 countries)
+EU28,European Union (28 countries)
+EU27_2020,European Union (27 countries from 01/02/2020)
+EU28XEU15,European Union 28 excluding European Union 15 countries
+EU_X,European Union unspecified
+EU00_X,European Union (evolving composition) unspecified
+EUOECD,European Union countries in OECD
+EU13OECD,European Union (13 countries) in OECD
+EU14OECD,European Union (14 countries) in OECD
+EU19OECD,European Union (19 countries) in OECD
+EU20OECD,European Union (20 countries) in OECD
+EU21OECD,European Union (21 countries) in OECD
+EU22OECD,European Union (22 countries) in OECD
+EU22OECD_2020,European Union (22 countries) in OECD (from 01/02/2020)
+EU23OECD,European Union (23 countries) in OECD
+OECD,OECD
+OECD00,OECD (evolving composition)
+OECD26,OECD (26 countries)
+OECD30,OECD (30 countries)
+OECD31,OECD (31 countries)
+OECD34,OECD (34 countries)
+OECD35,OECD (35 countries)
+OECD36,OECD (36 countries)
+OECD37,OECD (37 countries)
+OECD38,OECD (38 countries)
+OECDXEA,OECD excluding the euro area
+OECDXUSAJPNEA17,"OECD countries except USA, JPN and euro area"
+OECDA,OECD America
+OECDS,OECD Asia
+OECDSO,OECD Asia Oceania
+OECDE,OECD Europe
+OECDXG7,OECD smaller countries
+OECD_X,OECD unspecified
+OECD00_X,OECD (evolving composition) unspecified
+OECD_REP,OECD average country
+WXOECD,Non-OECD economies
+WXOECDXCHN,Non-OECD economies excluding China
+AXOECD,Non-OECD America
+A2XOECD,Non-OECD Northern America
+A5XOECD,Non-OECD Central America and Caribbean
+A7XOECD,Non-OECD South America
+AXOECD_O,Other non-OECD America
+SXOECD,Non-OECD Asia
+S3_OXOECD,Non-OECD other Western Asia / Near and Middle East countries
+S_OXOECD,Non-OECD other Asia
+EXOECD,Non-OECD Europe
+OXOECD,Non-OECD Oceania
+AFG,Afghanistan
+ALA,Åland
+ALB,Albania
+DZA,Algeria
+ASM,American Samoa
+AGO,Angola
+AND,Andorra
+ATA,Antarctica
+AIA,Anguilla
+ATG,Antigua and Barbuda
+ARG,Argentina
+ARM,Armenia
+ABW,Aruba
+AZE,Azerbaijan
+BHS,Bahamas
+BHR,Bahrain
+GGY,Bailiwick of Guernsey
+BGD,Bangladesh
+BRB,Barbados
+BLR,Belarus
+BLZ,Belize
+BEN,Benin
+BMU,Bermuda
+BTN,Bhutan
+BOL,Bolivia
+BES,"Bonaire, Saba, Saint Eustatius"
+BIH,Bosnia and Herzegovina
+BWA,Botswana
+BVT,Bouvet Island
+BRA,Brazil
+IOT,British Indian Ocean Territory
+VGB,British Virgin Islands
+BRN,Brunei Darussalam
+BGR,Bulgaria
+BFA,Burkina Faso
+BDI,Burundi
+CPV,Cabo Verde
+KHM,Cambodia
+CMR,Cameroon
+CYM,Cayman Islands
+CAF,Central African Republic
+TCD,Chad
+CHN,China (People’s Republic of)
+CXR,Christmas Island
+CPT,Clipperton Island
+COM,Comoros
+CCK,Cocos (Keeling) Islands
+COG,Congo
+COK,Cook Islands
+CIV,Côte d’Ivoire
+HRV,Croatia
+CUB,Cuba
+CUW,Curaçao
+CYP,Cyprus
+PRK,Democratic People’s Republic of Korea
+COD,Democratic Republic of the Congo
+DJI,Djibouti
+DMA,Dominica
+DOM,Dominican Republic
+ECU,Ecuador
+EGY,Egypt
+SLV,El Salvador
+GNQ,Equatorial Guinea
+ERI,Eritrea
+SWZ,Eswatini
+ETH,Ethiopia
+FLK,Falkland Islands (Malvinas)
+FRO,Faroe Islands
+FJI,Fiji
+GUF,French Guiana
+PYF,French Polynesia
+ATF,French Southern and Antarctic Lands
+GAB,Gabon
+GMB,Gambia
+GEO,Georgia
+GHA,Ghana
+GIB,Gibraltar
+GRL,Greenland
+GRD,Grenada
+GLP,Guadeloupe
+GUM,Guam
+GTM,Guatemala
+GIN,Guinea
+GNB,Guinea-Bissau
+GUY,Guyana
+HTI,Haiti
+HMD,Heard Island and McDonald Islands
+VAT,Holy See
+HND,Honduras
+HKG,Hong Kong (China)
+IND,India
+IDN,Indonesia
+IRN,Iran
+IRQ,Iraq
+IMN,Isle of Man
+JAM,Jamaica
+JEY,Jersey
+JOR,Jordan
+KAZ,Kazakhstan
+KEN,Kenya
+KIR,Kiribati
+XKV,Kosovo
+KWT,Kuwait
+KGZ,Kyrgyzstan
+LAO,Lao People’s Democratic Republic
+LBN,Lebanon
+LSO,Lesotho
+LBR,Liberia
+LBY,Libya
+LIE,Liechtenstein
+MAC,Macau (China)
+MDG,Madagascar
+MWI,Malawi
+MYS,Malaysia
+MDV,Maldives
+MLI,Mali
+MLT,Malta
+MHL,Marshall Islands
+MTQ,Martinique
+MRT,Mauritania
+MUS,Mauritius
+MYT,Mayotte
+FSM,Micronesia
+MDA,Moldova
+MCO,Monaco
+MNG,Mongolia
+MNE,Montenegro
+MSR,Montserrat
+MAR,Morocco
+MOZ,Mozambique
+MMR,Myanmar
+NAM,Namibia
+NRU,Nauru
+NPL,Nepal
+NCL,New Caledonia
+NIC,Nicaragua
+NER,Niger
+NGA,Nigeria
+NIU,Niue
+NFK,Norfolk Island
+MKD,North Macedonia
+MNP,Northern Mariana Islands
+OMN,Oman
+PAK,Pakistan
+PLW,Palau
+PSE,Palestinian Authority or West Bank and Gaza Strip
+PAN,Panama
+PNG,Papua New Guinea
+PRY,Paraguay
+PER,Peru
+PHL,Philippines
+PCN,Pitcairn
+PRI,Puerto Rico
+QAT,Qatar
+REU,Réunion
+ROU,Romania
+RUS,Russia
+RWA,Rwanda
+BLM,Saint Barthélemy
+SHN,Saint Helena
+KNA,Saint Kitts and Nevis
+MAF,Saint Martin
+LCA,Saint Lucia
+SPM,Saint Pierre and Miquelon
+VCT,Saint Vincent and the Grenadines
+WSM,Samoa
+SMR,San Marino
+STP,Sao Tome and Principe
+SAU,Saudi Arabia
+SEN,Senegal
+SRB,Serbia
+SYC,Seychelles
+SLE,Sierra Leone
+SGP,Singapore
+SXM,Sint Maarten
+SLB,Solomon Islands
+SOM,Somalia
+ZAF,South Africa
+SGS,South Georgia and the South Sandwich Islands
+SSD,South Sudan
+LKA,Sri Lanka
+SDN,Sudan
+SUR,Suriname
+SJM,Svalbard and Jan Mayen
+SYR,Syrian Arab Republic
+TWN,Chinese Taipei
+TJK,Tajikistan
+TZA,Tanzania
+THA,Thailand
+TLS,Timor-Leste
+TGO,Togo
+TKL,Tokelau
+TON,Tonga
+TTO,Trinidad and Tobago
+TUN,Tunisia
+TKM,Turkmenistan
+TCA,Turks and Caicos Islands
+TUV,Tuvalu
+UGA,Uganda
+UKR,Ukraine
+ARE,United Arab Emirates
+UMI,United States Minor Outlying Islands
+VIR,United States Virgin Islands
+URY,Uruguay
+UZB,Uzbekistan
+VUT,Vanuatu
+VEN,Venezuela
+VNM,Viet Nam
+WLF,Wallis and Futuna
+ESH,Western Sahara
+YEM,Yemen
+ZMB,Zambia
+ZWE,Zimbabwe
+WXEU15,Extra-European Union (15 countries)
+WXEU25,Extra-European Union (25 countries)
+WXEU27,Extra-European Union (27 countries)
+WXEU28,Extra-European Union (28 countries)
+WXEU27_2020,Extra-European Union (27 countries from 01/02/2020)
+YAR_F,Former Arab Republic of Yemen
+BEL_LUX,Belgo-Luxembourg Economic Union
+CSK_F,Former Czechoslovakia
+DDR_F,Former Democratic Republic of Germany
+VDR_F,Former Democratic Republic of Viet Nam
+YMD_F,Former Democratic Yemen
+ETH_F,Former Ethiopia
+DEU_F,Former Federal Republic of Germany
+ANT_F,Former Netherlands Antilles
+ANT_F_ABW,Former Netherlands Antilles and Aruba
+PCI_F,Former Pacific Islands (Trust Territory)
+PCZ_F,Former Panama Canal Zone
+RNY_F,Former Rhodesia Nyas
+SCG_F,Former Serbia and Montenegro
+TZA_F,Former Tanganyika
+SUN_F,Former USSR
+YUG_F,Former Yugoslavia
+SFRY_X,States ex-Yugoslavia unspecified
+ACP,ACP
+AES,Advanced economies
+APEC,APEC
+ASEAN,ASEAN
+CEEC,CEEC
+CIS,CIS
+DAE,Dynamic Asian economies
+EMES,Emerging market economies
+EEA,EEA
+GULF,Gulf Arabian countries
+DAE_IND_IDN,Main industrialised Asia
+A5M,Major five Asia economies
+MERCOSUR,MERCOSUR
+NAFTA,NAFTA
+OPEC,OPEC
+OIL_O,Other major oil producers
+OIL_SAU_O,Other oil producers
+SAARC,SAARC
+SDR,SDR
+EAC,East African Community
+DAC,DAC countries
+DACEU,DAC EU countries
+WXDAC,Non-DAC countries
+ODA,ODA recipient countries
+ODAA,ODA recipient countries - America
+ODAF,ODA recipient countries - Africa
+ODAE,ODA recipient countries - Europe
+ODAO,ODA recipient countries - Oceania
+ODAS,ODA recipients countries - Asia
+LDC,Least developed countries
+LLDC,Land locked developing countries
+SIDS,Small island developing states
+DPGC,Developing countries
+DPGC_X,Developing countries unspecified
+DPDC,Developed countries
+MADCT,More advanced developed countries and territories
+MADCT_X,More advanced developed countries and territories unspecified
+HICS,High income countries
+UMIC,Upper-middle income countries
+LMIC,Lower-middle income countries
+OLIC,Other low income countries
+INC_X,Countries unallocated by income
+HICSWB,High income countries (World Bank)
+UMICWB,Upper-middle income countries (World Bank)
+LMICWB,Lower-middle income countries (World Bank)
+OLICWB,Low income countries (World Bank)
+INCWB_X,Countries not classified by the World Bank
+HIPC,Heavily-indebted poor countries
+FSCAC,Fragile states and Conflict-affected countries
+WBA,World aviation bunkers
+WBM,World maritime bunkers
+WB,World maritime and aviation bunkers
+FZ,Free zones
+FZ_D,Divided zones
+HIGH_SEAS,High seas
+IEA,IEA Total
+IEAA,IEA Americas
+IEAOS,IEA Asia Oceania
+IEAXMEX,IEA Total (excl. Mexico)
+IEAE,IEA Europe
+IEA_ACC,IEA and Accession/Association countries
+ANNEX1,Annex I of the United Nations Framework Convention on Climate Change Parties
+WXANNEX1,"Non-Annex I of the United Nations Framework Convention on Climate 
+Change Parties"
+ANNEX2,Annex II of the United Nations Framework Convention on Climate Change Parties
+ANNEX2A2,Annex II of the United Nations Framework Convention on Climate Change North America Parties
+ANNEX2E,Annex II of the United Nations Framework Convention on Climate Change Europe Parties
+ANNEX2OS,Annex II of the United Nations Framework Convention on Climate Change Asia Oceania Parties
+IPAC,International Programme for Action on Climate Parties
+OECD_KEY_PART,OECD Key Partners
+AU,African Union
+INDUS,Indus Basin
+MKNG,Mekong Delta
+A,America
+A2,Northern America
+A2_X,Northern America unspecified
+A3,Central America
+A2_A3_X,Northern and Central America unspecified
+A3_X,Central America unspecified
+A4,Caribbean
+A4_X,Caribbean unspecified
+A5,Central America and the Caribbean
+A5_X,Central America and the Caribbean unspecified
+A5_A7,South and Central America
+A7,South America
+A7_X,South America unspecified
+A8,Latin America
+A8_M,Main Latin American countries
+A9,Latin America and the Caribbean
+A9_X,Latin America and the Caribbean unspecified
+A_X,America unspecified
+A_O,Other America
+E,Europe
+E2,Eastern Europe
+E3,Northern Europe
+E4,Southern Europe
+E5,Western Europe
+E_X,Europe unspecified
+E_O,Other Europe
+F,Africa
+F3,Eastern Africa
+F3_X,Eastern Africa unspecified
+F4,Northern Africa
+F4_X,Northern Africa unspecified
+F5,Middle Africa
+F5_X,Middle Africa unspecified
+F6,Sub-Saharan Africa
+F6_X,Sub-Saharan Africa unspecified
+F7,Southern Africa
+F7_X,Southern Africa unspecified
+F8,Western Africa
+F8_X,Western Africa unspecified
+F97,Middle East
+F97_X,Middle East unspecified
+F98,Middle East and North Africa
+F_X,Africa unspecified
+F_O,Other Africa
+O,Oceania
+O6,Australia and New Zealand
+O7,Melanesia
+O7_X,Melanesia unspecified
+O8,Micronesia
+O8_X,Micronesia unspecified
+O9,Polynesia
+O9_X,Polynesia unspecified
+O_X,Oceania unspecified
+O_O,Other Oceania
+S,Asia
+S2,Eastern Asia
+S2_S8,Eastern and South-eastern Asia
+S3,Western Asia / Near and Middle East countries
+S3_O,Other Western Asia / Near and Middle East countries
+S3_X,Western Asia unspecified
+S4,Central Asia
+S4_X,Central Asia unspecified
+S4_S7,Southern and Central Asia
+S4_S7_X,Southern and Central Asia unspecified
+S7,Southern Asia
+S7_X,Southern Asia unspecified
+S8,South-eastern Asia
+S97,Far East Asia
+S97_X,Far East Asia unspecified
+S_X,Asia unspecified
+S_O,Other Asia
+W_O,Other countries
+W_O_X,Other countries unspecified
+WXTIVA,Non-target TiVA countries
+W,World
+W_CF,World confidential
+W_IO,World and international organisations
+W_X,World unspecified
+IO,International organisations
+D,Domestic (home or reference area)
+WXD,Rest of the world
+STLS,Stateless
+FED,Federal countries
+UNI,Unitary countries
+_Z,Not applicable

@@ -1,4 +1,4 @@
-# Immigration in New Zealand: what Tests A–Q found (revised 11 Dec 2026)
+# Immigration in New Zealand: what Tests A–R found (revised 11 Dec 2026)
 
 **The hypothesis tested:** adding people to the economy is a net benefit, and it is very hard for an immigrant to become an economic "drain".
 
@@ -17,6 +17,7 @@ Why the conclusion has to stay qualified:
   - The same design finds output per hour falls and residential investment rises sharply.
   - That is a mixed outcome, not a clean gain.
   - Two alternative designs (Test Q) don't settle it. An origin-country "push" instrument either repeats Test D's pattern while riding the same global cycle, or is weak. The 2020–22 border closure, compared with other OECD economies, is too noisy and too confounded by COVID policy to confirm or reject the effect.
+  - The two candidates a literature review ranked next (Test R) fail too. A leave-out emigration push tracks the rich world's overall intake cycle, not origin push. Three Australian rule changes for NZ citizens are too few and pull in different directions.
 - **The fiscal results are model outputs, not measurements.** They depend on:
   - earnings gaps by visa borrowed from Australian data;
   - spreading shared public spending evenly per person;
@@ -48,7 +49,7 @@ Why the conclusion has to stay qualified:
   - **Desc.** = descriptive comparison.
 - **Status:**
   - **Planned** = A–E, set out in `STUDY_PROPOSAL.md` before estimation. They were not formally pre-registered.
-  - **Exploratory** = F–Q, added during the study. P and Q follow the external review's proposals.
+  - **Exploratory** = F–R, added during the study. P and Q follow the external review's proposals; R follows a literature review of instruments.
 - **Smallest effect ruled out:** what the upper or lower end of the 95% interval excludes.
 
 | | Hypothesis | Test, design, status | Finding | Estimate (95% CI) | Smallest effect ruled out |
@@ -70,6 +71,7 @@ Why the conclusion has to stay qualified:
 | H14 | Migrants strain public services | L · RF and IV · Exploratory | No lasting rise in pupils per teacher; brief lag | RF −0.1% [−0.6, +0.3]; IV +0.5% (SE 0.2) | Lasting rises above 0.3% per arrival per 100 |
 | H16 | Housing costs rise most where supply is constrained | P · RF, ~900 small areas and 67 districts · Exploratory | Inconclusive: cross-area comparisons have the wrong sign; within-area estimates are positive but Auckland-driven and fail a lead placebo; constraint interactions inconsistent | Same small area over time +1.4% [0.9, 1.9] rent per arrival per 100 (excl. Auckland +0.2 [−2.3, 2.6]); district crowding +0.23 points [0.07, 0.38] | — |
 | H1b | GDP effect survives other sources of variation | Q · IV (origin-country push) + synthetic control (border closure) · Exploratory | Not confirmed or overturned. Push instrument weak or tied to the same global cycle; the two instruments are mutually inconsistent; border closure too noisy | Push (origin unemployment, lag 8): GDP per person +1.8 [AR 0.9, 9.1], F 6. Border closure: population −2.9% vs synthetic, GDP per person +2.4% (placebo range −7.2 to +6.5) | Nothing beyond about ±5% per person from the closure |
+| H1c | GDP effect survives instruments from the literature | R · IV (leave-out emigration push; Australian rule changes for NZ citizens) · Exploratory | Neither usable. The push moves with the rich world's intake cycle and has the wrong sign once that is removed; the three policy changes are weak pooled and mutually inconsistent separately | Relative push: first stage −4 to −7, F 2–5. Policy windows: F 0.2 pooled; separately F 13, empty AR sets | — |
 | H15 | Migrants' children are strong contributors | O · Desc. + Model · Exploratory | Partial: higher school attainment for Asian and MELAA leavers, lower for Pacific | UE 65% Asian, 24% Pacific, 41% all; priced at +$35k / −$25k vs average child *if* a 30–70% earnings premium is assumed | Not a statistical estimate |
 
 **Units and conventions:**
@@ -113,6 +115,14 @@ Three variants have weak first stages (F about 4): instrument lag 0, two control
   - The strong version (origin GDP growth, F 16) gives +0.5 [0.2, 1.3], but more migrants come when the world grows faster, so it isn't a push.
   - Used together with Australian unemployment, no single effect fits both (empty Anderson–Rubin sets).
 - **Border closure 2020–22, synthetic control against 37 OECD economies:** NZ's population fell 2.9% behind the synthetic. GDP per person was +2.4% ahead, not behind, but the placebo range is −7.2% to +6.5%, and NZ's elimination strategy confounds the comparison.
+**Instruments from the literature review (Test R):**
+- **Leave-out emigration push** (Burchardi, Chaney & Hassan style: emigration from NZ's source countries to 14 other OECD countries, OECD International Migration Database):
+  - The raw index tracks NZ's inflows (annual changes correlate 0.69 with next year's), but the destinations' *total* intake tracks them more closely (0.80).
+  - Net of that common cycle, the push has the wrong sign (first stage −4 to −7, F 2–5): more emigration from NZ's source countries to elsewhere means fewer arrivals in NZ.
+  - NZ's inflows therefore move with rich-world demand for migrants, which shares Test D's exclusion problem.
+- **Australian rule changes for NZ citizens** (2001 welfare cut, 2016 residence pathway, 2023 citizenship), annual 1988–2024:
+  - 2001 cut NZ-citizen departures to Australia by a third, but the rise in total net migration was mostly the student boom. 2016 went the wrong way. 2023 raised NZ-citizen departures (−0.34% of the working-age population a year beyond the cycle) but coincides with the recession.
+  - Pooled they are far too weak (F 0.2); separately the overidentification test rejects every value.
 - **Together:** no design gives an independent confirmation of Test D's gain per person. Every estimable design shows output per hour falling in the short run.
 
 **Test F:** industries that lost the most migrants in the 2020–22 closure did not invest more in capital (−0.3% [−1.1, +0.5]). This argues against the idea that cheap migrant labour delays automation, at least over 2–5 years.
@@ -268,11 +278,12 @@ Average lifetime balance by stream, central case, per person:
 | J: Crime | Large inflow, placebo test | 28 units; wide small-sample interval; victimisations not offending |
 | P: Housing and supply | ~900 small areas, like-for-like rents, constraint measures | Within-place estimates Auckland-driven; lead placebo fails; crude crowding measure |
 | Q: Alternative GDP designs | Independent of Australia by construction (push); cross-country comparison (closure) | Push instrument weak or common-cycle; closure confounded by COVID policy, placebo noise ±5% |
+| R: Literature instruments | Leave-out emigration flows; dated law changes | Push driven by the common intake cycle, wrong sign net of it; three events, one wrong-signed, mutually inconsistent |
 | M, N, O | Descriptive | M: census data breaks. N: 5 groups. O: ethnicity ≠ generation, earnings premium assumed |
 
 **What would most change the conclusions:**
 - **Stats NZ IDI data.** Linked tax and benefit records by visa and years since arrival would replace the modelled lifetimes. They would also identify the true second generation and founders' birthplace.
-- **A credible second instrument for Test D.** Test Q's push instrument and border-closure comparison were tried and fell short. Visa-rule changes by subcategory (points thresholds, the 2021 one-off residence visa, the Green List) are the remaining candidates.
+- **A credible second instrument for Test D.** Tests Q and R tried origin push (two ways), the border closure and Australian rule changes; all fell short. What remains needs the IDI (visa lotteries, refugee placement, firm outcomes) or gives only benchmarks (cross-country gravity IV, sign-restricted VARs). See `LITERATURE_INSTRUMENTS.md`.
 - **A national housing-supply design,** using upzoning (the Auckland Unitary Plan, the 2021 medium-density rules) with parcel-level consent data. Test P shows area-level shift-share can't do this.
 - **Temporary migrants in the fiscal model.**
 
@@ -297,6 +308,7 @@ Primary specification first, then the alternatives reported in each write-up. In
 | L: pupils per teacher per arrival per 100 | RF weighted −0.1% [−0.6, +0.3] | Unweighted +0.3 (0.6); IV +0.5 (0.2); excl. Auckland and Queenstown +0.1 (0.9); first-year lag +1.1 (0.5) then −1.1 (1.0) |
 | M: European degree share | +0.15 (0.03) with 2013 level | Actual arrivals 2018–23 +0.02 (0.02) |
 | P: small-area rent growth per arrival per 100 | Same area over time +1.41 [0.93, 1.88] | Unweighted +0.77 [0.43, 1.10]; excl. Auckland +0.16 [−2.30, 2.62]; lead placebo −1.55 [−2.04, −1.06]; cross-area −0.38, within district −0.16 |
+| R: leave-out push and Australian rule changes | Relative push, 8 quarters: GDP per person +0.5 [AR −0.1, 4.2], first stage −7.3, F 4.6 | Raw push F 0.1; AU-controlled F 0.9–3.6, first stage negative; policy windows pooled F 0.2, separately F 13 with empty AR sets |
 | Q: GDP per person, push instrument, 8 quarters | Origin unemployment lag 8: +1.77 [AR 0.92, 9.06], F 6 | 12 quarters +1.50 [0.51, 3.75]; excl. export markets F 0.4; Australia controlled F 4 (wrong sign); origin growth +0.51 [0.18, 1.25] F 16 (wrong sign); both instruments: empty AR sets |
 | N: change in high trust | Slope +0.17, 5 groups | Exact permutation p 0.53; 12 regions in 2023, low trust vs overseas-born share, correlation −0.73 (cross-section) |
 
@@ -325,6 +337,7 @@ Small-sample checks: [`small_sample_inference.py`](small_sample_inference.py) �
 | O: Migrants' children | [`test_o/TEST_O_RESULTS.md`](test_o/TEST_O_RESULTS.md) | `test_o/fig_second_generation.png` |
 | P: Housing and supply | [`test_p/TEST_P_RESULTS.md`](test_p/TEST_P_RESULTS.md) | `test_p/fig_housing_supply.png` |
 | Q: Alternative GDP designs | [`test_q/TEST_Q_RESULTS.md`](test_q/TEST_Q_RESULTS.md) | `test_q/fig_push_instrument.png`, `fig_border_synth.png` |
+| R: Instruments from the literature | [`test_r/TEST_R_RESULTS.md`](test_r/TEST_R_RESULTS.md); review in [`LITERATURE_INSTRUMENTS.md`](LITERATURE_INSTRUMENTS.md) | `test_r/fig_new_instruments.png` |
 | This synthesis | `SYNTHESIS.md` | `fig_synthesis_fiscal_map.png` |
 
 The original plan is in [`STUDY_PROPOSAL.md`](STUDY_PROPOSAL.md); data sources are in `../DATA_SOURCES.md`.

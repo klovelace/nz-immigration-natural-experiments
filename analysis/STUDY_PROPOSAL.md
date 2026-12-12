@@ -186,6 +186,13 @@ Both were added after the review, after the main results were known, so they are
   - Would confirm Test D: a valid, strong push instrument giving a similar GDP-per-person effect, and NZ GDP per person falling behind its synthetic when migration stopped.
   - Needs IDI or policy-level data (not done): visa-rule changes by subcategory.
 
+### Test R: instruments from the literature review (added 11 Dec 2026)
+Exploratory. Chosen from `LITERATURE_INSTRUMENTS.md` after Test Q.
+- **Test R (H1c)** — **done (neither usable), see `test_r/TEST_R_RESULTS.md`.**
+  - Data: OECD International Migration Database (inflows by nationality to 14 OECD destinations, 2000–24); Test D's annual panel; figure.nz NZ-citizen flows with Australia.
+  - Design: (a) a leave-out emigration push, raw and net of the destinations' common intake, in Test Q's local-projection IV; (b) signed windows after Australia's 2001, 2016 and 2023 rule changes for NZ citizens, in Test D's annual IV.
+  - Would confirm Test D: a strong, correctly signed instrument giving a similar GDP-per-person effect, and passing the overidentification test alongside Australian unemployment.
+
 **Data not yet checked:**
 - I haven't confirmed that the economy files already downloaded contain the industry and regional breakdowns. A scan of the large Stats NZ files timed out.
 - Rental bond data by TA and regional house prices still need to be downloaded. Free house prices by TA are limited; options are the QV house price index or REINZ medians.

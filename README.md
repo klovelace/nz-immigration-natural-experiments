@@ -1,6 +1,6 @@
 # Immigration in New Zealand: long-term effects isolated through natural experiments
 
-Replication files for a study of seventeen hypotheses about the economic and social effects of immigration to New Zealand. Each test uses a natural experiment and public data:
+Replication files for a study of eighteen hypotheses about the economic and social effects of immigration to New Zealand. Each test uses a natural experiment and public data:
 - the 2020–22 border closure and 2022 reopening;
 - Australian labour-market swings;
 - the Pacific Access ballot;
@@ -34,6 +34,7 @@ Replication files for a study of seventeen hypotheses about the economic and soc
 | O | Migrants' children | `analysis/test_o/second_gen.py` | [results](analysis/test_o/TEST_O_RESULTS.md) |
 | P | Housing demand vs the ability to build | `analysis/test_p/housing_supply.py` | [results](analysis/test_p/TEST_P_RESULTS.md) |
 | Q | Alternative instruments for the GDP effect | `analysis/test_q/` | [results](analysis/test_q/TEST_Q_RESULTS.md) |
+| R | Instruments from the literature (leave-out push; Australian rule changes) | `analysis/test_r/` | [results](analysis/test_r/TEST_R_RESULTS.md), [review](analysis/LITERATURE_INSTRUMENTS.md) |
 
 ## How to replicate
 
@@ -45,9 +46,9 @@ python replicate.py           # all tests; or e.g. `python replicate.py C E H`
 ```
 
 - **Run order:** `replicate.py` runs the shared build steps, then each test's scripts in dependency order, then the summary charts. It prints `ok` or `FAIL` for each step.
-- **Dependencies between tests:** C feeds E, H and O; A's district panel feeds I and J–P; I's small-area exposure feeds P; D's quarterly panel feeds Q.
+- **Dependencies between tests:** C feeds E, H and O; A's district panel feeds I and J–P; I's small-area exposure feeds P; D's quarterly panel feeds Q; Q's estimator and D's annual panel feed R.
 - **Outputs:** results tables, run logs and charts are written into each test's folder, and the committed copies are the ones behind the write-ups.
-- **Run time:** a full run takes a few minutes on a laptop.
+- **Run time:** a full run takes about half an hour on a laptop; most of it is the Anderson–Rubin grids in Test R's push step (about 20 minutes).
 
 ## Data
 
@@ -58,7 +59,8 @@ python replicate.py           # all tests; or e.g. `python replicate.py C E H`
   - NZ Police;
   - NZ Treasury;
   - Tenancy Services rental bonds and the HUD urban development dashboard (Test P);
-  - OECD Quarterly National Accounts and World Bank indicators (Test Q, CC BY 4.0).
+  - OECD Quarterly National Accounts and World Bank indicators (Test Q, CC BY 4.0);
+  - OECD International Migration Database (Test R, CC BY 4.0).
 
 **Not included:**
 - **World Bank Long-Term Impacts of Migration Survey 2013–14** (catalogue 3011, `WLD_2013_LTIMS_v01_M`, DOI [10.48529/7vzn-hc41](https://doi.org/10.48529/7vzn-hc41)). Its terms do not allow redistribution.

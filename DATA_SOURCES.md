@@ -350,3 +350,19 @@ Downloaded on 11 Dec 2026 with the user's permission.
 Gotchas:
 - **Country names:** NZ arrivals use names such as "China, People's Republic of" and "Korea, Republic of". `push_iv.py` maps them to World Bank names (`NAME_FIX`).
 - **OECD rate limit:** the API allows about 60 downloads an hour.
+
+## 18. Instruments from the literature (Test R)
+
+Downloaded on 11 Dec 2026 with the user's permission.
+
+| File | Source | Size | Used for |
+|---|---|---|---|
+| `raw/oecd_imd/oecd_imd_inflows_by_citizenship_B11.csv` | OECD SDMX API, `OECD.ELS.IMD,DSD_MIG@DF_MIG,1.0`, key `..A.B11._T._Z._Z.PS`, from 1995, `format=csv` (CC BY 4.0) | 10.7 MB | Inflows of foreign population by nationality into every OECD country, annual 1995–2024 |
+| `raw/oecd_imd/oecd_area_codes.csv` | Extracted from the same dataflow's structure (`?references=all`, codelist `CL_AREA`) | 12 KB | OECD area codes and English names, for matching NZ country names |
+
+Gotchas:
+- **Key length:** the dataflow has 8 dimensions (REF_AREA, CITIZENSHIP, FREQ, MEASURE, SEX, BIRTH_PLACE, EDUCATION_LEV, UNIT_MEASURE); shorter keys are rejected.
+- **Aggregates in CITIZENSHIP:** `W` (total), `W_X`, `EU15`, `EEA`, `A4`, `STLS` must be dropped before summing by nationality.
+- **Coverage is uneven:** only 14 destinations have full nationality detail for 2000–24. The UK's detail starts in 2012 and Spain's stops after 2019.
+- **Nationality vs country of last residence:** OECD flows are by nationality; NZ arrivals are by country of last residence. `leaveout_push.py` maps NZ names to OECD codes (`NAME_TO_ISO` plus the codelist).
+- **Quarterly NZ net migration starts in 2001,** so the 2001 Australian rule change can only be studied in the annual panel.
