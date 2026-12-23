@@ -366,3 +366,22 @@ Gotchas:
 - **Coverage is uneven:** only 14 destinations have full nationality detail for 2000–24. The UK's detail starts in 2012 and Spain's stops after 2019.
 - **Nationality vs country of last residence:** OECD flows are by nationality; NZ arrivals are by country of last residence. `leaveout_push.py` maps NZ names to OECD codes (`NAME_TO_ISO` plus the codelist).
 - **Quarterly NZ net migration starts in 2001,** so the 2001 Australian rule change can only be studied in the annual panel.
+
+## 19. Students, trade, prices and business closures (Tests S–V)
+
+Downloaded on 22 Dec 2026.
+
+| File | Source | Size | Used for |
+|---|---|---|---|
+| `raw/statsnz_business/business-price-indexes-september-2026-quarter.zip` | Stats NZ [CSV downloads page](https://www.stats.govt.nz/large-datasets/csv-files-for-download/) | 0.6 MB | Test U: producer output and input prices by industry group |
+| `raw/statsnz_business/business-financial-data-september-2026-quarter.zip` | Same page | 0.1 MB | Test U: sales and operating profit by industry group (unadjusted) |
+| `raw/un_comtrade/nz_{X,M}_{year}.json`, `partnerAreas.json` | [UN Comtrade](https://comtradeplus.un.org/) public preview service, reporter 554 (New Zealand), all goods, annual. **Not committed**; run `analysis/test_t/fetch_trade.py` | about 8 MB | Test T: goods exports (X) and imports (M) by partner country, 2007–2024. Source: UN Comtrade |
+| `raw/wdi_gdppc.zip` | World Bank API, `NY.GDP.MKTP.KD` (CC BY 4.0) | 0.1 MB | Test T: partner countries' real GDP |
+
+Already on disk and reused: Education Counts enrolments by field of study (Test S), census birthplace counts (Test T), Test B's industry and region panels (Tests U, V), and business births and deaths by district (Test V).
+
+Gotchas:
+- **UN Comtrade terms:** re-dissemination needs permission, with an [exemption for small free extracts](https://uncomtrade.org/docs/re-dissemination-of-data/) that does not clearly cover a public repository, so the raw files are left out.
+- **`wdi_gdppc.zip` is misnamed:** it holds total real GDP, not GDP per person. Test T therefore controls for partners' total GDP growth, although `TEST_PLAN_STU.md` says GDP per person.
+- **Comtrade returns at most 500 rows per call;** the script stops if a file reaches that limit.
+- **Business financial data names industries in words,** so `test_u/models.py` maps them to Test B's groups by order.

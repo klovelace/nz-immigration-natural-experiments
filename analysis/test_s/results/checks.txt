@@ -1,0 +1,29 @@
+reduced form: domestic change on 2019 international share (placebo should be 0)
+2016-2019                                            b= 0.044 [-0.299, 0.387] p=0.800 N=318 F=nan AR=[nan nan]
+2019-2020                                            b=-0.040 [-0.116, 0.035] p=0.292 N=318 F=nan AR=[nan nan]
+2019-2021                                            b=-0.123 [-0.286, 0.041] p=0.140 N=318 F=nan AR=[nan nan]
+2019-2022                                            b=-0.066 [-0.307, 0.175] p=0.586 N=318 F=nan AR=[nan nan]
+2019-2023                                            b=-0.037 [-0.317, 0.243] p=0.791 N=318 F=nan AR=[nan nan]
+2019-2024                                            b= 0.040 [-0.231, 0.310] p=0.771 N=318 F=nan AR=[nan nan]
+2019-2025                                            b= 0.082 [-0.190, 0.355] p=0.549 N=318 F=nan AR=[nan nan]
+2022-2025                                            b= 0.148 [-0.010, 0.307] p=0.067 N=318 F=nan AR=[nan nan]
+
+2SLS 2019 2022
+base                                                 b= 0.101 [-0.270, 0.471] p=0.589 N=318 F=126 AR=[-0.26  0.49]
+level x broad field FE                               b= 0.740 [-0.272, 1.751] p=0.149 N=298 F=56 AR=[-0.24  1.86]
+drop certificates 1-4                                b= 0.105 [-0.324, 0.533] p=0.626 N=213 F=78 AR=[-0.31  0.57]
+drop engineering, architecture, agriculture (trades) b= 0.014 [-0.388, 0.416] p=0.943 N=243 F=110 AR=[-0.38  0.44]
+cap weights at 5,000                                 b= 0.066 [-0.297, 0.430] p=0.717 N=318 F=116 AR=[-0.29  0.45]
+control 2016-19 domestic growth                      b= 0.105 [-0.266, 0.475] p=0.575 N=318 F=126 AR=[-0.26  0.49]
+leave one field out {'Behavioural Science': 0.03, 'Food and Hospitality': 0.04, 'Computer Science': 0.17, 'Teacher Education': 0.21}
+reduced form -0.066 permutation p (within level) 0.6094635121626124
+
+2SLS 2022 2025
+base                                                 b= 0.540 [-0.092, 1.171] p=0.093 N=318 F=14 AR=[-0.04  1.51]
+level x broad field FE                               b= 2.412 [-1.012, 5.836] p=0.164 N=298 F=2 AR=[-18.18  23.  ]
+drop certificates 1-4                                b= 0.332 [-0.256, 0.921] p=0.263 N=213 F=11 AR=[-0.21  1.33]
+drop engineering, architecture, agriculture (trades) b= 0.334 [-0.255, 0.923] p=0.260 N=243 F=9 AR=[-0.24  1.42]
+cap weights at 5,000                                 b= 0.393 [-0.162, 0.948] p=0.162 N=318 F=14 AR=[-0.12  1.24]
+control 2016-19 domestic growth                      b= 0.526 [-0.067, 1.119] p=0.081 N=318 F=14 AR=[-0.    1.46]
+leave one field out {'Building': 0.39, 'Language and Literature': 0.44, 'Law': 0.65, 'Information Systems': 0.72}
+reduced form 0.148 permutation p (within level) 0.21392869043652116

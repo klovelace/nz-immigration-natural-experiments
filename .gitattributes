@@ -1,0 +1,3 @@
+# Keep the test plan byte-for-byte so its checksum verifies on every system
+analysis/TEST_PLAN_STU.md -text
+analysis/TEST_PLAN_STU.sha256 -text

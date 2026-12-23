@@ -19,3 +19,6 @@ raw/au_treasury_varela2021/varela2021.txt
 # Full Figure.NZ household x bedrooms table (90 MB, over GitHub's size guidance); the committed
 # extract household_bedrooms_TA_counts_extract.csv holds every row Test P uses (see DATA_SOURCES.md)
 raw/figurenz_crowding/household_bedrooms_TA_2013_2018_2023.csv
+
+# UN Comtrade: re-dissemination is restricted. analysis/test_t/fetch_trade.py downloads it
+raw/un_comtrade/
