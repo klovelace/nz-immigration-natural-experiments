@@ -1,0 +1,96 @@
+unit,title,approvals,coverage,strict,sector,occupations
+1213,Livestock Farmers,3421.0,0.0,0.0,Dairy,Dairy Cattle Farmer
+1311,"Advertising, Public Relations and Sales Managers",595.0,0.0,0.0,Professional,Sales and Marketing Manager
+1331,Construction Managers,505.0,0.0,0.0,Construction,Construction Project Manager
+1411,Cafe and Restaurant Managers,3201.0,0.0,0.0,Hospitality,Cafe or Restaurant Manager
+1413,,510.0,0.0,0.0,Hospitality,Hotel or Motel Manager
+1419,Other Accommodation and Hospitality Managers,481.0,0.0,0.0,Hospitality,Accommodation and Hospitality Managers nec
+1421,Retail Managers,3432.0,0.0,0.0,Retail,Retail Manager (General)
+1492,Call or Contact Centre and Customer Service Managers,490.0,0.0,0.0,Service,Customer Service Manager
+1499,"Other Hospitality, Retail and Service Managers",709.0,0.0,0.0,Retail,"Hospitality, Retail and Service Managers nec"
+2211,Accountants,348.0,0.0,0.0,Professional,Accountant (General)
+2212,"Auditors, Company Secretaries and Corporate Treasurers",686.0,0.0,0.0,Professional,External Auditor
+2251,Advertising and Marketing Professionals,637.0,0.0,0.0,Professional,Marketing Specialist
+2332,Civil Engineering Professionals,489.0,0.0,0.0,Construction,Civil Engineer
+2335,"Industrial, Mechanical and Production Engineers",412.0,0.0,0.0,Professional,Mechanical Engineer
+2347,,363.0,0.0,0.0,Professional,Veterinarian
+2411,Early Childhood (Pre-primary School) Teachers,2466.0,0.0,0.0,Education,Early Childhood (Pre-primary School) Teacher
+2412,Primary School Teachers,515.0,0.0,0.0,Education,Primary School Teacher
+2414,Secondary School Teachers,1125.0,0.0,0.0,Education,Secondary School Teacher
+2525,Physiotherapists,652.0,0.0,0.0,Health Professional,Physiotherapist
+2531,General Practitioners and Resident Medical Officers,2600.0,0.0,0.0,Health Professional,Resident Medical Officer / General Practitioner
+2544,Registered Nurses,5961.0,0.0,0.0,Health Professional,Registered Nurse (Aged Care) / Registered Nurse (Medical) / Registered Nurse (Critical Care and Emergency) / Registered Nurse (Surgical) / Registered Nurse (Perioperative)
+2613,Software and Applications Programmers,1593.0,0.0,0.0,ICT,Software Engineer / Developer Programmer
+3121,"Architectural, Building and Surveying Technicians",399.0,0.0,0.0,Construction,Building Associate
+3125,Mechanical Engineering Draftspersons and Technicians,515.0,0.0,0.0,Professional,Mechanical Engineering Technician
+3131,ICT Support Technicians,350.0,0.0,0.0,ICT,ICT Support Technicians nec
+3212,Motor Mechanics,3804.0,0.0,0.0,Transportation and Logistics,Motor Mechanic (General) / Diesel Motor Mechanic
+3222,Sheetmetal Trades Workers,580.0,0.0,0.0,Construction,Sheetmetal Trades Worker
+3223,Structural Steel and Welding Trades Workers,4270.0,0.0,0.0,Construction,Metal Fabricator / Welder (First Class) (Aus) / Welder (NZ)
+3232,Metal Fitters and Machinists,3096.0,0.0,0.0,Construction,Fitter-Welder / Fitter (General) / Metal Machinist (First Class)
+3241,Panelbeaters,908.0,0.0,0.0,Transportation and Logistics,Panelbeater
+3243,Vehicle Painters,866.0,0.0,0.0,Transportation and Logistics,Vehicle Painter
+3311,,423.0,0.0,0.0,Construction,Bricklayer
+3312,Carpenters and Joiners,12485.0,0.0,0.0,Construction,Carpenter / Carpenter and Joiner
+3321,Floor Finishers,544.0,0.0,0.0,Construction,Floor Finisher
+3322,Painting Trades Workers,3360.0,0.0,0.0,Construction,Painting Trades Worker
+3332,Plasterers,1694.0,0.0,0.0,Construction,Fibrous Plasterer / Solid Plasterer
+3333,Roof Tilers,619.0,0.0,0.0,Construction,Roof Tiler
+3334,,1102.0,0.0,0.0,Construction,Wall and Floor Tiler
+3341,Plumbers,632.0,0.0,0.0,Construction,Plumber (General)
+3411,Electricians,1614.0,0.0,0.0,Construction,Electrician (General)
+3421,Airconditioning and Refrigeration Mechanics,939.0,0.0,0.0,Construction,Airconditioning and Refrigeration Mechanic
+3422,Electrical Distribution Trades Workers,414.0,0.0,0.0,Construction,Electrical Linesworker (Aus) / Electrical Line Mechanic (NZ)
+3423,Electronics Trades Workers,498.0,0.0,0.0,MISC,Electronic Equipment Trades Worker
+3424,Telecommunications Trades Workers,1120.0,0.0,0.0,Construction,Telecommunications Technician
+3511,Bakers and Pastrycooks,1433.0,0.0,0.0,Hospitality,Baker
+3512,Butchers and Smallgoods Makers,684.0,0.0,0.0,Retail,Butcher or Smallgoods Maker
+3513,Chefs,7996.0,0.0,0.0,Hospitality,Chef
+3514,Cooks,7097.0,1.0,1.0,Hospitality,Cook
+3622,Gardeners,431.0,0.0,0.0,Horticulture and Viticulture,Landscape Gardener
+3624,,373.0,0.0,0.0,Horticulture and Viticulture,Nurseryperson
+3911,Hairdressers,1827.0,0.0,0.0,Service,Hairdresser
+3941,Cabinetmakers,481.0,0.0,0.0,Construction,Cabinetmaker
+3999,Other Miscellaneous Technicians and Trades Workers,1421.0,0.0,0.0,MISC,Technicians and Trades Workers nec
+4116,Massage Therapists,1755.0,0.0,0.0,Service,Massage Therapist
+4231,Aged and Disabled Carers,3740.0,1.0,0.0,Care Workforce,Aged or Disabled Carer
+4233,Nursing Support and Personal Care Workers,7067.0,1.0,0.0,Care Workforce,Personal Care Assistant / Nursing Support Worker
+4311,Bar Attendants and Baristas,455.0,1.0,1.0,Hospitality,Bar Attendant
+4312,Cafe Workers,647.0,1.0,1.0,Hospitality,Cafe Worker
+4314,Hotel Service Managers,567.0,0.0,0.0,Hospitality,Hotel Service Manager
+4315,Waiters,1740.0,1.0,1.0,Hospitality,Waiter
+4319,Other Hospitality Workers,536.0,1.0,1.0,Hospitality,Hospitality Workers nec
+4421,,923.0,1.0,1.0,Service,Prison Officer
+4511,Beauty Therapists,2396.0,1.0,1.0,Service,Beauty Therapist
+4523,"Sports Coaches, Instructors and Officials",430.0,1.0,1.0,Tourism,Snowsport Instructor
+5111,"Contract, Program and Project Administrators",467.0,0.0,0.0,Professional,Program or Project Administrator
+5121,Office Managers,497.0,0.0,0.0,Professional,Office Manager
+5211,Personal Assistants,493.0,0.0,0.0,Professional,Personal Assistant
+5512,,495.0,1.0,1.0,Professional,Bookkeeper
+6211,Sales Assistants (General),1780.0,1.0,1.0,Retail,Sales Assistant (General)
+6215,Retail Supervisors,3758.0,1.0,1.0,Retail,Retail Supervisor
+7112,,503.0,1.0,1.0,MISC,Industrial Spraypainter
+7119,Other Machine Operators,428.0,1.0,1.0,MISC,Machine Operators nec
+7211,"Agricultural, Forestry and Horticultural Plant Operators",1120.0,1.0,1.0,Agriculture,Agricultural and Horticultural Mobile Plant Operator
+7212,Earthmoving Plant Operators,1783.0,1.0,1.0,Construction,Excavator Operator / Earthmoving Plant Operator (General)
+7213,Forklift Drivers,428.0,1.0,1.0,Transportation and Logistics,Forklift Driver
+7312,Bus and Coach Drivers,1732.0,1.0,0.0,Transportation and Logistics,Bus Driver
+7321,Delivery Drivers,2337.0,1.0,1.0,Transportation and Logistics,Delivery Driver / Courier
+7331,Truck Drivers,6075.0,1.0,0.0,Transportation and Logistics,Truck Driver (General)
+7411,Storepersons,641.0,1.0,1.0,Transportation and Logistics,Storeperson
+8111,Car Detailers,437.0,1.0,1.0,Service,Car Detailer
+8112,Commercial Cleaners,2541.0,1.0,1.0,Service,Commercial Cleaner
+8114,Housekeepers,1597.0,1.0,1.0,Hospitality,Commercial Housekeeper
+8211,Building and Plumbing Labourers,11880.0,1.0,1.0,Construction,Builder's Labourer
+8217,Structural Steel Construction Workers,2938.0,1.0,1.0,Construction,Scaffolder / Steel Fixer
+8311,Food and Drink Factory Workers,608.0,1.0,1.0,Horticulture and Viticulture,Winery Cellar Hand
+8312,"Meat Boners and Slicers, and Slaughterers",2176.0,1.0,1.0,Meat,Slaughterer / Meat Boner and Slicer
+8313,"Meat, Poultry and Seafood Process Workers",3597.0,1.0,1.0,Meat,Meat Process Worker / Seafood Process Worker
+8413,Forestry and Logging Workers,725.0,1.0,1.0,Forestry,Forestry Worker
+8415,,4306.0,1.0,1.0,Dairy,Dairy Cattle Farm Worker
+8419,,606.0,1.0,1.0,Agriculture,"Farm, Forestry and Garden Workers nec"
+8511,,2651.0,1.0,1.0,Hospitality,Fast Food Cook
+8512,Food Trades Assistants,1489.0,1.0,1.0,Hospitality,Food Trades Assistants nec / Pastrycook's Assistant
+8513,Kitchenhands,2215.0,1.0,1.0,Hospitality,Kitchenhand
+8993,Handypersons,367.0,1.0,1.0,Construction,Handyperson
+8999,Other Miscellaneous Labourers,1524.0,1.0,1.0,Construction,Electrical or Telecommunications Trades Assistant / Labourers nec

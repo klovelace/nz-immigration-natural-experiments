@@ -1,4 +1,4 @@
-"""Rerun the whole study, Tests A-V, in dependency order.
+"""Rerun the whole study, Tests A-W, in dependency order.
 
 Usage:  python replicate.py            # everything
         python replicate.py C E H      # only some tests (plus the shared build steps)
@@ -46,6 +46,8 @@ STEPS = {
     "T": ["test_t/fetch_trade.py", "test_t/models.py"],   # fetch needs internet the first time (UN Comtrade)
     "U": ["test_u/models.py"],
     "V": ["test_v/models.py"],
+    "W": ["test_w/make_crosswalk.py", "test_w/power.py", "test_w/post.py", "test_w/chart.py",
+          "test_w/make_unit_map.py", "test_w/vacancies.py", "test_w/chart_vacancies.py"],
 }
 CHARTS = ["small_sample_inference.py", "charts_jkmn.py", "charts_lo.py", "charts_pq.py", "charts_r.py", "synthesis_chart.py"]
 NEEDS_MICRODATA = {"test_e/microdata.py", "test_e/charts_microdata.py"}

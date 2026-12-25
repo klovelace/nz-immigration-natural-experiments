@@ -72,7 +72,7 @@ I read the abstracts of these studies, not the full papers.
 
 ## Best next tests, ranked
 
-1. **The April 2024 visa tightening.** Compare low-skill with higher-skill occupations before and after. It is the best next test of Test B because customers did not vanish at the same time. *Needs:* monthly visa approvals by occupation; the local file has totals only, so request it from MBIE.
+1. **The April 2024 visa tightening.** *(Tried 23 Dec 2026 as Test W: public data are too coarse for a causal answer. See `test_w/TEST_W_RESULTS.md`.)* Compare low-skill with higher-skill occupations before and after. It is the best next test of Test B because customers did not vanish at the same time. *Needs:* monthly visa approvals by occupation; the local file has totals only, so request it from MBIE.
 2. **Aged care.** Did homes that relied on migrant carers lose beds or quality when the border closed? This is probably the largest untested benefit. *Needs:* bed or audit data by home or district from Health NZ; not yet checked.
 3. **Australia as a control.** Compare the same industries in both countries, since reopening dates and visa rules differed. *Needs:* Australian industry jobs by visa type or birthplace.
 4. **Did locals move to worse or better jobs?** The Korean study found downgrading. *Needs:* Stats NZ's linked individual data (IDI), through an approved researcher.

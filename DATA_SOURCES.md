@@ -385,3 +385,15 @@ Gotchas:
 - **`wdi_gdppc.zip` is misnamed:** it holds total real GDP, not GDP per person. Test T therefore controls for partners' total GDP growth, although `TEST_PLAN_STU.md` says GDP per person.
 - **Comtrade returns at most 500 rows per call;** the script stops if a file reaches that limit.
 - **Business financial data names industries in words,** so `test_u/models.py` maps them to Test B's groups by order.
+
+## 20. The April 2024 visa tightening (Test W)
+
+| File | Source | Size | Used for |
+|---|---|---|---|
+| `raw/mbie_jobs_online/jobs-online-detailed-occupational-data-september-2026-quarter.csv` | [MBIE Jobs Online](https://www.mbie.govt.nz/business-and-employment/employment-and-skills/labour-market-reports-data-and-analysis/jobs-online), downloaded by hand on 23 Dec 2026 (the site blocks scripts) | 0.6 MB | Yearly % change in online job ads, 250 occupations (4-digit ANZSCO), quarterly from Dec 2011 |
+
+Already on disk and reused: work-visa approvals by sector (W3), the INZ AEWV report, wage and employment series by occupation, and MBIE's Migrant Employment Data.
+
+Gotchas:
+- **Jobs Online gives changes, not levels,** so occupations cannot be weighted by number of ads.
+- **W3's sector labels change** from ANZSCO groups to INZ sectors when AEWV starts in July 2022.

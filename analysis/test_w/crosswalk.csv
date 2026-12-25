@@ -1,0 +1,116 @@
+occupation,sector,major,skill,approvals,covered,covered_strict
+Builder's Labourer,Construction,8,5,11880.0,1,1
+Carpenter,Construction,3,3,10632.0,0,0
+Chef,Hospitality,3,2,7996.0,0,0
+Cook,Hospitality,3,4,7097.0,1,1
+Personal Care Assistant,Care Workforce,4,4,6508.0,1,0
+Truck Driver (General),Transportation and Logistics,7,4,6075.0,1,0
+Dairy Cattle Farm Worker,Dairy,8,5,4306.0,1,1
+Retail Supervisor,Retail,6,4,3758.0,1,1
+Aged or Disabled Carer,Care Workforce,4,4,3740.0,1,0
+Retail Manager (General),Retail,1,2,3432.0,0,0
+Dairy Cattle Farmer,Dairy,1,1,3421.0,0,0
+Painting Trades Worker,Construction,3,3,3360.0,0,0
+Cafe or Restaurant Manager,Hospitality,1,2,3201.0,0,0
+Fast Food Cook,Hospitality,8,5,2651.0,1,1
+Meat Process Worker,Meat,8,4,2649.0,1,1
+Commercial Cleaner,Service,8,5,2541.0,1,1
+Metal Fabricator,Construction,3,3,2501.0,0,0
+Early Childhood (Pre-primary School) Teacher,Education,2,1,2466.0,0,0
+Beauty Therapist,Service,4,4,2396.0,1,1
+Resident Medical Officer,Health Professional,2,1,2224.0,0,0
+Kitchenhand,Hospitality,8,5,2215.0,1,1
+Registered Nurse (Aged Care),Health Professional,2,1,2164.0,0,0
+Scaffolder,Construction,8,4,2158.0,1,1
+Motor Mechanic (General),Transportation and Logistics,3,3,2078.0,0,0
+Carpenter and Joiner,Construction,3,3,1853.0,0,0
+Registered Nurse (Medical),Health Professional,2,1,1841.0,0,0
+Hairdresser,Service,3,3,1827.0,0,0
+Sales Assistant (General),Retail,6,5,1780.0,1,1
+Welder (First Class) (Aus) / Welder (NZ),Construction,3,3,1769.0,0,0
+Massage Therapist,Service,4,2,1755.0,0,0
+Waiter,Hospitality,4,4,1740.0,1,1
+Bus Driver,Transportation and Logistics,7,4,1732.0,1,0
+Diesel Motor Mechanic,Transportation and Logistics,3,3,1726.0,0,0
+Electrician (General),Construction,3,3,1614.0,0,0
+Delivery Driver,Transportation and Logistics,7,4,1610.0,1,1
+Commercial Housekeeper,Hospitality,8,5,1597.0,1,1
+Fitter-Welder,Construction,3,3,1498.0,0,0
+Baker,Hospitality,3,3,1433.0,0,0
+Technicians and Trades Workers nec,MISC,3,3,1421.0,0,0
+Slaughterer,Meat,8,4,1219.0,1,1
+Software Engineer,ICT,2,1,1158.0,0,0
+Fitter (General),Construction,3,3,1155.0,0,0
+Secondary School Teacher,Education,2,1,1125.0,0,0
+Telecommunications Technician,Construction,3,3,1120.0,0,0
+Agricultural and Horticultural Mobile Plant Operator,Agriculture,7,4,1120.0,1,1
+Wall and Floor Tiler,Construction,3,3,1102.0,0,0
+Excavator Operator,Construction,7,4,1087.0,1,1
+Food Trades Assistants nec,Hospitality,8,5,1078.0,1,1
+Fibrous Plasterer,Construction,3,3,1057.0,0,0
+Meat Boner and Slicer,Meat,8,4,957.0,1,1
+Electrical or Telecommunications Trades Assistant,Construction,8,5,953.0,1,1
+Seafood Process Worker,Seafood,8,5,948.0,1,1
+Airconditioning and Refrigeration Mechanic,Construction,3,3,939.0,0,0
+Prison Officer,Service,4,4,923.0,1,1
+Panelbeater,Transportation and Logistics,3,3,908.0,0,0
+Vehicle Painter,Transportation and Logistics,3,3,866.0,0,0
+Registered Nurse (Critical Care and Emergency),Health Professional,2,1,838.0,0,0
+Steel Fixer,Construction,8,4,780.0,1,1
+Registered Nurse (Surgical),Health Professional,2,1,734.0,0,0
+Courier,Transportation and Logistics,7,4,727.0,1,1
+Forestry Worker,Forestry,8,5,725.0,1,1
+"Hospitality, Retail and Service Managers nec",Retail,1,2,709.0,0,0
+Earthmoving Plant Operator (General),Construction,7,4,696.0,1,1
+External Auditor,Professional,2,1,686.0,0,0
+Butcher or Smallgoods Maker,Retail,3,3,684.0,0,0
+Physiotherapist,Health Professional,2,1,652.0,0,0
+Cafe Worker,Hospitality,4,5,647.0,1,1
+Storeperson,Transportation and Logistics,7,4,641.0,1,1
+Marketing Specialist,Professional,2,1,637.0,0,0
+Solid Plasterer,Construction,3,3,637.0,0,0
+Plumber (General),Construction,3,3,632.0,0,0
+Roof Tiler,Construction,3,3,619.0,0,0
+Winery Cellar Hand,Horticulture and Viticulture,8,5,608.0,1,1
+"Farm, Forestry and Garden Workers nec",Agriculture,8,5,606.0,1,1
+Sales and Marketing Manager,Professional,1,1,595.0,0,0
+Sheetmetal Trades Worker,Construction,3,3,580.0,0,0
+Labourers nec,Construction,8,5,571.0,1,1
+Hotel Service Manager,Hospitality,4,3,567.0,0,0
+Nursing Support Worker,Care Workforce,4,4,559.0,1,0
+Floor Finisher,Construction,3,3,544.0,0,0
+Hospitality Workers nec,Hospitality,4,5,536.0,1,1
+Primary School Teacher,Education,2,1,515.0,0,0
+Mechanical Engineering Technician,Professional,3,2,515.0,0,0
+Hotel or Motel Manager,Hospitality,1,2,510.0,0,0
+Construction Project Manager,Construction,1,1,505.0,0,0
+Industrial Spraypainter,MISC,7,4,503.0,1,1
+Electronic Equipment Trades Worker,MISC,3,3,498.0,0,0
+Office Manager,Professional,5,2,497.0,0,0
+Bookkeeper,Professional,5,4,495.0,1,1
+Personal Assistant,Professional,5,3,493.0,0,0
+Customer Service Manager,Service,1,2,490.0,0,0
+Civil Engineer,Construction,2,1,489.0,0,0
+Cabinetmaker,Construction,3,3,481.0,0,0
+Accommodation and Hospitality Managers nec,Hospitality,1,2,481.0,0,0
+Program or Project Administrator,Professional,5,2,467.0,0,0
+Bar Attendant,Hospitality,4,4,455.0,1,1
+Metal Machinist (First Class),Construction,3,3,443.0,0,0
+Car Detailer,Service,8,5,437.0,1,1
+Developer Programmer,ICT,2,1,435.0,0,0
+Landscape Gardener,Horticulture and Viticulture,3,3,431.0,0,0
+Snowsport Instructor,Tourism,4,4,430.0,1,1
+Machine Operators nec,MISC,7,4,428.0,1,1
+Forklift Driver,Transportation and Logistics,7,4,428.0,1,1
+Bricklayer,Construction,3,3,423.0,0,0
+Electrical Linesworker (Aus) / Electrical Line Mechanic (NZ),Construction,3,3,414.0,0,0
+Mechanical Engineer,Professional,2,1,412.0,0,0
+Pastrycook's Assistant,Hospitality,8,5,411.0,1,1
+Building Associate,Construction,3,2,399.0,0,0
+Registered Nurse (Perioperative),Health Professional,2,1,384.0,0,0
+General Practitioner,Health Professional,2,1,376.0,0,0
+Nurseryperson,Horticulture and Viticulture,3,3,373.0,0,0
+Handyperson,Construction,8,5,367.0,1,1
+Veterinarian,Professional,2,1,363.0,0,0
+ICT Support Technicians nec,ICT,3,2,350.0,0,0
+Accountant (General),Professional,2,1,348.0,0,0

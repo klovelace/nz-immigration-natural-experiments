@@ -312,7 +312,7 @@ Average lifetime balance by stream, central case, per person:
 | M, N, O | Descriptive | M: census data breaks. N: 5 groups. O: ethnicity ≠ generation, earnings premium assumed |
 
 **What would most change the conclusions:**
-- **A test of Test B without a customer shock.** The April 2024 visa tightening hit low-skill roles while customers stayed. It needs monthly visa approvals by occupation from MBIE. See `NEW_EFFECTS_AND_TESTS.md` for this and other ranked ideas.
+- **A test of Test B without a customer shock.** *(Attempted as Test W: public data are too coarse, and visa approvals were already falling before the policy, so it settles nothing. See `test_w/TEST_W_RESULTS.md`.)* The April 2024 visa tightening hit low-skill roles while customers stayed. It needs monthly visa approvals by occupation from MBIE. See `NEW_EFFECTS_AND_TESTS.md` for this and other ranked ideas.
 - **Stats NZ IDI data.** Linked tax and benefit records by visa and years since arrival would replace the modelled lifetimes. They would also identify the true second generation and founders' birthplace.
 - **A credible second instrument for Test D.** Tests Q and R tried origin push (two ways), the border closure and Australian rule changes; all fell short. What remains needs the IDI (visa lotteries, refugee placement, firm outcomes) or gives only benchmarks (cross-country gravity IV, sign-restricted VARs). See `LITERATURE_INSTRUMENTS.md`.
 - **A national housing-supply design,** using upzoning (the Auckland Unitary Plan, the 2021 medium-density rules) with parcel-level consent data. Test P shows area-level shift-share can't do this.
